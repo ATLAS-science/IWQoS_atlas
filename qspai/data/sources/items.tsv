@@ -1,0 +1,9 @@
+# One row per programme item of QSP-AI-MetaTwin. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://qspai.netlify.app/
+2026	talk	Organizing committee	Mithun Mukherjee [organizer]#39/8298-1;Pranav M. Pawar [organizer]#123/9550;Zhigeng Pan [organizer]#83/8389;Raja Muthalagu [organizer]#216/8559;Ahcène Bounceur [organizer]#55/1065;Akanksha Saini [organizer]#205/7909	https://qspai.netlify.app/
+2026	session	Papers		https://qspai.netlify.app/
+2026	paper	QoS, Privacy, and Security Challenges in Deploying Metaverse-Based Virtual Reality Learning for Children with Dyslexia: A Case Study	Reem Salem#184/1985;Omar Alfandi#18/5116;Mousa Al-Kfairy#243/0829	https://dblp.org/rec/conf/iwqos/SalemAA26
+2026	paper	Privacy-aware Hand Gesture Recognition using Textile-based Sensing Glove	Omur Fatmanur Erzurumluoglu#387/1056;Mehmet Ali Sarikaya#202/7234;Asli Tunçay Atalay#323/9291;Ozgur Atalay#187/5122;Gökhan Ince#32/1223	https://dblp.org/rec/conf/iwqos/ErzurumluogluSAAI26
+2026	paper	FlatGuard: Efficient and Lightweight Control Flow Flattening for Android Bytecode Protection	Neetish Kumar Chandrakar#;Aakanksha Sharaff#177/6852	https://qspai.netlify.app/
+2026	paper	Quantization-Induced Gradient Instability in Optimization-Based Unlearning for Large Language Models	Amartya Hatua#153/1912;Utkarsh Chandra#;Vinit Jakhetiya#27/9850;Badri Narayan Subudhi#14/6448	https://qspai.netlify.app/

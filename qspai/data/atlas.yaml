@@ -1,0 +1,23 @@
+# Settings of the QSP-AI-MetaTwin atlas. It has no repository of its own: it lives in the folder qspai/ of the IWQoS atlas,
+# and its page is docs/qspai/ (build: ATLAS_SUB=qspai).
+id: qspai
+short: "QSP-AI-MetaTwin"
+name: "Workshop on QoS-Aware Security and Privacy for AI-Driven Digital Twin and Metaverse Systems"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/IWQoS_atlas
+site: https://atlas-science.github.io/IWQoS_atlas/qspai/
+intro: >-
+  Every circle is a person who took part in QSP-AI-MetaTwin, the Workshop on QoS-Aware Security and Privacy for AI-Driven Digital Twin and Metaverse Systems:
+  a workshop on safety and secrets in virtual worlds and in "digital twins", which are exact computer copies of real things.
+  It met with IWQoS 2026 in Istanbul.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/db/conf/iwqos/) and the pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the name of the keynote speaker.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

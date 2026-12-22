@@ -1,0 +1,34 @@
+# IWQoS 2013
+# source: https://dblp.org/db/conf/iwqos/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://iwqos2013.ieee-iwqos.org/ (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 2 talks only in the programme, 26 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+mBenchLab: Measuring QoE of Web applications using mobile devices | Emmanuel Cecchet {Emmanuel Cecchet Dblpfixbha}; Robert Sims {Robert Sims Dblpbdexgdeg}; Xin He {Xin He Dblpgjxbhji}; Prashant J. Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}
+A cloud-assisted energy-efficient video streaming system for smartphones | Mohammad Reza Zakerinasab {Mohammad Reza Zakerinasab Dblpbdexgddi}; Mea Wang {Mea Wang Dblpjgxghhe}
+Remora: Sensing resource sharing among smartphone-based body sensor networks | Matthew Keally {Matthew Keally Dblpbdxhcca}; Gang Zhou {Gang Zhou Dblpghxejaeyc}; Guoliang Xing {Guoliang Xing Dblpgdxefec}; Jianxin Wu {Jianxin Wu Dblpwxjianxinwu}
+Adaptive data transmission in the cloud | Wenfei Wu {Wenfei Wu Dblpffxidji}; Yizheng Chen {Yizheng Chen Dblpajxheihyf}; Ramakrishnan Durairajan {Ramakrishnan Durairajan Dblpbdexgdef}; Dongchan Kim {Dongchan Kim Dblpbccxbcgc}; Ashok Anand {Ashok Anand Dblpjgxdeig}; Aditya Akella {Aditya Akella Dblpaxadityaakella}
+Optimization and stabilization of composite service processing in a cloud system | Sheng Di {Sheng Di Dblphgxgeej}; Derrick Kondo {Derrick Kondo Dblpgexjdd}; Cho-Li Wang {Cho-Li Wang Dblpeexdchb}
+Small versus large: Switch sizing in topology design of energy-efficient data centers | Indra Widjaja {Indra Widjaja Dblphixcgcj}; Anwar Walid {Anwar Walid Dblphfxgeeg}; Yanbin Luo {Yanbin Luo Dblphgxdehf}; Yang Xu {Yang Xu Dblpgbxdjagyba}; H. Jonathan Chao {H. Jonathan Chao Dblpeixbcbf}
+Revenue maximization with dynamic auctions in IaaS cloud markets | Wei Wang {Wei Wang Dblpdfxhajcyda}; Ben Liang {Ben Liang Dblpigxcicj}; Baochun Li {Baochun Li Dblplxbaochunli}
+Autonomic performance and power control for co-located Web applications on virtualized servers | Palden Lama {Palden Lama Dblpgexidif}; Yanfei Guo {Yanfei Guo Dblpbbhxijfh}; Xiaobo Zhou {Xiaobo Zhou Dblpbdxgdjfyc}
+Prioritizing local inter-domain communication in Xen | Sisu Xi {Sisu Xi Dblpfcxbadaa}; Chong Li {Chong Li Dblpfaxdabb}; Chenyang Lu {Chenyang Lu Dblpiixgid}; Christopher D. Gill {Christopher D. Gill Dblpfbxdbjc}
+Predictive VM consolidation on multiple resources: Beyond load balancing | Lei Lu {Lei Lu Dblpegxbea}; Hui Zhang {Hui Zhang Dblpzxhuizhangaaac}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}; Guofei Jiang {Guofei Jiang Dblpehxeecc}; Kenji Yoshihira {Kenji Yoshihira Dblpdixegh}
+Quantifying and improving I/O predictability in virtualized systems | Cheng Li {Cheng Li Dblpbgxgegf}; Iñigo Goiri {Iñigo Goiri Dblpehxdhch}; Abhishek Bhattacharjee {Abhishek Bhattacharjee Dblphixeehi}; Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}; Thu D. Nguyen {Thu D. Nguyen Dblpnxthudnguyen}
+A datacenter network tale from a server's perspective | Robert Birke {Robert Birke Dblpajxceji}; Lydia Y. Chen {Lydia Y. Chen Dblpjdxcijg}; Cyriel Minkenberg {Cyriel Minkenberg Dblpajxgfj}
+Joint study on optimizations of data center deployment, VM assignment and migration | Yin Li {Yin Li Dblpejxfjib}; Min Yao {Min Yao Dblpggxeaje}; Chuang Lin {Chuang Lin Dblpfdxcfhbyc}
+Exploring the profit-reliability trade-off in Amazon's spot instance market: A better pricing mechanism | Kai Song {Kai Song Dblpbixeiii}; Yuan Yao {Yuan Yao Dblpcfxebca}; Leana Golubchik {Leana Golubchik Dblpgxleanagolubchik}
+Joint channel and delay aware user scheduling for multiuser MIMO system over LTE-A network | Jayeta Biswas {Jayeta Biswas Dblpgdxbagaj}; Ren Ping Liu {Ren Ping Liu Dblphaxeceb}; Wei Ni {Wei Ni Dblpdbxcfjhyb}; Iain B. Collings {Iain B. Collings Dblpahxdeeb}; Sanjay K. Jha {Sanjay K. Jha Dblpjxsanjayjha}
+RPFP: IP fast reroute with providing complete protection and without using tunnels | Baobao Zhang {Baobao Zhang Dblpgcxhfgc}; Jianping Wu {Jianping Wu Dblpicxejaf}; Jun Bi {Jun Bi Dblphjxdggc}
+Multi-resource generalized processor sharing for packet processing | Wei Wang {Wei Wang Dblpdfxhajcyda}; Ben Liang {Ben Liang Dblpigxcicj}; Baochun Li {Baochun Li Dblplxbaochunli}
+An enhanced bloom filter for longest prefix matching | Gahyun Park {Gahyun Park Dblpjixjgjh}; Minseok Kwon {Minseok Kwon Dblpgixdjda}
+Optimising quality of information in data collection for mobile sensor networks | Farshid Hassani Bijarbooneh {Farshid Hassani Bijarbooneh Dblpbjxheib}; Pierre Flener {Pierre Flener Dblpaixeefe}; Edith Cheuk-Han Ngai {Edith C. H. Ngai Dblpcfxfhbd}; Justin Pearson {Justin Pearson Dblpfaxejbe}
+Modeling and understanding burst transmission algorithms for energy efficient ethernet | Jinli Meng {Jinli Meng Dblpdfxbaeib}; Fengyuan Ren {Fengyuan Ren Dblpafxgjjf}; Wanchun Jiang {Wanchun Jiang Dblpafxidda}; Chuang Lin {Chuang Lin Dblpfdxcfhbyc}
+On the impact of popularity decays in peer-to-peer VoD systems | Fei Chen {Fei Chen Dblpibxedefyba}; Haitao Li {Haitao Li Dblpcjxfiehyf}; Jiangchuan Liu {Jiangchuan Liu Dblplxjiangchuanliu}
+Improving wireless network capacity under high transmission power with adaptive carrier sensing and routing | Yue Wang {Yue Wang Dblpddxeicc}
+Achieving secure and efficient data collaboration in cloud computing | Xin Dong {Xin Dong Dblpcfxhcfhyh}; Jiadi Yu {Jiadi Yu Dblpifxdgbf}; Yuan Luo {Yuan Luo Dblpjaxgjfjyd}; Yingying Chen {Yingying Chen Dblpbixcdedyb}; Guangtao Xue {Guangtao Xue Dblphjxbiba}; Minglu Li {Minglu Li Dblplxmingluli}
+On interference-aware provisioning for cloud-based big data processing | Yi Yuan {Yi Yuan Dblpgaxdyf}; Haiyang Wang {Haiyang Wang Dblpccxddcgyc}; Dan Wang {Dan Wang Dblpcdxcagayc}; Jiangchuan Liu {Jiangchuan Liu Dblplxjiangchuanliu}
+Preferred keyword search over encrypted data in cloud computing | Zhirong Shen {Zhirong Shen Dblpcaxceii}; Jiwu Shu {Jiwu Shu Dblpgaxdgja}; Wei Xue {Wei Xue Dblphfxdiebyd}
+Cost-minimizing preemptive scheduling of mapreduce workloads on hybrid clouds | Xuanjia Qiu {Xuanjia Qiu Dblphexgahf}; Wai-Leong Yeow {Wai-Leong Yeow Dblpbbxbgih}; Chuan Wu {Chuan Wu Dblpdexdhhcyb}; Francis C. M. Lau {Francis C. M. Lau Dblplxfrancischimoonlau}
+@session Keynotes | 
+@keynote Keynote talk | Lixia Zhang {Lixia Zhang Dblpzxlixiazhangb}
+@keynote Keynote talk | John Wilkes {John Wilkes Dblpwxjohnwilkes}

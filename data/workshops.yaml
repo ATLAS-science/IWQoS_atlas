@@ -1,0 +1,38 @@
+# All IWQoS meetings. n = the number of the meeting = year - 1992: IWQoS 2001 in Karlsruhe was the 9th, IWQoS 2018 in Banff the 26th.
+# Until 2012 the W stood for "Workshop" (International Workshop on Quality of Service); since 2013 it is a symposium with the same short name.
+# 2003: the book prints Berkeley as the place, but the programme and the hotel page say Monterey.
+# Dates and places: the records of the proceedings in dblp and the calls and programmes of the conference. web: the record of the proceedings.
+- {n: 1, year: 1993, dates: "1993", place: "", web: "https://dblp.org/db/conf/iwqos/", program: "", checked: false}   # its list of papers is not found yet
+- {n: 2, year: 1994, dates: "1994", place: "", web: "https://dblp.org/db/conf/iwqos/", program: "", checked: false}   # its list of papers is not found yet
+- {n: 3, year: 1995, dates: "1995", place: "", web: "https://dblp.org/db/conf/iwqos/", program: "", checked: false}   # its list of papers is not found yet
+- {n: 4, year: 1996, dates: "March 6-8, 1996", place: "Paris, France", web: "https://dblp.org/db/conf/iwqos/", program: "", checked: false}   # its list of papers is not found yet
+- {n: 5, year: 1997, dates: "May 1997", place: "New York, NY, USA", web: "https://doi.org/10.1007/978-0-387-35170-4", program: "iwqos1997.txt", checked: true}
+- {n: 6, year: 1998, dates: "May 18-20, 1998", place: "Napa, CA, USA", web: "https://www.ece.rice.edu/conf/iwqos98/tech.html", program: "iwqos1998.txt", checked: true}
+- {n: 7, year: 1999, dates: "1999", place: "London, UK", web: "https://doi.org/10.1109/IWQOS.1999.766470", program: "iwqos1999.txt", checked: true}
+- {n: 8, year: 2000, dates: "2000", place: "Pittsburgh, PA, USA", web: "https://doi.org/10.1109/IWQOS.2000.847933", program: "iwqos2000.txt", checked: true}
+- {n: 9, year: 2001, dates: "June 6-8, 2001", place: "Karlsruhe, Germany", web: "https://doi.org/10.1007/3-540-45512-4", program: "iwqos2001.txt", checked: true}
+- {n: 10, year: 2002, dates: "2002", place: "Miami Beach, FL, USA", web: "https://doi.org/10.1109/IWQoS.2002.1006569", program: "iwqos2002.txt", checked: true}
+- {n: 11, year: 2003, dates: "June 2-4, 2003", place: "Monterey, CA, USA", web: "https://doi.org/10.1007/3-540-44884-5", program: "iwqos2003.txt", checked: true}
+- {n: 12, year: 2004, dates: "June 7-9, 2004", place: "Montreal, Canada", web: "https://ieeexplore.ieee.org/xpl/conhome/9152/proceeding", program: "iwqos2004.txt", checked: true}
+- {n: 13, year: 2005, dates: "June 21-23, 2005", place: "Passau, Germany", web: "https://doi.org/10.1007/b137286", program: "iwqos2005.txt", checked: true}
+- {n: 14, year: 2006, dates: "June 19-21, 2006", place: "New Haven, CT, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/4015718/proceeding", program: "iwqos2006.txt", checked: true}
+- {n: 15, year: 2007, dates: "June 21-22, 2007", place: "Evanston, IL, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/4262439/proceeding", program: "iwqos2007.txt", checked: true}
+- {n: 16, year: 2008, dates: "June 2-4, 2008", place: "Enschede, The Netherlands", web: "https://ieeexplore.ieee.org/xpl/conhome/4539655/proceeding", program: "iwqos2008.txt", checked: true}
+- {n: 17, year: 2009, dates: "July 13-15, 2009", place: "Charleston, SC, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/5201378/proceeding", program: "iwqos2009.txt", checked: true}
+- {n: 18, year: 2010, dates: "June 16-18, 2010", place: "Beijing, China", web: "https://ieeexplore.ieee.org/xpl/conhome/5529963/proceeding", program: "iwqos2010.txt", checked: true}
+- {n: 19, year: 2011, dates: "June 6-7, 2011", place: "San Jose, CA, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/5888726/proceeding", program: "iwqos2011.txt", checked: true}
+- {n: 20, year: 2012, dates: "June 4-5, 2012", place: "Coimbra, Portugal", web: "https://ieeexplore.ieee.org/xpl/conhome/6238030/proceeding", program: "iwqos2012.txt", checked: true}
+- {n: 21, year: 2013, dates: "June 3-4, 2013", place: "Montreal, Canada", web: "https://ieeexplore.ieee.org/xpl/conhome/6547087/proceeding", program: "iwqos2013.txt", checked: true}
+- {n: 22, year: 2014, dates: "May 26-27, 2014", place: "Hong Kong, China", web: "https://ieeexplore.ieee.org/xpl/conhome/6908148/proceeding", program: "iwqos2014.txt", checked: true}
+- {n: 23, year: 2015, dates: "June 15-16, 2015", place: "Portland, OR, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/7395993/proceeding", program: "iwqos2015.txt", checked: true}
+- {n: 24, year: 2016, dates: "June 20-21, 2016", place: "Beijing, China", web: "https://ieeexplore.ieee.org/xpl/conhome/7584862/proceeding", program: "iwqos2016.txt", checked: true}
+- {n: 25, year: 2017, dates: "June 14-16, 2017", place: "Vilanova i la Geltrú, Spain", web: "https://ieeexplore.ieee.org/xpl/conhome/7959754/proceeding", program: "iwqos2017.txt", checked: true}
+- {n: 26, year: 2018, dates: "June 4-6, 2018", place: "Banff, Canada", web: "https://ieeexplore.ieee.org/xpl/conhome/8613196/proceeding", program: "iwqos2018.txt", checked: true}
+- {n: 27, year: 2019, dates: "June 24-25, 2019", place: "Phoenix, AZ, USA", web: "https://doi.org/10.1145/3326285", program: "iwqos2019.txt", checked: true}
+- {n: 28, year: 2020, dates: "June 15-17, 2020", place: "Hangzhou, China (held online)", web: "https://ieeexplore.ieee.org/xpl/conhome/9203768/proceeding", program: "iwqos2020.txt", checked: true}
+- {n: 29, year: 2021, dates: "June 25-28, 2021", place: "Tokyo, Japan (held online)", web: "https://doi.org/10.1109/IWQOS52092.2021", program: "iwqos2021.txt", checked: true}
+- {n: 30, year: 2022, dates: "June 10-12, 2022", place: "Oslo, Norway", web: "https://doi.org/10.1109/IWQoS54832.2022", program: "iwqos2022.txt", checked: true}
+- {n: 31, year: 2023, dates: "June 19-21, 2023", place: "Orlando, FL, USA", web: "https://doi.org/10.1109/IWQoS57198.2023", program: "iwqos2023.txt", checked: true}
+- {n: 32, year: 2024, dates: "June 19-21, 2024", place: "Guangzhou, China", web: "https://doi.org/10.1109/IWQoS61813.2024", program: "iwqos2024.txt", checked: true}
+- {n: 33, year: 2025, dates: "July 2-4, 2025", place: "Gold Coast, Australia", web: "https://doi.org/10.1109/IWQoS65803.2025", program: "iwqos2025.txt", checked: true}
+- {n: 34, year: 2026, dates: "June 29 - July 2, 2026", place: "Istanbul, Turkey", web: "https://doi.org/10.1109/IWQoS70441.2026", program: "iwqos2026.txt", checked: true}

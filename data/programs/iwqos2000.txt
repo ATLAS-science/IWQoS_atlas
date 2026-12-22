@@ -1,0 +1,30 @@
+# IWQoS 2000
+# source: https://www.crossref.org/ (read 2026-12-22): 27 papers that dblp lacks (data/sources/extra-iwqos.tsv)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Fair queuing with in/out bit in core stateless networks | Masayoshi Nabeshima {Masayoshi Nabeshima Dblpjbxghdb}; T. Shimizu; Ikuo Yamasaki {Ikuo Yamasaki Dblpdhxdfei}
+Traffic shaping for end-to-end delay guarantees with EDF scheduling | Vijay Sivaraman {Vijay Sivaraman Dblpgdxgaej}; Fabio M. Chiussi {Fabio M. Chiussi Dblpehxfhgf}; Mário Gerla {Mario Gerla Dblpgxmariogerla}
+Minimum-latency dual-leaky-bucket shapers for packet multiplexers: theory and implementation | Andrea Francini {Andrea Francini Dblpdjxgffb}; Fabio M. Chiussi {Fabio M. Chiussi Dblpehxfhgf}
+Scalable service differentiation using purely end-to-end mechanisms: features and limitations | Thyagarajan Nandagopal {Thyagarajan Nandagopal Dblpnxthyaganandagopal}; Kang-Won Lee {Kang-Won Lee Dblpdgxcccayc}; Jia-Ru Li {Jia-Ru Li Dblpahxcdci}; Vaduvur Bharghavan {Vaduvur Bharghavan Dblpahxdfca}
+A scalable share differentiation architecture for elastic and real-time traffic | Albert Banchs {Albert Banchs Dblpbxalbertbanchs}; Robert Denda {Robert Denda Dblpidxebhb}
+Proportional differentiated services, part II: loss rate differentiation and packet dropping | Constantine Dovrolis {Constantine Dovrolis Dblpdxconstantinosdovrolis}; Parameswaran Ramanathan {Parameswaran Ramanathan Dblprxpramanathan}
+MLDA: a TCP-friendly congestion control framework for heterogeneous multicast environments | Dorgham Sisalem {Dorgham Sisalem Dblpedxidd}; Adam Wolisz {Adam Wolisz Dblpwxadamwolisz}
+Efficient QoS partition and routing of unicast and multicast | Dean H. Lorenz {Dean H. Lorenz Dblpejxcehi}; Ariel Orda {Ariel Orda Dblpgfxbbhf}; Danny Raz {Danny Raz Dblprxdannyraz}; Yuval Shavitt {Yuval Shavitt Dblpidxbjcc}
+Guaranteeing quality of service to packetised voice over the UMTS air interface | Fabrice Poppe {Fabrice Poppe Dblpcaxfccc}; Danny De Vleeschauwer {Danny De Vleeschauwer Dblpahxbejh}; Guido H. Petit {Guido H. Petit Dblpddxi}
+Impact of resource reservation on the distributed multi-path quality of service routing scheme | Yuan Zhong {Yuan Zhong Dblpcaxiaaa}; Xin Yuan {Xin Yuan Dblphixhbdyb}
+MPLS traffic engineering using enhanced minimum interference routing: an approach based on lexicographic max-flow | Koushik Kar {Koushik Kar Dblphcxjja}; Murali S. Kodialam {Murali S. Kodialam Dblpjjxfhii}; T. V. Lakshman {T. V. Lakshman Dblpedxcceh}
+QoS provisioning using a clearing house architecture | Chen-Nee Chuah {Chen-Nee Chuah Dblpehxeegf}; Lakshminarayanan Subramanian {Lakshminarayanan Subramanian Dblpifxfeab}; Randy H. Katz {Randy H. Katz Dblpkxrandyhkatz}; Anthony D. Joseph {Anthony D. Joseph Dblpdaxcdbh}
+A measurement-based analysis of expedited forwarding PHB mechanisms | Tiziana Ferrari {Tiziana Ferrari Dblpddxcedc}; Philip F. Chimento {Philip F. Chimento Dblpcagxjjaf}
+A TCP-friendly traffic marker for IP differentiated services | Azeem Feroz {Azeem Feroz Dblpbaxhgde}; Shivkumar Kalyanaraman {Shivkumar Kalyanaraman Dblpkxshivkumarkalyanaraman}; A. Rao
+Dynamic edge provisioning for core IP networks | Raymond R.-F. Liao {Raymond R.-F. Liao Dblpcjxdhcj}; Andrew T. Campbell {Andrew T. Campbell Dblpcxandrewtcampbell}
+A representation of network node QoS control policies using rule-based building blocks | Yasusi Kanada {Yasusi Kanada Dblpgdxdcbj}
+Integration of QoS guarantees into SMIL and its flexible implementation | Yoshimitsu Terashima; Keiichi Yasumoto {Keiichi Yasumoto Dblpggxccff}; Teruo Higashino {Teruo Higashino Dblphxteruohigashino}; Kota Abe {Kota Abe Dblpddxejcg}; Toshio Matsuura {Toshio Matsuura Dblpefxdhbh}; Kenichi Taniguchi {Kenichi Taniguchi Dblphbxcgbf}
+A policy based approach for QoS-on-demand over the Internet | Raju Rajan {Raju Rajan Dblpggxefcc}; Angela L. Chiu {Angela L. Chiu Dblpejxdbga}; Seyhan Civanlar {Seyhan Civanlar Dblpghxgddf}
+Application-level IP measurements for multimedia | Vilho Räisänen {Vilho Räisänen Dblpdbxdgjc}; J. Rosti
+On mapping of QoS between integrated services and differentiated services | Tijani Chahed {Tijani Chahed Dblpbixgf}; Gérard Hebuterne {Gérard Hebuterne Dblpchxchdf}; Caroline Fayet {Caroline Fayet Dblpacxdaaa}
+Service guarantees in the Internet: differentiated services approach | Hemant M. Chaskar {Hemant M. Chaskar Dblphexecdb}; Eleni Dimitriou {Eleni Dimitriou Dblpcbhxhaei}; Rayadurgam Ravikanth {Rayadurgam Ravikanth Dblpbcixhjjg}
+A quality of service architecture that combines resource reservation and application adaptation | Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Alain Roy {Alain Roy Dblprxalanjroy}; Volker Sander {Volker Sander Dblpifxbibg}
+Of packets and people: a user-centered approach to quality of service | Anna Bouch {Anna Bouch Dblpjjxegfd}; Martina Angela Sasse {Martina Angela Sasse Dblpsxmasasse}; Hermann de Meer {Hermann de Meer Dblpmxhermanndemeer}
+Distributed QoS compilation and runtime instantiation | Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}; Duangdao Wichadakul {Duangdao Wichadakul Dblpjfxide}; Dongyan Xu {Dongyan Xu Dblpfjxffdj}
+Towards a theory of differentiated services | Huan Ren {Huan Ren Dblpaexeecc}; Kihong Park {Kihong Park Dblppxkihongpark}
+Tradeoffs in designing networks with end-to-end statistical QoS guarantees | Jörg Liebeherr {Jörg Liebeherr Dblplxjliebeherr}; Stephen D. Patek {Stephen D. Patek Dblpegxbicb}; Erhan Yilmaz {Erhan Yilmaz Dblpecxdbhc}
+Multi-class latency-bounded Web services | Vikram Kanodia {Vikram Kanodia Dblpgixbhfg}; Edward W. Knightly {Edward W. Knightly Dblpkxewknightly}

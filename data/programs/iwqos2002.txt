@@ -1,0 +1,30 @@
+# IWQoS 2002
+# source: https://www.crossref.org/ (read 2026-12-22): 27 papers that dblp lacks (data/sources/extra-iwqos.tsv)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+QoS-driven server migration for Internet data centers | Supranamaya Ranjan {Supranamaya Ranjan Dblphbxbdbg}; Jerome A. Rolia {Jerome A. Rolia Dblprxjerryrolia}; Huirong Fu {Huirong Fu Dblpiaxgjfe}; Edward W. Knightly {Edward W. Knightly Dblpkxewknightly}
+An observation-based approach towards self-managing Web servers | Prashant Pradhan {Prashant Pradhan Dblpjexfjjj}; Renu Tewari {Renu Tewari Dblpgdxeecj}; Sambit Sahu {Sambit Sahu Dblphgxbfh}; Abhishek Chandra {Abhishek Chandra Dblpjhxdgci}; Prashant J. Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}
+An adaptive control framework for QoS guarantees and its application to differentiated caching | Ying Lu {Ying Lu Dblplxyingluaaac}; Tarek F. Abdelzaher {Tarek F. Abdelzaher Dblpaxtarekfabdelzaher}; Chenyang Lu {Chenyang Lu Dblpiixgid}; Gang Tao {Gang Tao Dblpabxgdid}
+Defending against distributed denial-of-service attacks with max-min fair server-centric router throttles | David K. Y. Yau {David K. Y. Yau Dblpehxfjaf}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}; Feng Liang {Feng Liang Dblpfexgicb}
+Mitigation of DoS attacks through QoS regulation | Aman Garg {Aman Garg Dblpecxdcfj}; A. L. Narasimha Reddy {A. L. Narasimha Reddy Dblprxalnarasimhareddy}
+Simplification of network dynamics in large systems | Xiaojun Lin {Xiaojun Lin Dblpdixfjfhyb}; Ness B. Shroff {Ness B. Shroff Dblpghxbjjb}
+End-to-end delay guarantees for multiple-channel schedulers | Jorge A. Cobb {Jorge A. Cobb Dblpcxjacobb}; Miaohua Lin {Miaohua Lin Dblpcexgiaa}
+Aliquem: a novel DRR implementation to achieve better latency and fairness at O(1) complexity | Luciano Lenzini {Luciano Lenzini Dblplxlucianolenzini}; Enzo Mingozzi {Enzo Mingozzi Dblpafxbedd}; Giovanni Stea {Giovanni Stea Dblpbcxcfjg}
+The performance of GPS and EDF with temporary sessions | Matthew Andrews {Matthew Andrews Dblpaxmatthewandrews}; Lisa Zhang {Lisa Zhang Dblpzxlisazhangyb}
+Probe-based admission control for multicast | Ignacio Más {Ignacio Más Dblpefxgbcc}; Viktória Fodor {Viktória Fodor Dblpcixdbd}; Gunnar Karlsson {Gunnar Karlsson Dblphbxfbha}
+A graph theoretic approach to bounding delay in proxy-assisted, end-system multicast | Naceur Malouch {Naceur Malouch Dblpgbxchjg}; Zhen Liu {Zhen Liu Dblphhxdfyb}; Dan Rubenstein {Dan Rubenstein Dblprxdanrubenstein}; Sambit Sahu {Sambit Sahu Dblphgxbfh}
+A case for tree evolution in QoS multicasting | Anirban Chakrabarti {Anirban Chakrabarti Dblpigxdece}; Aaron Striegel {Aaron Striegel Dblpecxgiha}; G. Manimaran {G. Manimaran Dblpmxgmanimaran}
+A SLA framework for QoS provisioning and dynamic capacity allocation | Rahul Garg {Rahul Garg Dblpffxbcei}; Huzur Saran {Huzur Saran Dblpsxhuzursaran}; Ramandeep S. Randhawa {Ramandeep S. Randhawa Dblpgcxhcga}; Manpreet Singh
+Robust bandwidth allocation strategies | Oliver Heckmann {Oliver Heckmann Dblpcexfhbc}; Jens B. Schmitt {Jens B. Schmitt Dblpsxjensbschmitt}; Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+A scalable and robust solution for bandwidth allocation | Sridhar Machiraju {Sridhar Machiraju Dblpeexbigd}; Mukund Seshadri {Mukund Seshadri Dblpgixgccd}; Ion Stoica {Ion Stoica Dblpsxionstoica}
+QoS-aware component frameworks | Miguel A. de Miguel {Miguel A. de Miguel Dblpifxhacd}; José F. Ruiz {José F. Ruiz Dblpfhxfghg}; Marisol García-Valls {Marisol García-Valls Dblpjbxccbi}
+Operating system support for network control: a virtual network interface approach for end-host OSs | Takashi Okumura {Takashi Okumura Dblpjaxfjcg}; Daniel Mossé {Daniel Mossé Dblpmxdanielmosse}; Masaki Minami {Masaki Minami Dblpjhxehjb}; Osamu Nakamura {Osamu Nakamura Dblpadxjce}
+A QoS framework for clusters to support applications with resource adaptivity and predictable performance | Sandhya Senapathi; Dhabaleswar K. Panda {Dhabaleswar K. Panda Dblppxdhabaleswarkpanda}; Donald L. Stredney {Donald L. Stredney Dblpbaxgdfi}; Han-Wei Shen {Han-Wei Shen Dblpgbxgicj}
+Supporting low latency TCP-based media streams | Ashvin Goel {Ashvin Goel Dblpgxashvingoel}; Charles Krasic {Charles Krasic Dblpcixejbi}; Kang Li {Kang Li Dblplxkanglib}; Jonathan Walpole {Jonathan Walpole Dblpfaxdeed}
+The packet size dependence of packet pair like methods | Attila Pásztor {Attila Pásztor Dblpbaxeaif}; Darryl Veitch {Darryl Veitch Dblpafxccg}
+Performance evaluation of a QoS-aware framework for providing tunable consistency and timeliness | Sudha Krishnamurthy {Sudha Krishnamurthy Dblpbfxbeie}; William H. Sanders {William H. Sanders Dblpsxwilliamhsanders}; Michel Cukier {Michel Cukier Dblpcxmichelcukier}
+Achieving efficient channel utilization and weighted fairness for data communications in IEEE 802.11 WLAN under the DCF | Daji Qiao {Daji Qiao Dblpdcxcdfi}; Kang G. Shin {Kang G. Shin Dblpsxkanggshin}
+Assured and expedited forwarding extensions for IEEE 802.11 wireless LAN | Albert Banchs {Albert Banchs Dblpbxalbertbanchs}; Markus Radimirsch {Markus Radimirsch Dblpdhxcibc}; Xavier Costa-Pérez {Xavier Costa-Pérez Dblpecxcfhj}
+Quality of service scheduling in cable and broadband wireless access systems | Mohammed Hawa {Mohammed Hawa Dblpdfxeghi}; David W. Petr {David W. Petr Dblpfjxjch}
+Experiences with evaluating network QoS for IP telephony | A. Bearden; Lorraine Denby {Lorraine Denby Dblpbcgxjajc}; Bengi Karaçali {Bengi Karaçali Dblpjdxebdg}; Jean Meloche {Jean Meloche Dblpffxbfgi}; David T. Stott {David T. Stott Dblphcxgbej}
+Speech recognition performance as an effective perceived quality predictor | Wenyu Jiang {Wenyu Jiang Dblpfdxgfac}; Henning Schulzrinne {Henning Schulzrinne Dblpsxhenningschulzrinne}
+Resource management for IP telephony networks | Matthew C. Caesar {Matthew C. Caesar Dblpajxdie}; Dipak Ghosal {Dipak Ghosal Dblpffxeech}; Randy H. Katz {Randy H. Katz Dblpkxrandyhkatz}

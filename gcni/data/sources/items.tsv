@@ -1,0 +1,12 @@
+# One row per programme item of GCNI. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://gcni-workshop.github.io/gcni-workshop-2026/
+2026	talk	Organizing committee	Yuxiang Hu [organizer]#10/2773-4	https://gcni-workshop.github.io/gcni-workshop-2026/
+2026	session	Cloud and Edge Networks		https://gcni-workshop.github.io/gcni-workshop-2026/
+2026	paper	Dynamic Malicious Encrypted Traffic Detection via Temporal Knowledge Graph in Cloud-Edge Networks	Qilong Huang#153/4681;Zihao Wang#148/9655;Yuxiang Hu#10/2773-4;Le Tian#19/5319-2;Yufei Zhu#183/1629;Menglong Li#36/8247	https://dblp.org/rec/conf/iwqos/HuangWHTZL26
+2026	paper	MiniQ: Minimizing Tail Latency for Cloud SFCs with Queuing-aware Execution Planning	Weijia Yu#310/3923;Wei Zhang#10/4661;Guoyuan Li#06/7019;Wendi Feng#222/5921;Jianjun Chang#402/3956	https://dblp.org/rec/conf/iwqos/YuZLFC26
+2026	paper	Toward Communication-Sensing Integrated Cloud-Network Monitoring: Real-Time Vibration Event Recognition on Underground Optical Cables	Wanchang Jiang#00/1095;Yuan Huang#15/8391	https://dblp.org/rec/conf/iwqos/JiangH26
+2026	session	Machine Learning Model Training		https://gcni-workshop.github.io/gcni-workshop-2026/
+2026	paper	CEINR: Critical Element-aware In-Network Recovery for Distributed Machine Learning	Jixing Yang#151/9385;Shuran Zhang#45/8134;Zehua Guo#145/8541;Songshi Dou#276/2394;Jianye Wang#177/9419	https://dblp.org/rec/conf/iwqos/YangZGDW26
+2026	paper	VerbSight: Proactive Traffic Demand Forecasting for RDMA-based Generative Model Training Clusters	Yi Yue#119/8573-1;Zhengxin Han#445/3126;Shuai Zhang#71/208;Ying Liu#91/112;Yapeng Wang#39/8332;Xiongyan Tang#186/3352	https://dblp.org/rec/conf/iwqos/YueHZLWT26
+2026	paper	Critical Layer-aware Distributed Machine Learning	Shuran Zhang#45/8134;Zehua Guo#145/8541;Jiaxin Tan#276/8169;Zihao Huang#244/4353;Chong Wu#42/5085-10;Chao Yao#99/6747	https://dblp.org/rec/conf/iwqos/ZhangGTHWY26

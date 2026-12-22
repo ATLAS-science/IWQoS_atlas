@@ -1,0 +1,238 @@
+{
+ "year": 2004,
+ "source": "https://mailman.postel.org/pipermail/end2end-interest/2004-April/004106.html",
+ "read": "2026-12-22",
+ "note": "the names of the sessions come from the records of the proceedings in Crossref",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote talk on sensor networks",
+     "authors": [
+      "Andrew T. Campbell {Andrew T. Campbell Dblpcxandrewtcampbell}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Keynote talk",
+     "authors": [
+      "Hui Zhang {Hui Zhang Dblpzxhuizhangb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "New Frontiers in Quality of Service",
+     "authors": [
+      "Srinivasan Keshav {Srinivasan Keshav Dblpfjxhdj} [chair]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ad hoc, wireless, mobile and sensor networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Enhancing mobile QoS based on movement contracts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust communications for sensor networks in hostile environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed on-line schedule adaptation for balanced slot allocation in wireless ad hoc networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mobility assisted optimal routing in noninterfering mobile ad hoc networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Web servers and E-commerce provisioning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Decay function model for resource configuration and adaptive allocation on Internet servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Yaksha: a self-tuning controller for managing the performance of 3-tiered Web sites",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provisioning servers in the application tier for e-commerce systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Triage: performance isolation and differentiation for storage systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Packet scheduling and queue management",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coordinated aggregate scheduling for improving end-to-end delay performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Local flow separation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A simple FIFO-based scheme for differentiated loss guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Delay bound Guarantees with WFQ-based CBQ discipline",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network calculus meets queueing theory -a simulation based approach to bounded queues",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network QoS: specification, monitoring and bandwidth allocation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Service performance monitoring for EGPRS networks based on treatment classes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Service quality measurements for IPv6 inter-networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A mechanism for equitable bandwidth allocation under QoS and budget constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards a formal model for QoS specification and handling in networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Backward connection preemption in multiclass QoS-aware networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multimedia streaming and content distribution",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On quality-of-service and energy consumption tradeoffs in FEC-encoded audio streaming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incentive mechanism for peer-to-peer media streaming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards content distribution networks with latency guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Policy-driven multifile distribution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network topologies, overlays and P2P",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Small world overlay P2P networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Topology design for service overlay networks with bandwidth guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maxmin overlay multicast: rate allocation and tree construction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Service availability: a new approach to characterize IP backbone topologies",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "QoS, TCP and applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Paving the first mile for QoS-dependent applications and appliances",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Client-centered energy and delay analysis for TCP downloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Single-service quality differentiation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Where packet traces meet speech samples: an instrumental approach to perceptual QoS evaluation of VoIP",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcxandrewtcampbell": "c/AndrewTCampbell",
+  "Dblpzxhuizhangb": "z/HuiZhang1",
+  "Dblpfjxhdj": "59/739"
+ }
+}

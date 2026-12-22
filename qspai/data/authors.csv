@@ -1,0 +1,21 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:aakanksha-sharaff-dblpbhhxgifc,Aakanksha Sharaff,,1,0,0,0,0,0,0,2026,2026,2026,1,3,high,one spelling of the name
+name:amartya-hatua-dblpbfdxbjbc,Amartya Hatua,,1,0,0,0,0,0,0,2026,2026,2026,3,1,high,one spelling of the name
+name:asli-tuncay-atalay-dblpdcdxjcjb,Asli Tunçay Atalay,,1,0,0,0,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
+name:badri-narayan-subudhi-dblpbexgeei,Badri Narayan Subudhi,,1,0,0,0,0,0,0,2026,2026,2026,3,1,high,one spelling of the name
+name:gokhan-ince-dblpdcxbccd,Gökhan Ince,,1,0,0,0,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
+name:mehmet-ali-sarikaya-dblpcacxhcde,Mehmet Ali Sarikaya,,1,0,0,0,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
+name:mousa-al-kfairy-dblpcedxaicj,Mousa Al-Kfairy,,1,0,0,0,0,0,0,2026,2026,2026,2,2,high,one spelling of the name
+name:neetish-kumar-chandrakar,Neetish Kumar Chandrakar,,1,0,0,0,0,0,0,2026,2026,2026,1,3,high,one spelling of the name
+name:omar-alfandi-dblpbixfbbg,Omar Alfandi,,1,0,0,0,0,0,0,2026,2026,2026,2,2,high,one spelling of the name
+name:omur-fatmanur-erzurumluoglu-dblpdihxbafg,Omur Fatmanur Erzurumluoglu,,1,0,0,0,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
+name:ozgur-atalay-dblpbihxfbcc,Ozgur Atalay,,1,0,0,0,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
+name:reem-salem-dblpbiexbjif,Reem Salem,,1,0,0,0,0,0,0,2026,2026,2026,2,2,high,one spelling of the name
+name:utkarsh-chandra,Utkarsh Chandra,,1,0,0,0,0,0,0,2026,2026,2026,3,1,high,one spelling of the name
+name:vinit-jakhetiya-dblpchxjifa,Vinit Jakhetiya,,1,0,0,0,0,0,0,2026,2026,2026,3,1,high,one spelling of the name
+name:ahcene-bounceur-dblpffxbagf,Ahcène Bounceur,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:akanksha-saini-dblpcafxhjaj,Akanksha Saini,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:mithun-mukherjee-dblpdjxicjiyb,Mithun Mukherjee,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:pranav-m-pawar-dblpbcdxjffa,Pranav M. Pawar,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:raja-muthalagu-dblpcbgxiffj,Raja Muthalagu,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:zhigeng-pan-dblpidxidij,Zhigeng Pan,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"

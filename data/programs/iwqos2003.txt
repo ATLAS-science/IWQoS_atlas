@@ -1,0 +1,42 @@
+# IWQoS 2003
+# source: https://dblp.org/db/conf/iwqos/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://mailman.postel.org/pipermail/end2end-interest/2003-April/003012.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 27 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Analysis and Modeling | 
+Network Characteristics: Modelling, Measurements, and Admission Control | Dinan Gunawardena {Dinan Gunawardena Dblpjdxddbj}; Peter B. Key {Peter B. Key Dblpccxdefi}; Laurent Massoulié {Laurent Massoulié Dblpfixebda}
+Statistical Characterization for Per-hop QoS | Mohamed A. El-Gendy {Mohamed A. El-Gendy Dblpfhxhcg}; Abhijit Bose {Abhijit Bose Dblpidxdcfd}; Haining Wang {Haining Wang Dblpibxeadgyb}; Kang G. Shin {Kang G. Shin Dblpsxkanggshin}
+Performance Analysis of Server Sharing Collectives for Content Distribution | Daniel A. M. Villela {Daniel A. M. Villela Dblpbjcxagfj}; Dan Rubenstein {Dan Rubenstein Dblprxdanrubenstein}
+An Approximation of the End-to-End Delay Distribution | Han S. Kim {Han S. Kim Dblpfixdadg}; Ness B. Shroff {Ness B. Shroff Dblpghxbjjb}
+@session Resource Allocation and Admission Control | 
+Price-Based Resource Allocation in Wireless Ad Hoc Networks | Yuan Xue {Yuan Xue Dblpebxffcgyb}; Baochun Li {Baochun Li Dblplxbaochunli}; Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}
+On Achieving Fairness in the Joint Allocation of Processing and Bandwidth Resources | Yunkai Zhou {Yunkai Zhou Dblpdgxddj}; Harish Sethu {Harish Sethu Dblpjexfgag}
+Distributed Admission Control for Heterogeneous Multicast with Bandwidth Guarantees | Sudeept Bhatnagar {Sudeept Bhatnagar Dblpibxeiii}; Badri Nath {B. R. Badrinath Dblpbxbrbadrinath}; Arup Acharya {Arup Acharya Dblpbdxfiaj}
+@session Multimedia and Incentives | 
+Subjective Impression of Variations in Layer Encoded Videos | Michael Zink {Michael Zink Dblpbexfajc}; Oliver Künzel {Oliver Künzel Dblpabxcfb}; Jens B. Schmitt {Jens B. Schmitt Dblpsxjensbschmitt}; Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+A Moving Average Predictor for Playout Delay Control in VoIP | Víctor M. Ramos R. {Víctor M. Ramos R. Dblprxvmramosr}; Chadi Barakat {Chadi Barakat Dblpgdxfffj}; Eitan Altman {Eitan Altman Dblpaxeitanaltman}
+To Play or to Control: A Game-Based Control-Theoretic Approach to Peer-to-Peer Incentive Engineering | Weihong Wang {Weihong Wang Dblpicxdffj}; Baochun Li {Baochun Li Dblplxbaochunli}
+@session Routing | 
+Routing and Grooming in Two-Tier Survivable Optical Mesh Networks | Somdip Datta {Somdip Datta Dblpedxhjc}; Subir Biswas {Subir Biswas Dblpbdxheehyc}; Sudipta Sengupta {Sudipta Sengupta Dblpiixeiij}; Debanjan Saha {Debanjan Saha Dblphjxfacc}
+Fast Network Re-optimization Schemes for MPLS and Optical Networks | Randeep Bhatia {Randeep Bhatia Dblpfdxffhf}; Murali S. Kodialam {Murali S. Kodialam Dblpjjxfhii}; T. V. Lakshman {T. V. Lakshman Dblpedxcceh}
+HMP: Hotspot Mitigation Protocol for Mobile Ad hoc Networks | Seoung-Bum Lee {Seoung-Bum Lee Dblpacxefdc}; Andrew T. Campbell {Andrew T. Campbell Dblpcxandrewtcampbell}
+@session Dependability and Fault Tolerance | 
+Improving Dependability of Real-Time Communication with Preplanned Backup Routes and Spare Resource Pool | Songkuk Kim {Songkuk Kim Dblphixcabi}; Kang G. Shin {Kang G. Shin Dblpsxkanggshin}
+Fault Tolerance in Networks with an Advance Reservation Service | Lars-Olof Burchard {Lars-Olof Burchard Dblpbxloburchard}; Marc Droste-Franke {Marc Droste-Franke Dblpfhxbidf}
+@session Panel | 
+@panel QoS in Demand: Who Needs it Anyway? | Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce} [chair]
+@session Availability and Dependability | 
+Failure Insensitive Routing for Ensuring Service Availability | Srihari Nelakuditi {Srihari Nelakuditi Dblpnxsriharinelakuditi}; Sanghwan Lee {Sanghwan Lee Dblpegxegigyc}; Yinzhe Yu {Yinzhe Yu Dblpdbxehig}; Zhi-Li Zhang {Zhi-Li Zhang Dblpahxfjaf}
+Network Availability Based Service Differentiation | Mathilde Durvy {Mathilde Durvy Dblpiixeahh}; Christophe Diot {Christophe Diot Dblpjixhdj}; Nina Taft {Nina Taft Dblptxninataft}; Patrick Thiran {Patrick Thiran Dblptxpthiran}
+Quality of Availability: Replica Placement for Widely Distributed Systems | Giwon On {Giwon On Dblpggxcecd}; Jens B. Schmitt {Jens B. Schmitt Dblpsxjensbschmitt}; Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+@session Web Services | 
+Using Latency Quantiles to Engineer QoS Guarantees for Web Services | Ulrich Fiedler {Ulrich Fiedler Dblpigxbdfh}; Bernhard Plattner {Bernhard Plattner Dblphfxgbbf}
+DotQoS - A QoS Extension for .NET Remoting | Andreas Ulbrich {Andreas Ulbrich Dblpijxbbic}; Torben Weis {Torben Weis Dblpdjxgafh}; Kurt Geihs {Kurt Geihs Dblpgxkurtgeihs}; Christian Becker {Christian Becker Dblpbxchristianbecker}
+Dynamic Resource Allocation for Shared Data Centers Using Online Measurements | Abhishek Chandra {Abhishek Chandra Dblpjhxdgci}; Weibo Gong {Weibo Gong Dblpgxweibogong}; Prashant J. Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}
+@session Rate-based QoS | 
+Providing Deterministic End-to-End Fairness Guarantees in Core-Stateless Networks | Jasleen Kaur {Jasleen Kaur Dblpcfxfdbyb}; Harrick M. Vin {Harrick M. Vin Dblpvxharrickmvin}
+Per-domain Packet Scale Rate Guarantee for Expedited Forwarding | Yuming Jiang {Yuming Jiang Dblpfcxbeg}
+On Achieving Weighted Service Differentiation: An End-to-End Perspective | Hung-Yun Hsieh {Hung-Yun Hsieh Dblpghxcfi}; Kyu-Han Kim {Kyu-Han Kim Dblpbaxfjaa}; Raghupathy Sivakumar {Raghupathy Sivakumar Dblpdgxfabd}
+@session Storage | 
+Online Response Time Optimization of Apache Web Server | Xue Liu {Xue Liu Dblplxxueliu}; Lui Sha {Lui Sha Dblpghxfcic}; Yixin Diao {Yixin Diao Dblpeixghbj}; Steve Froehlich {Steve Froehlich Dblpccxfgid}; Joseph L. Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}; Sujay S. Parekh {Sujay S. Parekh Dblphixfeba}
+A Practical Learning-Based Approach for Dynamic Storage Bandwidth Allocation | Vijay Sundaram {Vijay Sundaram Dblpjfxbbif}; Prashant J. Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}
+CacheCOW: QoS for Storage System Caches | Pawan Goyal {Pawan Goyal Dblphhxcdahyb}; Divyesh Jadav {Divyesh Jadav Dblphhxfeaa}; Dharmendra S. Modha {Dharmendra S. Modha Dblpghxbaai}; Renu Tewari {Renu Tewari Dblpgdxeecj}

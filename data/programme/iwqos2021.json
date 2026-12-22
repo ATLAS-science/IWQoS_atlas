@@ -1,0 +1,795 @@
+{
+ "year": 2021,
+ "source": "https://duetone.org/iwqos21/day/1",
+ "read": "2026-12-22",
+ "note": "days 2, 3 and 4 are at /day/2, /day/3 and /day/4; the names of sessions 4, 9, 13 and 14 are not known",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [
+    "Hitoshi Asaeda {Hitoshi Asaeda Dblphjxbfcf}",
+    "Wenjing Lou {Wenjing Lou Dblphdxdghd}",
+    "Jiannong Cao {Jiannong Cao Dblpcxjiannongcao}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Challenges in Developing B5G/6G Communication Systems",
+     "authors": [
+      "Hideyuki Tokuda {Hideyuki Tokuda Dblpebxghj}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Enhancing Scalability and Liquidation in QoS Lightning Networks",
+     "authors": [
+      "Jie Wu {Jie Wu Dblpwxjiewub}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Edge Computing Meets Mission-critical Industrial Applications",
+     "authors": [
+      "Albert Y. Zomaya {Albert Y. Zomaya Dblpzxalbertyzomaya}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Brain-inspired Networking and QoE Control",
+     "authors": [
+      "Masayuki Murata {Masayuki Murata Dblpjjxeajcyb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Industrial Talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Improving QoE in the cloud native era - Issues in Edge Computing and Multi-Access Convergence",
+     "authors": [
+      "Miya Kohno {Miya Kohno Dblpcajxjahb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Video Streaming",
+   "chairs": [
+    "Vijay Gopalakrishnan {Vijay Gopalakrishnan Dblpcjxbghg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimizing Quality of Experience for Long-Range UAS Video Streaming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QoS-Aware Network Energy Optimization for Danmu Video Streaming in WiFi Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding and Improving User Engagement in Adaptive Video Streaming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Soudain: Online Adaptive Profile Configuration for Real-time Video Analytics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Transport & Security",
+   "chairs": [
+    "Danda B. Rawat {Danda B. Rawat Dblphjxcfjh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ASAP: Anti-Spoofing Aphorism Using Path-analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lightning: A Practical Building Block for RDMA Transport Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MASK: Practical Source and Path Verification based on Multi-AS-Key",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Federated Learning",
+   "chairs": [
+    "Baochun Li {Baochun Li Dblplxbaochunli}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FedEraser: Enabling Efficient Client-Level Data Removal from Federated Learning Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BatFL: Backdoor Detection on Federated Learning in e-Health",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Federated Learning on Device Heterogeneity with A Sampling Strategy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Glint: Decentralized Federated Graph Learning with Traffic Throttling and Flow Scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4",
+   "chairs": [
+    "Zehua Guo {Zehua Guo Dblpbefxifeb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Gost: Enabling Efficient Spatio-Temporal GPU Sharing for Network Function Virtualization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A-DDPG: Attention Mechanism-based Deep Reinforcement Learning for NFV",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Chain-Aware Scaling Detection in NFV with Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LightNF: Simplifying Network Function Offloading in Programmable Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Blockchain & Security",
+   "chairs": [
+    "Jinsong Han {Jinsong Han Dblpjgxggag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Secure and Scalable QoS for Critical Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Novel Proof-of-Reputation Consensus for Storage Allocation in Edge Blockchain Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Transactions Relay in Blockchain Networks via Reputation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Protecting Your Offloading Preference: Privacy-aware Online Computation Offloading in Mobile Blockchain",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Cloud & Storage",
+   "chairs": [
+    "Claudio Righetti {Claudio E. Righetti Dblpfdxcbch}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards Private Similarity Query based Healthcare Monitoring over Digital Twin Cloud Platform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Secure Outsourced Top-k Selection Queries against Untrusted Cloud Service Providers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EC-Scheduler: A Load-Balanced Scheduler to Accelerate the Straggler Recovery for Erasure Coded Storage Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Proactive Failure Tolerant Mechanism for SSDs Storage Systems based on Unsupervised Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: System & Memory",
+   "chairs": [
+    "Jun Li"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Supporting Flow-Cardinality Queries with O(1) Time Complexity in High-speed Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practical Root Cause Localization for Microservice Systems via Trace Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load Balancing in Heterogeneous Server Clusters: Insights From a Product-Form Queueing Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AIR: An AI-based TCAM Entry Replacement Scheme for Routers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Traffic Analytics & Engineering",
+   "chairs": [
+    "Kui Wu {Kui Wu Dblpwxkuiwu}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Byte-Label Joint Attention Learning for Packet-grained Network Traffic Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DarkTE: Towards Dark Traffic Engineering in Data Center Networks with Ensemble Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BCAC: Batch Classifier based on Agglomerative Clustering for traffic classification in a backbone network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Fine-Grained Website Fingerprinting via Encrypted Traffic Analysis with Deep Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9",
+   "chairs": [
+    "Shui Yu {Shui Yu Dblpjaxdfhfyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Privacy-Preserving Optimal Recovering for the Nearly Exhausted Payment Channels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Privacy-Preserving Approximate Top-k Nearest Keyword Queries over Encrypted Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Behavior Privacy Preserving Method towards RF Sensing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differential Privacy-Preserving User Linkage across Online Social Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10: Edge Computing",
+   "chairs": [
+    "Fangxin Wang {Fangxin Wang Dblpbecxadfb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Neuron Manifold Distillation for Edge Deep Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computation Offloading Scheduling for Deep Neural Network Inference in Mobile Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Drag-JDEC: A Deep Reinforcement Learning and Graph Neural Network-based Job Dispatching Model in Edge Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Joint D2D Collaboration and Task Offloading for Edge Computing: A Mean Field Graph Approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11: Reinforcement Learning",
+   "chairs": [
+    "En Wang {En Wang Dblpjexbagbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DATE: Disturbance-Aware Traffic Engineering with Reinforcement Learning in Software-Defined Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Multi-objective Reinforcement Learning Perspective on Internet Congestion Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Throughput Maximization for Wireless Powered Communication: Reinforcement Learning Approaches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed and Adaptive Traffic Engineering with Deep Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12: IoT & Data Processing",
+   "chairs": [
+    "Anurag Kumar {Anurag Kumar Dblpddxchebyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "EXTRA: An Experience-driven Control Framework for Distributed Stream Data Processing with a Variable Number of Threads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Isolayer: The Case for an IoT Protocol Isolation Layer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "No Wait, No Waste: A Novel and Efficient Coordination Algorithm for Multiple readers in RFID Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Snapshot for IoT: Adaptive Measurement for Multidimensional QoS Resources",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 13",
+   "chairs": [
+    "Yifei Zhu {Yifei Zhu Dblpbhexcbgjyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HierTopo: Towards High-Performance and Efficient Topology Optimization for Dynamic Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "wCompound: Enhancing Performance of Multipath Transmission in High-speed and Long Distance Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Demystifying the Relationship Between Network Latency and Mobility on High-Speed Rails: Measurement and Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time-expanded Method Improving Throughput in Dynamic Renewable Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 14",
+   "chairs": [
+    "Jian Li {Jian Li Dblpddxfeeiydb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Eunomia: Efficiently Eliminating Abnormal Results in Distributed Stream Join Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Outlier Value Effects in Sparse Urban CrowdSensing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PQR: Prediction-supported Quality-aware Routing for Uninterrupted Vehicle Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ChirpMu: Chirp Based Imperceptible Information Broadcasting with Music",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 15: Mobile and Wireless Networks",
+   "chairs": [
+    "Dan Wang {Dan Wang Dblpcdxcagayc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CUP: Cellular Ultra-light Probe-based Available Bandwidth Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Charging on the Move: Scheduling Static Chargers with Tunable Power for Mobile Devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stateful-BBR - An Enhanced TCP for Emerging High-Bandwidth Mobile Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IMP: Impedance Matching Enhanced Power-Delivered-to-Load Optimization for Magnetic MIMO Wireless Power Transfer System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 16: Data & Processing",
+   "chairs": [
+    "Hanhua Chen {Hanhua Chen Dblpfexcjda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FairCrowd: Fair Human Face Dataset Sampling via Batch-Level Crowdsourcing Bias Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When Virtual Network Operator Meets E-Commerce Platform: Advertising via Data Reward",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FedACS: Federated Skewness Analytics in Heterogeneous Decentralized Data Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GraphCP: An I/O-Efficient Concurrent Graph Processing Framework",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Papers 1: Videos, Memory, and Data Center",
+   "chairs": [
+    "Anna Lina Ruscelli {Anna Lina Ruscelli Dblpigxgcb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ReCLive: Real-Time Classification and QoE Inference of Live Video Streaming Services",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multivariate Time Series Forecasting exploiting Tensor Projection Embedding and Gated Memory Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Smartbuf: An Agile Memory Management for Shared-Memory Switches in Datacenters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Workload Migration across Distributed Data Centers under Electrical Load Shedding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Crowd-driven Dynamic Neural Architecture Searching Approach to Quality-aware Streaming Disaster Damage Assessment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multipath-aware TCP for Data Center Traffic Load-balancing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Papers 2: Learning-based Approaches",
+   "chairs": [
+    "Yanjiao Chen {Yanjiao Chen Dblpfaxbafig}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Can Online Learning Increase the Reliability of Extreme Mobility Management?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SuperClass: A Deep Duo-Task Learning Approach to Improving QoS in Image-driven Smart Urban Sensing Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SeqAD: An Unsupervised and Sequential Autoencoder Ensembles based Anomaly Detection Framework for KPI",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DeepDelivery: Leveraging Deep Reinforcement Learning for Adaptive IoT Service Delivery",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LCL: Light Contactless Low-delay Load Monitoring via Compressive Attentional Multi-label Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GreenTE.ai: Power-Aware Traffic Engineering via Deep Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Papers 3",
+   "chairs": [
+    "Aniruddh Rao Kabbinale {Aniruddh Rao Kabbinale Dblpcbixfdie}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Revisiting Double-Spending Attacks on the Bitcoin Blockchain: New Findings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BESURE: Blockchain-Based Cloud-Assisted eHealth System with Secure Data Provenance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cumulus: A Secure BFT-based Sidechain for Off-chain Scaling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust P2P Connectivity Estimation for Permissionless Bitcoin Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated Quality of Service Monitoring for 5G and Beyond Using Distributed Ledgers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coded Matrix Chain Multiplication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Papers 4: Edge and Cloud",
+   "chairs": [
+    "Huaming Wu {Huaming Wu Dblpaaxeffi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online Cloud Resource Provisioning Under Cost Budget for QoS Maximization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FuzzySkyline: QoS-Aware Fuzzy Skyline Parking Recommendation Using Edge Traffic Facilities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Robust Multi-Tenant Clouds Through Multi-Constrained VM Placement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Joint Resource Placement and Task Dispatching in Mobile Edge Computing across Timescales",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robustness-Aware Real-Time SFC Routing Update in Multi-Tenant Clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Joint Service Placement for Maximizing the Social Welfare in Edge Federation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Papers 5: Performance Modeling and Measurements",
+   "chairs": [
+    "Yuchao Zhang {Yuchao Zhang Dblpecxhgheye}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Reality-Conforming Approach for QoS Performance Analysis of AFDX in Cyber-Physical Avionics Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Controlling the Maximum Link Estimation Error in Network Performance Tomography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuous Flow Measurement with SuperFlow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clean: Minimize Switch Queue Length via Transparent ECN-proxy in Campus Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Hardware Content Router: Architecture, Modeling and Performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FlexNF: Flexible Network Function Orchestration on the Programmable Data Plane",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Papers 6: Wireless, Scheduling, and Security",
+   "chairs": [
+    "Peng Li {Peng Li Dblpidxgdfdybh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Designing Approximate and Deployable SRPT Scheduler: A Unified Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Secure and Efficient Task Matching with Multi-keyword in Multi-requester and Multi-worker Crowdsourcing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "pSAV: A Practical and Decentralized Inter-AS Source Address Validation Service Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of Robust and Efficient Edge Server Placement and Server Scheduling Policies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "To share or not to share: reliability assurance via redundant cellular connectivity in Connected Cars",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ModelCoder: A Fault Model based Automatic Root Cause Localization Framework for Microservice Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QoE-assured Live Video Streaming Based on Coalition Game in 5G eMBMS Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session",
+   "chairs": [
+    "Yuki Koizumi {Yuki Koizumi Dblpfgxddhg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MoDEMS: Optimizing Edge Computing Migrations For User Mobility",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-QoE DASH Live Streaming Using Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Joint Optimization of Multi-user Computing Offloading and Service Caching in Mobile Edge Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Search Area Configuration for Location-based P2P Networks",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphjxbfcf": "79/1525",
+  "Dblphdxdghd": "73/3673",
+  "Dblpcxjiannongcao": "c/JiannongCao",
+  "Dblpebxghj": "41/679",
+  "Dblpwxjiewub": "w/JieWu1",
+  "Dblpzxalbertyzomaya": "z/AlbertYZomaya",
+  "Dblpjjxeajcyb": "99/4092-1",
+  "Dblpcajxjahb": "209/9071",
+  "Dblpcjxbghg": "29/1676",
+  "Dblphjxcfjh": "79/2597",
+  "Dblplxbaochunli": "l/BaochunLi",
+  "Dblpbefxifeb": "145/8541",
+  "Dblpjgxggag": "96/6606",
+  "Dblpfdxcbch": "53/2127",
+  "Dblpwxkuiwu": "w/KuiWu",
+  "Dblpjaxdfhfyb": "90/3575-1",
+  "Dblpbecxadfb": "142/0351",
+  "Dblpjexbagbc": "94/10612",
+  "Dblpddxchebyb": "33/2741-1",
+  "Dblpbhexcbgjyb": "174/2169-1",
+  "Dblpddxfeeiydb": "33/5448-31",
+  "Dblpcdxcagayc": "23/2060-2",
+  "Dblpfexcjda": "54/2930",
+  "Dblpigxgcb": "86/621",
+  "Dblpfaxbafig": "50/10586",
+  "Dblpcbixfdie": "218/5384",
+  "Dblpaaxeffi": "00/4558",
+  "Dblpecxhgheye": "42/7674-4",
+  "Dblpidxgdfdybh": "83/6353-17",
+  "Dblpfgxddhg": "56/3376"
+ }
+}

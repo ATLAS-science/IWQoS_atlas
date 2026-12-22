@@ -1,0 +1,40 @@
+{
+ "year": 2023,
+ "source": "https://iwqos2023.ieee-iwqos.org/program/keynote/",
+ "read": "2026-12-22",
+ "note": "only the page of the keynotes could be read; the sessions are not known",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Considerations for Networked Quantum Processing",
+     "authors": [
+      "Robert S. Sutor {Robert S. Sutor Dblpbgxbbbj}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Neural Backdoor in Future Deep Learning Models: Challenges and Solution",
+     "authors": [
+      "Hongyi Wu {Hongyi Wu Dblphixbadd}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "AI-Driven Efficiency and Security in Edge Sensing and Computing: Advancements, Vulnerabilities, and Opportunities in Smart-X Devices",
+     "authors": [
+      "Yingying Chen {Yingying Chen Dblpbixcdedyb}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbgxbbbj": "16/1119",
+  "Dblphixbadd": "78/1033",
+  "Dblpbixcdedyb": "18/2343-1"
+ }
+}

@@ -1,0 +1,23 @@
+# Settings of the GCNI atlas. It has no repository of its own: it lives in the folder gcni/ of the IWQoS atlas,
+# and its page is docs/gcni/ (build: ATLAS_SUB=gcni).
+id: gcni
+short: "GCNI"
+name: "Workshop on Generative Cloud-Network Infrastructure"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/IWQoS_atlas
+site: https://atlas-science.github.io/IWQoS_atlas/gcni/
+intro: >-
+  Every circle is a person who took part in GCNI, the Workshop on Generative Cloud-Network Infrastructure:
+  a workshop on the networks and data centres behind artificial intelligence: how to connect clouds, small computers near the user and machines that train large models.
+  It met with IWQoS 2026 in Istanbul.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/db/conf/iwqos/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the names of the keynote speakers.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

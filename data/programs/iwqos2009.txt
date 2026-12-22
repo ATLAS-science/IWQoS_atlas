@@ -1,0 +1,46 @@
+# IWQoS 2009
+# source: https://dblp.org/db/conf/iwqos/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://mailman.postel.org/pipermail/end2end-interest/2009-June/007640.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 2 talks only in the programme, 38 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+On the fair coexistence of loss- and delay-based TCP | Lukasz Budzisz {Lukasz Budzisz Dblpggxdba}; Rade Stanojevic {Rade Stanojevic Dblpbaxgfci}; Arieh Schlote {Arieh Schlote Dblphjxjjfg}; Robert Shorten {Robert Shorten Dblpfjxeihe}; Fred Baker {Fred Baker Dblpaexcbgj}
+HiDRA: Statistical multi-dimensional resource discovery for large-scale systems | Michael Cardosa {Michael Cardosa Dblpddxdbh}; Abhishek Chandra {Abhishek Chandra Dblpjhxdgci}
+Integrated control of matching delay and CPU utilization in information dissemination systems | Ming Chen {Ming Chen Dblpjjxdbbyc}; Xiaorui Wang {Xiaorui Wang Dblpbixfgdh}; Ben Taylor {Ben Taylor Dblpeaxjfii}
+Optimal multi-path routing and bandwidth allocation under utility max-min fairness | Jerry Chi-Yuan Chou {Jerry Chi-Yuan Chou Dblpiaxjiid}; Bill Lin {Bill Lin Dblplxbilllin}
+Hybrid multi-channel multi-radio wireless mesh networks | Yong Ding {Yong Ding Dblpefxefajyc}; Kanthakumar Pongaliur {Kanthakumar Pongaliur Dblpgcxccag}; Li Xiao {Li Xiao Dblpbexffafyb}
+Throughput-smoothness tradeoff in preventing competing TCP from starvation | Jie Feng {Jie Feng Dblpcexhaadyf}; Lisong Xu {Lisong Xu Dblpbgxcigg}
+Passive access capacity estimation for QoS measurement | Martino Fornasa {Martino Fornasa Dblpjbxgfh}; Massimo Maresca {Massimo Maresca Dblpggxffhj}; Pierpaolo Baglietto {Pierpaolo Baglietto Dblpbxpbaglietto}; Nicola Zingirian {Nicola Zingirian Dblpfjxddbf}
+SigLM: Signature-driven load management for cloud computing infrastructures | Zhenhuan Gong {Zhenhuan Gong Dblpjexhhgd}; Prakash Ramaswamy {Prakash Ramaswamy Dblpeixcdf}; Xiaohui Gu {Xiaohui Gu Dblpffxgiei}; Xiaosong Ma {Xiaosong Ma Dblpmxxiaosongma}
+On optimal information capture by energy-constrained mobile sensor | Shibo He {Shibo He Dblpahxhbhi}; Jiming Chen {Jiming Chen Dblpffxceieyb}; Youxian Sun {Youxian Sun Dblpeaxebga}; David K. Y. Yau {David K. Y. Yau Dblpehxfjaf}; Nung Kwan Yip {Nung Kwan Yip Dblpaexgjga}
+Routing with QoS information aggregation in hierarchical networks | Ronghui Hou {Ronghui Hou Dblpgdxhbhi}; King-Shan Lui {King-Shan Lui Dblpibxffeg}; Ka-Cheong Leung {Ka-Cheong Leung Dblpgbxcecc}; Fred Baker {Fred Baker Dblpaexcbgj}
+Uncovering global icebergs in distributed monitors | Guanyao Huang {Guanyao Huang Dblpbfxidfg}; Ashwin Lall {Ashwin Lall Dblpiexeeah}; Chen-Nee Chuah {Chen-Nee Chuah Dblpehxeegf}; Jun (Jim) Xu {Jun (Jim) Xu Dblpibxgfef}
+Fast Resilient Jumbo frames in wireless LANs | Anand Padmanabha Iyer {Anand Padmanabha Iyer Dblphcxdaj}; Gaurav Deshpande {Gaurav Deshpande Dblpafxjjfh}; Eric Rozner {Eric Rozner Dblpbaxgade}; Apurv Bhartia {Apurv Bhartia Dblphhxjjfg}; Lili Qiu {Lili Qiu Dblpfexeadb}
+End-wise admission control delegation for effective end-to-end quality of service | Yingxin Jiang {Yingxin Jiang Dblpjdxge}; Aaron Striegel {Aaron Striegel Dblpecxgiha}
+Cooperative multicast scheduling with random network coding in WiMAX | Jin Jin {Jin Jin Dblphexeeidyb}; Baochun Li {Baochun Li Dblplxbaochunli}
+High quality P2P-Video-on-Demand with download bandwidth limitation | Attila Korösi {Attila Korösi Dblpedxdjec}; Csaba Lukovszki {Csaba Lukovszki Dblpdaxgdci}; Balázs Székely {Balázs Székely Dblpcixgbae}; András Császár {András Császár Dblpfexgjbb}
+Client and server games in peer-to-peer networks | Iordanis Koutsopoulos {Iordanis Koutsopoulos Dblpadxbheg}; Leandros Tassiulas {Leandros Tassiulas Dblpadxdied}; Lazaros Gkatzikis {Lazaros Gkatzikis Dblpffxidfg}
+Efficient server provisioning with end-to-end delay guarantee on multi-tier clusters | Palden Lama {Palden Lama Dblpgexidif}; Xiaobo Zhou {Xiaobo Zhou Dblpbdxgdjfyc}
+Tree-structured data regeneration with network coding in distributed storage systems | Jun Li {Jun Li Dblplxjunlibh}; Shuang Yang {Shuang Yang Dblpahxfhja}; Xin Wang {Xin Wang Dblpbaxfgdayc}; Xiangyang Xue {Xiangyang Xue Dblpiexdhjb}; Baochun Li {Baochun Li Dblplxbaochunli}
+Congestion location detection: Methodology, algorithm, and performance | Shao Liu {Shao Liu Dblpbcxdajeyd}; Mung Chiang {Mung Chiang Dblpgbxfdaj}; Mathias Jourdain {Mathias Jourdain Dblpjdxjjfg}; Jin Li {Jin Li Dblpeixbajhyb}
+Fast rerouting for IP multicast in managed IPTV networks | Ralf Lübben {Ralf Lübben Dblpeaxidji}; Guangzhi Li {Guangzhi Li Dblpedxebh}; Dongmei Wang {Dongmei Wang Dblpgfxeiid}; Robert D. Doverspike {Robert D. Doverspike Dblpffxgfeh}; Xiaoming Fu {Xiaoming Fu Dblpddxecdb}
+Delay tolerant event collection for underground coal mine using mobile sinks | Ji Luo {Ji Luo Dblpefxeagdyb}; Qian Zhang {Qian Zhang Dblpaexcaceyb}; Dan Wang {Dan Wang Dblpcdxcagayc}
+Adaptive admission control for web applications with variable capacity | Vipul Mathur {Vipul Mathur Dblpmxvipulmathur}; Preetam Patil {Preetam Patil Dblpggxhadh}; Varsha Apte {Varsha Apte Dblpjjxffbd}; Kannan M. Moudgalya {Kannan M. Moudgalya Dblpbfxbcic}
+Efficient allocation of seed servers in peer-to-peer streaming systems with scalable videos | Kianoosh Mokhtarian {Kianoosh Mokhtarian Dblphdxbacg}; Mohamed Hefeeda {Mohamed Hefeeda Dblphxmohamedhefeeda}
+Supporting application network flows with multiple QoS constraints | Amit Mondal {Amit Mondal Dblpabxgfj}; Puneet Sharma {Puneet Sharma Dblpbdxfcgcyb}; Sujata Banerjee {Sujata Banerjee Dblpbxsubanerjee}; Aleksandar Kuzmanovic {Aleksandar Kuzmanovic Dblpkxaleksandarkuzmanovic}
+A framework for fast handoff in IEEE 802.11 based systems | Sourav Pal {Sourav Pal Dblpbjxfgbb}; Sumantra R. Kundu {Sumantra R. Kundu Dblpccxhaj}; Preetam Ghosh {Preetam Ghosh Dblphixbehi}; Kalyan Basu {Kalyan Basu Dblpebxbbeh}; Sajal K. Das {Sajal K. Das Dblpdxsajalkdas}
+Rate and delay controlled core networks: An experimental demonstration | Zvi Rosberg {Zvi Rosberg Dblpfdxgcad}; Fariza Sabrina {Fariza Sabrina Dblphaxeefa}; Sheldon Dealy {Sheldon Dealy Dblpjdxfffg}; John Matthews {John Matthews Dblpmxjohnmatthews}; Craig Russell {Craig Russell Dblpijxecgd}
+Online detection of network traffic anomalies using behavioral distance | Hemant Sengar {Hemant Sengar Dblpfexbccg}; Xinyuan Wang {Xinyuan Wang Dblpibxdhhi}; Haining Wang {Haining Wang Dblpibxeadgyb}; Duminda Wijesekera {Duminda Wijesekera Dblpwxdumindawijesekera}; Sushil Jajodia {Sushil Jajodia Dblpjxsushiljajodia}
+Modeling the interactions of congestion control and switch scheduling | Alexander Shpiner {Alexander Shpiner Dblpajxjefh}; Isaac Keslassy {Isaac Keslassy Dblpgixcchg}
+Generalized distributed rate limiting | Rade Stanojevic {Rade Stanojevic Dblpbaxgfci}; Robert Shorten {Robert Shorten Dblpfjxeihe}
+On generalized low-rate denial-of-quality attack against Internet services | Yajuan Tang {Yajuan Tang Dblpahxgahh}; Xiapu Luo {Xiapu Luo Dblpfdxbfgf}; Qing Hui {Qing Hui Dblpcixchgb}; Rocky K. C. Chang {Rocky K. C. Chang Dblpihxejig}
+Succinct priority indexing structures for the management of large priority queues | Hao Wang {Hao Wang Dblpwxhaowangyg}; Bill Lin {Bill Lin Dblplxbilllin}
+Co-Con: Coordinated control of power and application performance for virtualized server clusters | Xiaorui Wang {Xiaorui Wang Dblpbixfgdh}; Yefu Wang {Yefu Wang Dblpebxbbgb}
+Ensuring data storage security in Cloud Computing | Cong Wang {Cong Wang Dblpbixchhbyb}; Qian Wang {Qian Wang Dblphfxfhcdyc}; Kui Ren {Kui Ren Dblpcaxgbhjyb}; Wenjing Lou {Wenjing Lou Dblphdxdghd}
+HOBRP: A hardware optimized packet scheduler that provides tunable end-to-end delay bound | Ruisheng Wang {Ruisheng Wang Dblpecxfcbb}; Youjian Zhao {Youjian Zhao Dblpebxdica}; Hong-Tao Guan {Hong-Tao Guan Dblpgexgbh}; Guanghui Yang {Guanghui Yang Dblpcjxiffh}
+A calculus for information-driven networks | Kui Wu {Kui Wu Dblpwxkuiwu}; Yuming Jiang {Yuming Jiang Dblpfcxbeg}; Guoqiang Hu {Guoqiang Hu Dblpcdxefghyc}
+Reliable navigation of mobile sensors in wireless sensor networks without localization service | Qingjun Xiao {Qingjun Xiao Dblpfbxefc}; Bin Xiao {Bin Xiao Dblpedxfbdeyb}; Jiaqing Luo {Jiaqing Luo Dblpgexdjid}; Guobin Liu {Guobin Liu Dblphfxheddyd}
+Admission control for roadside unit access in Intelligent Transportation Systems | Bo Yu {Bo Yu Dblphfxcigiybj}; Cheng-Zhong Xu {Cheng-Zhong Xu Dblpbibxchgfyb}
+QoEScope: Adaptive IP service management for heterogeneous enterprise networks | Yueping Zhang {Yueping Zhang Dblpghxefib}; Vishal K. Singh {Vishal K. Singh Dblpbdjxaefb}; Yu Gu {Yu Gu Dblpbfxecaiye}; Guofei Jiang {Guofei Jiang Dblpehxeecc}; Yu Ru {Yu Ru Dblpecxfcji}
+@session Keynotes | 
+@keynote Keynote talk | Peter Steenkiste {Peter Steenkiste Dblpsxpetersteenkiste}
+@keynote Keynote talk | Roch Guérin {Roch Guérin Dblpbfxhef}

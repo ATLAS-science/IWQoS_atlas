@@ -1,0 +1,182 @@
+{
+ "year": 2022,
+ "source": "https://iwqos.info/day/2",
+ "read": "2026-12-22",
+ "note": "the programme of the second of three days; the first and the third day are not found yet",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [
+    "Jiangchuan Liu {Jiangchuan Liu Dblplxjiangchuanliu}",
+    "Dan Wang {Dan Wang Dblpcdxcagayc}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Network Configuration for High-performance Distributed Machine Learning",
+     "authors": [
+      "Carla Fabiana Chiasserini {Carla Fabiana Chiasserini Dblpcxcfchiasserini}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "From a need, to an idea, to a complete system",
+     "authors": [
+      "Pål Halvorsen {Pål Halvorsen Dblpfgxeiac}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Privacy",
+   "chairs": [
+    "Yifei Zhu {Yifei Zhu Dblpbhexcbgjyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Privacy-Preserving and Robust Federated Deep Metric Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PPAR: A Privacy-Preserving Adaptive Ranking Algorithm for Multi-Armed-Bandit Crowdsourcing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Privacy-aware Distributed Knowledge Graph Approach to QoIS-driven COVID-19 Misinformation Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nearly Optimal Protocols for Computing Multi-party Private Set Union",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Mobile and Wireless Networks",
+   "chairs": [
+    "Yong Cui {Yong Cui Dblpjbxcdegyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Experimental Study of Triggered Multi-User Uplink Access with Real Application Traffic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bandwidth Prediction for 5G Cellular Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Investigating the Predictability of QoS Metrics in Cellular Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Timely-throughput Optimal Scheduling for Wireless Flows with Deep Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Edge Computing",
+   "chairs": [
+    "Nakjung Choi {Nakjung Choi Dblpecxbcfh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "When Multi-access Edge Computing Meets Multi-area Intelligent Reflecting Surface: A Multi-agent Reinforcement Learning Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "JCSP: Joint Caching and Service Placement for Edge Computing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Service Placement and User Assignment in Multi-Access Edge Computing with Base-Station Failure",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Pricing Scheme for Edge Computing Services: A Two-layer Reinforcement Learning Approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Traffic Analysis",
+   "chairs": [
+    "Cristina Alcaraz {Cristina Alcaraz Dblpidxehdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AdvTraffic: Obfuscating Encrypted Traffic with Adversarial Examples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flow Sequence-Based Anonymity Network Traffic Identification with Residual Graph Convolutional Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "APS: Adaptive Packet Sizing for Efficient End-to-End Network Transmission",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "iSwift: Fast and Accurate Impact Identification for Large-scale CDNs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9: Video Streaming",
+   "chairs": [
+    "Bo Wang {Bo Wang Dblphcxgibbygg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "VPPlus: Exploring the Potentials of Video Processing for Live Video Analytics at the Edge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ivory: Learning Network Adaptive Streaming Codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Choice-supportive bias affects video viewing experience: Subjective experiment and evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Harmonizing Energy Efficiency and QoE for Brightness Scaling-based Mobile Video Streaming",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblplxjiangchuanliu": "l/JiangchuanLiu",
+  "Dblpcdxcagayc": "23/2060-2",
+  "Dblpcxcfchiasserini": "c/CFChiasserini",
+  "Dblpfgxeiac": "56/4802",
+  "Dblpbhexcbgjyb": "174/2169-1",
+  "Dblpjbxcdegyb": "91/2346-1",
+  "Dblpecxbcfh": "42/1257",
+  "Dblpidxehdc": "83/4732",
+  "Dblphcxgibbygg": "72/6811-66"
+ }
+}

@@ -1,0 +1,13 @@
+# GCNI 2026 (1st GCNI), held with IWQOS 2026
+# source: https://gcni-workshop.github.io/gcni-workshop-2026/; https://dblp.org/rec/conf/iwqos/HuangWHTZL26; https://dblp.org/rec/conf/iwqos/YuZLFC26; https://dblp.org/rec/conf/iwqos/JiangH26; https://dblp.org/rec/conf/iwqos/YangZGDW26; https://dblp.org/rec/conf/iwqos/YueHZLWT26; https://dblp.org/rec/conf/iwqos/ZhangGTHWY26 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Yuxiang Hu {Yuxiang Hu Dblpbaxchhdye} [organizer]
+@session Cloud and Edge Networks | 
+Dynamic Malicious Encrypted Traffic Detection via Temporal Knowledge Graph in Cloud-Edge Networks | Qilong Huang {Qilong Huang Dblpbfdxegib}; Zihao Wang {Zihao Wang Dblpbeixjgff}; Yuxiang Hu {Yuxiang Hu Dblpbaxchhdye}; Le Tian {Le Tian Dblpbjxfdbjyc}; Yufei Zhu {Yufei Zhu Dblpbidxbgcj}; Menglong Li {Menglong Li Dblpdgxiceh}
+MiniQ: Minimizing Tail Latency for Cloud SFCs with Queuing-aware Execution Planning | Weijia Yu {Weijia Yu Dblpdbaxdjcd}; Wei Zhang {Wei Zhang Dblpbaxeggb}; Guoyuan Li {Guoyuan Li Dblpagxhabj}; Wendi Feng {Wendi Feng Dblpcccxfjcb}; Jianjun Chang {Jianjun Chang Dblpeacxdjfg}
+Toward Communication-Sensing Integrated Cloud-Network Monitoring: Real-Time Vibration Event Recognition on Underground Optical Cables | Wanchang Jiang {Wanchang Jiang Dblpaaxbajf}; Yuan Huang {Yuan Huang Dblpbfxidjb}
+@session Machine Learning Model Training | 
+CEINR: Critical Element-aware In-Network Recovery for Distributed Machine Learning | Jixing Yang {Jixing Yang Dblpbfbxjdif}; Shuran Zhang {Shuran Zhang Dblpefxibde}; Zehua Guo {Zehua Guo Dblpbefxifeb}; Songshi Dou {Songshi Dou Dblpchgxcdje}; Jianye Wang {Jianye Wang Dblpbhhxjebj}
+VerbSight: Proactive Traffic Demand Forecasting for RDMA-based Generative Model Training Clusters | Yi Yue {Yi Yue Dblpbbjxifhdyb}; Zhengxin Han {Zhengxin Han Dblpeefxdbcg}; Shuai Zhang {Shuai Zhang Dblphbxcai}; Ying Liu {Ying Liu Dblpjbxbbc}; Yapeng Wang {Yapeng Wang Dblpdjxiddc}; Xiongyan Tang {Xiongyan Tang Dblpbigxddfc}
+Critical Layer-aware Distributed Machine Learning | Shuran Zhang {Shuran Zhang Dblpefxibde}; Zehua Guo {Zehua Guo Dblpbefxifeb}; Jiaxin Tan {Jiaxin Tan Dblpchgxibgj}; Zihao Huang {Zihao Huang Dblpceexedfd}; Chong Wu {Chong Wu Dblpecxfaifyba}; Chao Yao {Chao Yao Dblpjjxgheh}

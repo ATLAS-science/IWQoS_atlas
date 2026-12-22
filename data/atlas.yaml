@@ -1,0 +1,28 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: iwqos                     # short id, lower case; ids of papers start with it ("iwqos2025:004")
+short: "IWQoS"
+name: IEEE/ACM International Symposium on Quality of Service
+edition_word: symposium       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/IWQoS_atlas
+site: https://atlas-science.github.io/IWQoS_atlas/
+intro: >-
+  Every circle is a person who took part in IWQoS, the International Symposium on Quality of Service.
+  "Quality of service" means how well a network or a computer service works for its users: a video call without
+  breaks, a web page that opens at once, a message that surely arrives.
+  The meetings began in the 1990s as the International Workshop on Quality of Service. In 2013 the workshop became
+  a symposium and kept its short name; the numbers go on without a break.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at IWQoS, or who chaired a session or gave a talk there.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles. The papers of 1997-2000 and 2002
+  come from Crossref.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 1993-1996; the sessions and chairs of 1997, 1999, 2000, 2002, 2006-2019, 2023, 2025
+  and 2026; two of the three days of 2022.
+talks_note: >-
+  Posters, keynotes, invited talks, panels and session chairs are shown with a label
+  and counted apart from the papers; choose what to see in the list “Show”.

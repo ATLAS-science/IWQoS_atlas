@@ -1,0 +1,338 @@
+{
+ "year": 1998,
+ "source": "https://www.ece.rice.edu/conf/iwqos98/tech.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Quality-of-Service: Too Little Or Too Much? (How Much Optimization Do We Really Need?)",
+     "authors": [
+      "Roch Guérin {Roch Guérin Dblpbfxhef}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Charging for QoS",
+     "authors": [
+      "Domenico Ferrari {Domenico Ferrari Dblpjixcfia}",
+      "Luca Delgrossi {Luca Delgrossi Dblpdcxccdh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "QoS, Scaling, and Large-Scale Networks",
+   "chairs": [
+    "Jörg Liebeherr {Jörg Liebeherr Dblplxjliebeherr}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Measuring and analyzing service levels: a scalable passive approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On flow aggregation for multicast video transport",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reservations for aggregate traffic: experiences from an RSVP tunnels implementation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Aggregation of Internet Integrated Services state",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Aggregating resource reservations over multiple routing domains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A case for proportional fair sharing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Internet Resource Reservation",
+   "chairs": [
+    "Kang G. Shin {Kang G. Shin Dblpsxkanggshin}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On-line measurement of QoS for call admission control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A general framework for deterministic service guarantees in telecommunication networks with variable length packets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "vBNS QoS enhancement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QoS control via robust envelope-based MBAC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High quality and high utilization-incompatible objectives for the Internet?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conservative Gaussian models applied to measurement-based admission control",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Economics, Pricing, and QoS",
+   "chairs": [
+    "Cormac J. Sreenan {Cormac J. Sreenan Dblpsxcjsreenan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Paying for QoS: an optimal distributed algorithm for pricing network resources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "INDEX: a platform for determining how people value the quality of their Internet access",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An embedded charging approach for RSVP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "INDEX project: user support for buying QoS with regard to user's preferences",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "QoS Architecture, Protocols, and Middleware",
+   "chairs": [
+    "Hermann de Meer {Hermann de Meer Dblpmxhermanndemeer}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SRP: a Scalable Resource Reservation Protocol for the Internet",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SAAM: an integrated network architecture for integrated services",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic authentication for high-performance networked applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The quality of service (QoS) binding model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Qualis: the quality of service component for the Globus metacomputing system",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Adaptive QoS 1",
+   "chairs": [
+    "Andrew T. Campbell {Andrew T. Campbell Dblpcxandrewtcampbell}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A control theoretical model for quality of service adaptations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Soft real-time application execution with dynamic quality of service assurance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A study of dynamic QoS negotiation for multimedia applications in RSVP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust and secure light-weight resource reservation for unicast IP traffic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Satisfying QoS with a learning based scheduling algorithm",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Application QoS",
+   "chairs": [
+    "Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "User Service Assistant: an end-to-end reactive QoS architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network support for application-oriented QoS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Development of opinion-based audiovisual quality models for desktop video-teleconferencing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Content-based dynamic resource allocation for VBR video in bandwidth limited networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "QoS Scheduling and Switching",
+   "chairs": [
+    "Rene L. Cruz {Rene L. Cruz Dblpdexchhe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Achieving high utilization in guaranteed services networks using early-deadline-first scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exact emulation of an output queueing switch by a combined input output queueing switch",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the speedup required for work-conserving crossbar switches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithms for providing bandwidth and delay guarantees in input-buffered crossbars with speedup",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Adaptive QoS 2",
+   "chairs": [
+    "Nina T. Bhatti {Nina T. Bhatti Dblpbxninatbhatti}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Decision support for cooperative QoS management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On utility-fair adaptive services in wireless networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "UNITE: a framework for flexible QoS management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A summary of QoS support in SWAN",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A general model for QoS adaptation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "The Future of Differential and Integrated Services in the Internet",
+     "authors": [
+      "Hui Zhang {Hui Zhang Dblpzxhuizhangb} [moderator]",
+      "Fred Baker {Fred Baker Dblpaexcbgj}",
+      "Yoram Bernet {Yoram Bernet Dblpcajxdghd}",
+      "Raj Yavatkar {Raj Yavatkar Dblpfixghcd}",
+      "Rick Wilder {Rick Wilder Dblpegxbdgf}",
+      "John Wroclawski {John Wroclawski Dblpjcxdjee}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "QoS in Wireless Networks: the Transition from Myth to Reality",
+     "authors": [
+      "Vaduvur Bharghavan {Vaduvur Bharghavan Dblpahxdfca} [moderator]",
+      "Andrew T. Campbell {Andrew T. Campbell Dblpcxandrewtcampbell}",
+      "Randy H. Katz {Randy H. Katz Dblpkxrandyhkatz}",
+      "Upamanyu Madhow {Upamanyu Madhow Dblpmxupamanyumadhow}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbfxhef": "15/745",
+  "Dblpjixcfia": "98/2580",
+  "Dblpdcxccdh": "32/2237",
+  "Dblplxjliebeherr": "l/JLiebeherr",
+  "Dblpsxkanggshin": "s/KangGShin",
+  "Dblpsxcjsreenan": "s/CJSreenan",
+  "Dblpmxhermanndemeer": "m/HermanndeMeer",
+  "Dblpcxandrewtcampbell": "c/AndrewTCampbell",
+  "Dblpefxdcce": "45/3224",
+  "Dblpdexchhe": "34/2774",
+  "Dblpbxninatbhatti": "b/NinaTBhatti",
+  "Dblpzxhuizhangb": "z/HuiZhang1",
+  "Dblpaexcbgj": "04/2169",
+  "Dblpcajxdghd": "209/3673",
+  "Dblpfixghcd": "58/6723",
+  "Dblpegxbdgf": "46/1365",
+  "Dblpjcxdjee": "92/3944",
+  "Dblpahxdfca": "07/3520",
+  "Dblpkxrandyhkatz": "k/RandyHKatz",
+  "Dblpmxupamanyumadhow": "m/UpamanyuMadhow"
+ }
+}

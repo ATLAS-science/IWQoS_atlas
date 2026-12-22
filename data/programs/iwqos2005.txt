@@ -1,0 +1,58 @@
+# IWQoS 2005
+# source: https://dblp.org/db/conf/iwqos/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://mailman.postel.org/pipermail/end2end-interest/2005-May/004943.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 43 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the session chairs come from the programme of the conference (University of Passau)
+@session Keynotes | 
+@keynote COPS: Quality of Service vs. Any Service at All | Randy H. Katz {Randy H. Katz Dblpkxrandyhkatz}; George Porter {George Porter Dblpajxdbd}; Scott Shenker {Scott J. Shenker Dblpdexffjd}; Ion Stoica {Ion Stoica Dblpsxionstoica}; Mel Tsai {Mel Tsai Dblphgxbaab}
+@keynote Beyond Middleware and QoS - Service-Oriented Architectures - Cult or Culture? | Michael Stal {Michael Stal Dblpcixciba}
+@session QoS in Overlay Network | Klaus Wehrle {Klaus Wehrle Dblpwxklauswehrle}
+Overlay Networks with Linear Capacity Constraints | Ying Zhu {Ying Zhu Dblpabxcaicyh}; Baochun Li {Baochun Li Dblplxbaochunli}
+A High-Throughput Overlay Multicast Infrastructure with Network Coding | Mea Wang {Mea Wang Dblpjgxghhe}; Zongpeng Li {Zongpeng Li Dblpcexbdca}; Baochun Li {Baochun Li Dblplxbaochunli}
+On Topological Design of Service Overlay Networks | Arunabha Sen {Arunabha Sen Dblpsxarunabhasen}; Ling Zhou {Ling Zhou Dblpigxjej}; Bin Hao {Bin Hao Dblpgcxcgd}; Bao Hong Shen {Bao Hong Shen Dblpeexfeed}; Samrat Ganguly {Samrat Ganguly Dblpgxsamratganguly}
+@session QoS in Wireless Environments | Baochun Li {Baochun Li Dblplxbaochunli}
+QoS Guarantees in Multimedia CDMA Wireless Systems with Non-precise Network Parameter Estimates | H. Cahit Akin {H. Cahit Akin Dblpjixbdhd}; Özdemir Akin {Özdemir Akin Dblpjexfcgj}; Kimberly M. Wasserman {Kimberly M. Wasserman Dblpdbxcfjb}
+LT-TCP: End-to-End Framework to Improve TCP Performance over Networks with Lossy Channels | Omesh Tickoo {Omesh Tickoo Dblpicxcbhd}; Vijaynarayanan Subramanian {Vijaynarayanan Subramanian Dblpjcxgicj}; Shivkumar Kalyanaraman {Shivkumar Kalyanaraman Dblpkxshivkumarkalyanaraman}; K. K. Ramakrishnan {K. K. Ramakrishnan Dblprxkkramakrishnan}
+On Transport Layer Adaptation in Heterogeneous Wireless Data Networks | Aravind Velayutham {Aravind Velayutham Dblpdfxeeef}; Hung-Yun Hsieh {Hung-Yun Hsieh Dblpghxcfi}; Raghupathy Sivakumar {Raghupathy Sivakumar Dblpdgxfabd}
+Analyzing Object Detection Quality Under Probabilistic Coverage in Sensor Networks | Shansi Ren {Shansi Ren Dblpggxdbhj}; Qun Li {Qun Li Dblpecxgaggyb}; Haining Wang {Haining Wang Dblpibxeadgyb}; Xin Chen {Xin Chen Dblpcexbfbiyde}; Xiaodong Zhang {Xiaodong Zhang Dblpdhxedfgyb}
+@session Short Papers: Work in Progress - Innovative, Provocative and Visionary Statements | Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}
+Quality of Service Authentication, Authorization and Accounting | Tseno Tsenov {Tseno Tsenov Dblpcdxddfi}; Hannes Tschofenig {Hannes Tschofenig Dblpjhxeiae}
+Preliminary Results Towards Building a Highly Granular QoS Controller | Cristian Koliver {Cristian Koliver Dblpbjxcgbc}; Jean-Marie Farines {Jean-Marie Farines Dblpdhxfgdf}
+Concept of Admission Control in Packet Switching Networks Based on Tentative Accommodation of Incoming Flows | Kenta Yasukawa {Kenta Yasukawa Dblpjjxfgch}; Ken-ichi Baba {Ken-ichi Baba Dblpabxjfc}; Katsunori Yamaoka {Katsunori Yamaoka Dblpaaxeajf}
+Improving Uplink QoS of Wifi Hotspots | Benjamin Bappu {Benjamin Bappu Dblpaixifa}; June Tay {June Tay Dblphaxgfdd}
+Resilient State Management in Large Scale Networks | Yangcheng Huang {Yangcheng Huang Dblphhxfeda}; Saleem N. Bhatti {Saleem N. Bhatti Dblphaxecfc}
+Performance Analysis of Wireless Scheduling with ARQ in Fast Fading Channels | Hwee Pink Tan {Hwee Pink Tan Dblpedxegaa}
+Privacy and Reliability by Dispersive Routing | Haim Zlatokrilov {Haim Zlatokrilov Dblpbcxcie}; Hanoch Levy {Hanoch Levy Dblpcgxeddc}
+Distributed Online LSP Merging Algorithms for MPLS-TE | Li Lei {Li Lei Dblpdjxchdf}; Sampalli Srinivas {Sampalli Srinivas Dblpsxsrinivassampalli}
+Implicit Flow QoS Signaling Using Semantic-Rich Context Tags | Roel Ocampo {Roel Ocampo Dblpdbxcgcg}; Alex Galis {Alex Galis Dblphfxgjj}; Hermann de Meer {Hermann de Meer Dblpmxhermanndemeer}; Chris Todd {Chris Todd Dblpaixgiej}
+@session The User Experience of QoS | Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+A Self-tuning Fuzzy Control Approach for End-to-End QoS Guarantees in Web Servers | Jianbin Wei {Jianbin Wei Dblpicxeggc}; Cheng-Zhong Xu {Cheng-Zhong Xu Dblpbibxchgfyb}
+Calculation of Speech Quality by Aggregating the Impacts of Individual Frame Losses | Christian Hoene {Christian Hoene Dblpebxdfai}; Sven Wiethölter {Sven Wiethölter Dblpidxbihi}; Adam Wolisz {Adam Wolisz Dblpwxadamwolisz}
+Best-Effort Versus Reservations Revisited | Oliver Heckmann {Oliver Heckmann Dblpcexfhbc}; Jens B. Schmitt {Jens B. Schmitt Dblpsxjensbschmitt}
+An Advanced QoS Protocol for Real-Time Content over the Internet | John Adams {John Adams Dblpjgxchj}; Avril IJsselmuiden {Avril IJsselmuiden Dblpgbxcfgi}; Lawrence G. Roberts {Lawrence G. Roberts Dblpjfxfdjf}
+@session Short Papers: The Impact of QoS - Where Industry Meets Academia | Georgios Karagiannis {Georgios Karagiannis Dblpidxbgbg}; François Le Faucheur {Francois Le Faucheur Dblpbcfxaijb}
+Using IP as Transport Technology in Third Generation and Beyond Radio Access Networks | Attila Báder {Attila Báder Dblpgdxbibe}; Lars Westberg {Lars Westberg Dblpaaxficf}; Georgios Karagiannis {Georgios Karagiannis Dblpidxbgbg}
+Closing the Gap Between Industry, Academia and Users: Is There a Need for QoS in Wireless Systems? | Gábor Fodor {Gábor Fodor Dblpbexfcib}; Karim El-Malki {Karim El-Malki Dblpehxcjed}; David Partain {David Partain Dblpcfxfaji}
+Why QoS Will Be Needed in Metro Ethernets | Rainer Baumann {Rainer Baumann Dblpbfxbicc}; Ulrich Fiedler {Ulrich Fiedler Dblpigxbdfh}
+Research Issues in QoS Provisioning for Personal Networks | Weidong Lu {Weidong Lu Dblpfexejbc}; Anthony C. C. Lo {Anthony C. C. Lo Dblpiaxjcef}; Ignas G. Niemegeers {Ignas G. Niemegeers Dblpcdxdjcc}
+RSVP Standards Today and the Path Towards a Generic Messenger | Xiaoming Fu {Xiaoming Fu Dblpddxecdb}; Jukka Manner {Jukka Manner Dblpajxgaej}
+QoS in Hybrid Networks - An Operator's Perspective | Aiko Pras {Aiko Pras Dblppxaikopras}; Remco van de Meent {Remco van de Meent Dblpcixgga}; Michel Mandjes {Michel Mandjes Dblpfbxfchf}
+QoS for Aggregated Flows in VPNs | Pratik Bose {Pratik Bose Dblpfdxhbi}; Dan Voce {Dan Voce Dblpggxgje}; Dilip Gokhale {Dilip Gokhale Dblpiixchgc}
+Supporting Mission-Critical Applications over Multi-service Networks | Chris Christou {Chris Christou Dblpiaxefjj}; Michael Davenport {Michael Davenport Dblphexbbb}
+@session QoS in Large Scale Systems | 
+Designing a Predictable Internet Backbone with Valiant Load-Balancing | Rui Zhang-Shen {Rui Zhang-Shen Dblpggxcafa}; Nick McKeown {Nick McKeown Dblpmxnickmckeown}
+Preserving the Independence of Flows in General Topologies Using Turn-Prohibition | Markus Fidler {Markus Fidler Dblpfgxdfcc}; Oliver Heckmann {Oliver Heckmann Dblpcexfhbc}; Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+Supporting Differentiated QoS in MPLS Networks | Roberto Alexandre Dias {Roberto Alexandre Dias Dblpjixbehi}; Eduardo Camponogara {Eduardo Camponogara Dblpbdxejd}; Jean-Marie Farines {Jean-Marie Farines Dblpdhxfgdf}
+Avoiding Transient Loops Through Interface-Specific Forwarding | Zifei Zhong {Zifei Zhong Dblpghxddhg}; Ram Keralapura {Ram Keralapura Dblpigxbdjc}; Srihari Nelakuditi {Srihari Nelakuditi Dblpnxsriharinelakuditi}; Yinzhe Yu {Yinzhe Yu Dblpdbxehig}; Junling Wang {Junling Wang Dblpchxbedi}; Chen-Nee Chuah {Chen-Nee Chuah Dblpehxeegf}; Sanghwan Lee {Sanghwan Lee Dblpegxegigyc}
+@session Panel | 
+@panel Would Self-organized or Self-managed Networks Lead to Improved QoS? | David Hutchison {David Hutchison Dblphxdavidhutchison}; Gísli Hjálmtýsson {Gísli Hjálmtýsson Dblphxgislihjalmtysson}; James P. G. Sterbenz {James P. G. Sterbenz Dblpgfxfeaa}; Giorgio Ventre {Giorgio Ventre Dblpaexbeia}; John B. Vicente {John B. Vicente Dblpcixeihh}
+@session Stochastic QoS | Jan de Meer {Jan de Meer Dblpdixdecd}
+Analysis of Stochastic Service Guarantees in Communication Networks: A Server Model | Yuming Jiang {Yuming Jiang Dblpfcxbeg}; Peder J. Emstad {Peder J. Emstad Dblpjgxgafh}
+Preemptive Packet-Mode Scheduling to Improve TCP Performance | Wenjie Li {Wenjie Li Dblpddxdjjjyc}; Bin Liu {Bin Liu Dblpdfxidhyb}; Lei Shi {Lei Shi Dblpcjxfgdyc}; Yang Xu {Yang Xu Dblpgbxdjagyba}; Dapeng Wu {Dapeng Wu Dblpiixbgaa}
+Edge-Based Differentiated Services | Henrik Lundqvist {Henrik Lundqvist Dblphfxhda}; Ignacio Más Ivars {Ignacio Más Ivars Dblpabxdfjd}; Gunnar Karlsson {Gunnar Karlsson Dblphbxfbha}
+Processor Sharing Flows in the Internet | Nandita Dukkipati {Nandita Dukkipati Dblphexfcfa}; Masayoshi Kobayashi {Masayoshi Kobayashi Dblpfdxgigg}; Rui Zhang-Shen {Rui Zhang-Shen Dblpggxcafa}; Nick McKeown {Nick McKeown Dblpmxnickmckeown}
+@session QoS in 3rd / 4th Generation Mobile Systems | 
+Case Study in Assessing Subjective QoS of a Mobile Multimedia Web Service in a Real Multi-access Network | Tiia Sutinen {Tiia Sutinen Dblpgaxejba}; Timo Ojala {Timo Ojala Dblpgcxdiec}
+A Practical Method for the Efficient Resolution of Congestion in an On-path Reduced-State Signalling Environment | András Császár {András Császár Dblpfexgjbb}; Attila Takács {Attila Takács Dblpfhxbaha}; Attila Báder {Attila Báder Dblpgdxbibe}
+WXCP: Explicit Congestion Control for Wireless Multi-hop Networks | Yang Su {Yang Su Dblpbhxgig}; Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}
+A Non-homogeneous QBD Approach for the Admission and GoS Control in a Multiservice WCDMA System | Ioannis Z. Koukoutsidis {Ioannis Z. Koukoutsidis Dblpabxeefb}; Eitan Altman {Eitan Altman Dblpaxeitanaltman}; Jean-Marc Kelif {Jean-Marc Kelif Dblpbjxgcde}

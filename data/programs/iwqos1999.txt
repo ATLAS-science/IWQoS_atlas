@@ -1,0 +1,36 @@
+# IWQoS 1999
+# source: https://www.crossref.org/ (read 2026-12-22): 33 papers that dblp lacks (data/sources/extra-iwqos.tsv)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Measurement-based admission control: what is the research agenda? | Lee Breslau {Lee Breslau Dblpbixebaa}; Sugih Jamin {Sugih Jamin Dblpcfxchjd}; Scott J. Shenker {Scott J. Shenker Dblpdexffjd}
+The DIY approach to QoS | Gunnar Karlsson {Gunnar Karlsson Dblphbxfbha}; Fredrik Orava {Fredrik Orava Dblpjbxbagb}
+IP over photons: how not to waste the waist of the hourglass | Jon Crowcroft {Jon Crowcroft Dblpcxjoncrowcroft}
+Utility curves: mean opinion scores considered biased | Hendrik Ole Knoche {Hendrik Ole Knoche Dblpejxcdfa}; Hermann de Meer {Hermann de Meer Dblpmxhermanndemeer}; David Kirsh {David Kirsh Dblpbcxbaai}
+Performance of QoS agents for provisioning network resources | Olov Schelén {Olov Schelén Dblpafxgbja}; Andreas Nilsson {Andreas Nilsson Dblphixbddj}; Joakim Norrgård; Stephen Pink {Stephen Pink Dblpdbxfjec}
+A distributed resource management architecture that supports advance reservations and co-allocation | Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Carl Kesselman {Carl Kesselman Dblpagxeehh}; Craig A. Lee {Craig A. Lee Dblpijxcche}; Robert Lindell {Robert Lindell Dblpafxgeh}; Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}; Alain Roy {Alain Roy Dblprxalanjroy}
+Optimal state prediction for feedback-based QoS adaptations | Baochun Li {Baochun Li Dblplxbaochunli}; Dongyan Xu {Dongyan Xu Dblpfjxffdj}; Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}
+The role of reflection in supporting dynamic QoS management functions | Gordon S. Blair {Gordon S. Blair Dblpbxgordonsblair}; Anders Andersen {Anders Andersen Dblpccxgigi}; Lynne Blair {Lynne Blair Dblpihxggej}; Geoff Coulson {Geoff Coulson Dblpcxgeoffcoulson}
+A software framework for application-level QoS management | Varuni Witana {Varuni Witana Dblpefxgjfi}; Michael Fry {Michael Fry Dblpagxbeaa}; M. Antoniades
+Securing QoS threats to RSVP messages and their countermeasures | Tsung-Li Wu {Tsung-Li Wu Dblpefxehbc}; Shyhtsun Felix Wu {Shyhtsun Felix Wu Dblpwxshfwu}; Zhi Fu {Zhi Fu Dblpjjxcagf}; He Huang {He Huang Dblphfxejehyb}; Fengmin Gong {Fengmin Gong Dblpijxbiia}
+Virtuosity: performing virtual network resource management | Andrew T. Campbell {Andrew T. Campbell Dblpcxandrewtcampbell}; John Vicente {John Vicente Dblphgxjiec}; Daniel Antunes Maciel Villela {Daniel A. M. Villela Dblpbjcxagfj}
+On service guarantees for input-buffered crossbar switches: a capacity decomposition approach by Birkhoff and von Neumann | Cheng-Shang Chang {Cheng-Shang Chang Dblpfixcfge}; Wen-Jyh Chen {Wen-Jyh Chen Dblpfbxgehg}; Hsiang-Yi Huang {Hsiang-Yi Huang Dblpgfxfjgd}
+QoS enhancement with partial state | Deying Tong; A. L. Narasimha Reddy {A. L. Narasimha Reddy Dblprxalnarasimhareddy}
+Evaluation of differentiated services using an implementation under Linux | Roland Bless {Roland Bless Dblpijxbebg}; Klaus Wehrle {Klaus Wehrle Dblpwxklauswehrle}
+Efficient multi-field packet classification for QoS purposes | Niklas Borg {Niklas Borg Dblpfaxfgjf}; E. Svanberg; Olov Schelén {Olov Schelén Dblpafxgbja}
+Quality-of-service routing using maximally disjoint paths | Nina Taft-Plotkin {Nina Taft Dblptxninataft}; Bhargav Bellur {Bhargav Bellur Dblpjfxbhac}; Richard G. Ogier {Richard G. Ogier Dblpfexdeg}
+Quality of service routing without global information exchange | Srihari Nelakuditi {Srihari Nelakuditi Dblpnxsriharinelakuditi}; Rose P. Tsang {Rose P. Tsang Dblpifxfbb}; Zhi-Li Zhang {Zhi-Li Zhang Dblpahxfjaf}
+A proposal for an asymmetric best-effort service | Paul Hurley {Paul Hurley Dblpgaxbfgd}; Jean-Yves Le Boudec {Jean-Yves Le Boudec Dblplxjyleboudec}
+Source-oriented topology aggregation with multiple QoS parameters in hierarchical ATM networks | Turgay Korkmaz {Turgay Korkmaz Dblpcbxdfih}; Marwan Krunz {Marwan Krunz Dblpehxchff}
+Aggregation of guaranteed service flows | Jens B. Schmitt {Jens B. Schmitt Dblpsxjensbschmitt}; Martin Karsten {Martin Karsten Dblphhxdhde}; Lars C. Wolf {Lars C. Wolf Dblpwxlarscwolf}; Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+Impact of marking strategy on aggregated flows in a differentiated services network | Ikjun Yeom {Ikjun Yeom Dblpaexbcfe}; A. L. Narasimha Reddy {A. L. Narasimha Reddy Dblprxalnarasimhareddy}
+Paris Metro pricing: the minimalist differentiated services solution | Andrew M. Odlyzko {Andrew M. Odlyzko Dblpoxandrewmodlyzko}
+Managing and pricing service level agreements for differentiated services | Costas A. Courcoubetis {Costas A. Courcoubetis Dblpdfxfdhg}; Vasilios A. Siris {Vasilios A. Siris Dblphixbfbi}
+Provider-oriented linear price calculation for integrated services | Martin Karsten {Martin Karsten Dblphhxdhde}; Jens B. Schmitt {Jens B. Schmitt Dblpsxjensbschmitt}; Lars C. Wolf {Lars C. Wolf Dblpwxlarscwolf}; Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+Market pricing of differentiated Internet services | Nemo Semret {Nemo Semret Dblpiaxbiee}; Raymond R.-F. Liao {Raymond R.-F. Liao Dblpcjxdhcj}; Andrew T. Campbell {Andrew T. Campbell Dblpcxandrewtcampbell}; Aurel A. Lazar {Aurel A. Lazar Dblplxaurelalazar}
+Resource allocation in multiservice MPLS | Magda Chatzaki {Magda Chatzaki Dblphjxfe}; Stelios Sartzetakis {Stelios Sartzetakis Dblpcaxfahe}; Nikolaos Papadakis {Nikolaos Papadakis Dblpchxdegd}; Costas A. Courcoubetis {Costas A. Courcoubetis Dblpdfxfdhg}
+Supporting differentiated services in MPLS networks | Ilias Andrikopoulos {Ilias Andrikopoulos Dblpgdxcbee}; George Pavlou {George Pavlou Dblppxgeorgepavlou}
+Web server QoS management by adaptive content delivery | Tarek F. Abdelzaher {Tarek F. Abdelzaher Dblpaxtarekfabdelzaher}; Nina T. Bhatti {Nina T. Bhatti Dblpbxninatbhatti}
+Session-based admission control: a mechanism for improving performance of commercial Web sites | Ludmila Cherkasova {Ludmila Cherkasova Dblpiixebda}; Peter Phaal {Peter Phaal Dblphfxbgjf}
+Hop-by-hop flow control as a method to improve QoS in 802.3 LANs | Jerzy Wechta {Jerzy Wechta Dblphdxgeig}; M. Fricker; Fred Halsall {Fred Halsall Dblphjxfhjf}
+Workconserving vs. non-workconserving packet scheduling: an issue revisited | Jörg Liebeherr {Jörg Liebeherr Dblplxjliebeherr}; Erhan Yilmaz {Erhan Yilmaz Dblpecxdbhc}
+Drop behavior of RED for bursty and smooth traffic | Thomas Bonald {Thomas Bonald Dblpdbdxhece}; Martin May {Martin May Dblphfxfjc}
+Reasons not to deploy RED | Martin May {Martin May Dblphfxfjc}; Jean-Chrysostome Bolot {Jean-Chrysostome Bolot Dblpbxjcbolot}; Christophe Diot {Christophe Diot Dblpjixhdj}; Bryan Lyles

@@ -1,0 +1,166 @@
+# Records that are not research papers of IWQoS. Read by tools/import_dblp.py. Everything not listed here is a paper.
+# keynote, invited, panel: talks and discussions printed in the proceedings.
+# poster: works of one or two pages (posters and other very short papers).
+# workshop <name>: a paper of a workshop with organizers of its own, printed in the same book; it is shown in the atlas of that workshop.
+# key, kind, year, pages, title
+iwqos:1998-675209	keynote	1998	VI	Quality-of-Service: Too Little Or Too Much? (How Much Optimization Do We Really Need?)
+iwqos:1998-675210	keynote	1998	VII-VIII	Charging for QoS
+conf/iwqos/CampbellGLMMVZ01	panel	2001	3-5	Panel Discussion: How Will Media Distribution Work in the Internet.
+conf/iwqos/Sventek01	invited	2001	6-8	Invited Talk: Automated, Dynamic Traffic Engineering in Multi-service IP Networks.
+conf/iwqos/KatzPSST05	keynote	2005	3-15	COPS: Quality of Service vs. Any Service at All.
+conf/iwqos/Stal05	keynote	2005	16-16	Beyond Middleware and QoS - Service-Oriented Architectures - Cult or Culture?
+conf/iwqos/HutchisonHSVV05	panel	2005	17-18	Would Self-organized or Self-managed Networks Lead to Improved QoS?.
+conf/iwqos/Bremler-BarrLH06	poster	2006	272-273	Protecting Bursty Applications Against Traffic Aggressiveness.
+conf/iwqos/Avallone06	poster	2006	279-280	A Simple Framework for QoS Provisioning in Traffic Engineered Networks.
+conf/iwqos/DasguptaDPV06	poster	2006	281-283	QoS-GRAF: A Framework for QoS based Grid Resource Allocation with Failure Provisioning.
+conf/iwqos/MalliBD06	poster	2006	284-285	An Enhanced Scalable Proximity Model.
+conf/iwqos/CasadoCAP06	poster	2006	286-287	Flow-Cookies: Using Bandwidth Amplification to Defend Against DDoS Flooding Attacks.
+conf/iwqos/JainSB06	poster	2006	288-289	QoS-Guaranteed Path Selection Algorithm for Service Composition.
+conf/iwqos/HanbaliNA06	poster	2006	295-296	Performance of Ad Hoc Networks with Two-Hop Relay Routing and Limited Packet Lifetime.
+conf/iwqos/ParekhJSPS06	poster	2006	302-303	Issues in Bottleneck Detection in Multi-Tier Enterprise Applications.
+conf/iwqos/BrewkaWD10	poster	2010	1-2	UPnP QoS and queuing in home networks.
+conf/iwqos/ChenCJR10	poster	2010	1-2	Measurements, analysis and modeling of private tracker sites.
+conf/iwqos/ChenHZC10	poster	2010	1-2	A smart RFID system.
+conf/iwqos/DongWCDL10	poster	2010	1-2	Handling triangle inequality violations in Euclidean distance based network coordinate systems.
+conf/iwqos/FanZSWQ10	poster	2010	1-2	Research on uncertain weight of web service QoS criterions.
+conf/iwqos/FuLHHTZ10	poster	2010	1-2	Efficient and fine-grained sharing of encrypted files.
+conf/iwqos/GaoYWZ10	poster	2010	1-2	A measure of growth of user community in OSNs.
+conf/iwqos/GongZNY10	poster	2010	1-2	Traffic-aware base station sleeping in dense cellular networks.
+conf/iwqos/JiangXWZYY10	poster	2010	1-2	Power aware job scheduling with QoS guarantees based on feedback control.
+conf/iwqos/LiZLP10	poster	2010	1-2	Exploring the practicability of mobile sensors in complex environment surveillance.
+conf/iwqos/LiuSP10	poster	2010	1-2	MPIActor: A thread-based MPI program accelerator.
+conf/iwqos/LuoXYZ10	poster	2010	1-2	A clone of social networks to decentralized bootstrapping P2P networks.
+conf/iwqos/PanXLJ10	poster	2010	1-2	Lightweight IP fast reroute with Tunnel-AT.
+conf/iwqos/ShuYHWZ10	poster	2010	1-2	Impacts of duty-cycle on TPGF geographical multipath routing in wireless sensor networks.
+conf/iwqos/WangLX10	poster	2010	1-2	Exploring BitTorrent peer distribution via hybrid PlanetLab-Internet measurement.
+conf/iwqos/WangLX10a	poster	2010	1-2	Data sweeper: A proactive filtering framework for error-bounded sensor data collection.
+conf/iwqos/ZhangWLY10	poster	2010	1-2	Efficient parallel searching with TCAMs.
+conf/iwqos/LengHYXW15	poster	2015	51-52	A self-adaptive reconfiguration scheme for throughput maximization in municipal WMNs.
+conf/iwqos/LiYZW15	poster	2015	53-54	An online cloud data center simulation system.
+conf/iwqos/YaqubJM15	poster	2015	55-56	Managing traffic-light-duration by exploiting smart antenna technology (MATSAT).
+conf/iwqos/LuX15	poster	2015	57-58	SFabric: A scalable SDN based large layer 2 data center network fabric.
+conf/iwqos/SunZ15	poster	2015	59-60	An efficient distributed algorithm for spectrum allocation in multi-hop cognitive radio networks.
+conf/iwqos/XiNSTGW15	poster	2015	61-62	Collaborative localization in participatory sensing with load balancing.
+conf/iwqos/MaoHLSL15	poster	2015	63-64	FRINGE: Improving the scalability of Ethernet DCN via efficient software-defined edge control.
+conf/iwqos/GuckRK15	poster	2015	65-66	Model-based control plane for fast routing in industrial QoS network.
+conf/iwqos/SuLXZW15	poster	2015	67-68	TSP: A traffic sharing platform for mobile networks.
+conf/iwqos/YangWXL15	poster	2015	69-70	α%-Green is enough: Refocusing on Internet routing optimization.
+conf/iwqos/ZakerinasabW15	poster	2015	69-70	Does chunk size matter in distributed video transcoding?
+conf/iwqos/AmmarV15	poster	2015	71-72	QoE-aware routing for video streaming over wired networks.
+conf/iwqos/WangLC15	poster	2015	73-74	Modeling and performance analysis of the multiple controllers' approach in software defined networking.
+conf/iwqos/DevlicKLST15	poster	2015	75-76	Towards QoE-aware adaptive video streaming.
+conf/iwqos/ZhouWG0PHW15	poster	2015	77-78	Improving QoS in SDN with lossless multi-domain reconfigurations.
+conf/iwqos/HuWS15	poster	2015	79-80	Path-aware peer-assisted web content delivery against network failures.
+conf/iwqos/LiuWZY15	poster	2015	79-80	PFT-CCKP: A proactive fault tolerance mechanism for data center network.
+conf/iwqos/LiHLYSL15	poster	2015	81-82	Secure double spectrum auctions.
+conf/iwqos/ZhuHRZW15	poster	2015	83-84	A distributed RFID reader activation approach.
+conf/iwqos/HuangZW16	poster	2016	1-2	HybridFlow: A lightweight control plane for hybrid SDN in enterprise networks.
+conf/iwqos/IbidunmoyeME16	poster	2016	1-2	Real-time detection of performance anomalies for cloud services.
+conf/iwqos/KhanF16	poster	2016	1-2	Multi-channel mode for emergency system in urban connected vehicles.
+conf/iwqos/LengHQX16	poster	2016	1-2	A decision-tree-based on-line flow table compressing method in Software Defined Networks.
+conf/iwqos/LuoJLZZ16	poster	2016	1-2	sdnMAC: A software defined networking based MAC protocol in VANETs.
+conf/iwqos/SuryaprakashM16	poster	2016	1-2	Reliability in future radio access networks: From linguistic to quantitative definitions.
+conf/iwqos/TangSWLX16	poster	2016	1-2	Achieving convergent causal consistency and high availability with asynchronous replication.
+conf/iwqos/WangZHPLL16	poster	2016	1-2	FDALB: Flow distribution aware load balancing for datacenter networks.
+conf/iwqos/WenHYCX16	poster	2016	1-2	Improving revenue for reliability-aware VDC embedding in a software-defined data center.
+conf/iwqos/Wu0LDZ016	poster	2016	1-2	Tube caching: An effective caching scheme in Content-Centric Networking.
+conf/iwqos/YuQ16	poster	2016	1-2	FTDC: A fault-tolerant server-centric data center network.
+conf/iwqos/ZhangWSY16	poster	2016	1-2	Tradeoff between executing time and revenue for runtime service composition.
+conf/iwqos/ZhangXCW16	poster	2016	1-2	IP lookup using Minimal Perfect Hashing.
+conf/iwqos/ZhaoLM16	poster	2016	1-2	Low delay streaming of DASH content with WebRTC data channel.
+conf/iwqos/ZhuLQSSW16	poster	2016	1-2	Traffic big data based path planning strategy in public vehicle systems.
+conf/iwqos/ZhuWQW16	poster	2016	1-2	On efficiently harnessing cloud to securely solve linear regression and other matrix operations.
+conf/iwqos/PengPW17	poster	2017	1-2	On the measurement of P2P file synchronization: Resilio Sync as a case study.
+conf/iwqos/TanabeNHY17	poster	2017	1-2	A study on resource granularity of vEPC optimal resource assignment.
+conf/iwqos/YuLCZ17	poster	2017	1-2	Efficient group labeling for multi-group RFID systems.
+conf/iwqos/ZhangWLZ17	poster	2017	1-2	Accelerating mobile web browsing with screen scrolling.
+conf/iwqos/ZhaoMGZZL17	poster	2017	1-2	Social media stickiness in Mobile Personal Livestreaming service.
+conf/iwqos/ZhuL17	poster	2017	1-2	C2: Procuring uncertain freelancers for interactive live video transcoding.
+conf/iwqos/CerovicPAH18	poster	2018	1-2	Improving TRILL Mesh Network's Throughput Using Smart NICs.
+conf/iwqos/Chen0LXZ0ZL18	poster	2018	1-2	Minimizing the Cask Effect of Multi-Source Content Delivery.
+conf/iwqos/ChenGLWP18	poster	2018	1-2	Sensing Power Spectrum Density of True Ultrasounds on Mobile Devices.
+conf/iwqos/GrandiCBAC18	poster	2018	1-2	SWAM: SDN-Based Wi-Fi Small Cells with Joint Access-Backhaul and Multi-Tenant Capabilities.
+conf/iwqos/HeF0WL18	poster	2018	1-2	Edge Computing Empowered Generative Adversarial Networks for Realtime Road Sensing.
+conf/iwqos/KushnirGSU18	poster	2018	1-2	Predicting Outages in Radio Networks with Alarm Data.
+conf/iwqos/NakamuraMSAYY18	poster	2018	1-2	Design and Evaluation of In-Situ Resource Provisioning Method for Regional IoT Services.
+conf/iwqos/WeiL0W18	poster	2018	1-2	Energy-Aware Allocation of Approximate Query Processing Over Data Streams with Error Guarantee.
+conf/iwqos/WeiW0T18	poster	2018	1-2	Data Quality Aware Task Allocation Under a Feasible Budget in Mobile Crowdsensing.
+conf/iwqos/YuGLCWP18	poster	2018	1-2	Practical Key Tag Monitoring in RFID Systems.
+conf/iwqos/Zhang18	poster	2018	1-2	Improved Adam Optimizer for Deep Neural Networks.
+conf/iwqos/ZhangLPW18	poster	2018	1-2	Highlight-Aware Content Placement in Crowdsourced Livecast Services.
+conf/iwqos/Zhou18	poster	2018	1-2	An Online Placement Scheme for VNF Chains in Geo-Distributed Clouds.
+conf/iwqos/HanawaMYS21	poster	2021	1-2	Adaptive Search Area Configuration for Location-based P2P Networks.
+conf/iwqos/KimCIZHJ21	poster	2021	1-2	MoDEMS: Optimizing Edge Computing Migrations For User Mobility.
+conf/iwqos/WeiSK21	poster	2021	1-2	High-QoE DASH Live Streaming Using Reinforcement Learning.
+conf/iwqos/ZhangZ021	poster	2021	1-2	Joint Optimization of Multi-user Computing Offloading and Service Caching in Mobile Edge Computing.
+conf/iwqos/JiSYQZCCSVY23	poster	2023	1-2	Adaptive Provisioning In-band Network Telemetry at Computing Power Network [invited].
+conf/iwqos/LiLSSQT23	poster	2023	1-2	Improving Precision of Detecting Deserialization Vulnerabilities with Bytecode Analysis.
+conf/iwqos/Wang23	poster	2023	1-2	Federated Learning with Adaptive Weighted Model Aggregation.
+conf/iwqos/WangCCHY23	poster	2023	1-2	MARS: Fault Localization in Programmable Networking Systems with Low-cost In-Band Network Telemetry.
+conf/iwqos/CaoTPLM24	poster	2024	1-2	QoS Perception for Cloud Databases: Necessity, Trends, and Challenges.
+conf/iwqos/DengLL24	poster	2024	1-2	On Simultaneous Recognition and Locating of Contextual Objects with Unmodulated Acoustic Signals Using Machine Learning.
+conf/iwqos/DengLYL24	poster	2024	1-2	A Novel Approach for Integrated Optical Camera Communication and Sensing Using Reflected Light.
+conf/iwqos/DuZLZ24	poster	2024	1-2	Optimizing Tail Latency by Critical Window-based Dynamic Cache Space Allocation.
+conf/iwqos/HuangLMC24	poster	2024	1-2	HTTP/3 over Information-Centric Networking.
+conf/iwqos/LinLL24	poster	2024	1-2	A QoS-Aware Training Framework for ViT Compression, Partition, and Distillation.
+conf/iwqos/LuZWJL24	poster	2024	1-2	Online Trajectory Optimization and Resource Allocation in UAV-Assisted NOMA-MEC Systems.
+conf/iwqos/LvLLX24	poster	2024	1-2	Towards Optimal Topology-Aware AllReduce Synthesis.
+conf/iwqos/MaDHZ24	poster	2024	1-2	Privacy-Preserving Ridesharing via Probabilistic Matching.
+conf/iwqos/PanWZLNL24	poster	2024	1-2	Every Little Bit Helps: A Semantic-aware Tail Label Understanding Framework.
+conf/iwqos/PengDGCX24	poster	2024	1-2	vDID: Blockchain-Enabled Verifiable Decentralized Identity Management for Web 3.0.
+conf/iwqos/TaoCPLM24	poster	2024	1-2	Improving QoS of Workloads with CPU Pinning: A Deep Reinforcement Learning Approach.
+conf/iwqos/TianQL24	poster	2024	1-2	GreenLLM: Towards Efficient Large Language Model via Energy-aware Pruning.
+conf/iwqos/WangXLPC24	poster	2024	1-2	Lightweight Multimodal Defect Detection at the Edge via Cross-Modal Distillation.
+conf/iwqos/XueX24	poster	2024	1-2	Profit-aware Edge Server Placement based on All-pay Auction for Edge Offloading.
+conf/iwqos/ZhangZW24	poster	2024	1-2	Improving Real-Time Service Quality Through Parallel Monte Carlo Tree Search.
+conf/iwqos/ZhaoHZBL24	poster	2024	1-2	Game-Theoretic Dependent Task Offloading and Resource Pricing in Vehicular Edge Computing.
+conf/iwqos/ZhuZCF24	poster	2024	1-2	Towards Efficient Compound Large Language Model System Serving in the Wild.
+conf/iwqos/ChenMZDLH25	poster	2025	1-2	HFHEMS: Energy-Efficient Hierarchical Federated Learning via Model Distillation.
+conf/iwqos/ChenXHYLLYY25	poster	2025	1-2	Relational Graph Attention Network Combined with Burst Position Encoding for Traffic Classification.
+conf/iwqos/DuCXWLLC25	poster	2025	1-2	GeoWatch: Measuring Geoblocking Practices Towards China at Scale.
+conf/iwqos/FengQWHLLLLZW25	poster	2025	1-2	DeSync: Proactive Congestion Control via Random Delay Offsets for Large-Scale ML Training.
+conf/iwqos/FuWZZG25	poster	2025	1-2	Analyzing the Delay Bound for Network Slicing.
+conf/iwqos/GuYLZGPW25	poster	2025	1-2	Int-Selection: Passive In-Band Network-Wide Telemetry Based on Flow Selection.
+conf/iwqos/HouYLLL25	poster	2025	1-2	Online Resource Allocation for Live Multicast in Edge Computing Networks.
+conf/iwqos/HuPHC25	poster	2025	1-2	6CNIS: An Efficient IPv6 Cellular Network Identification System.
+conf/iwqos/LiBWSY25	poster	2025	1-2	JointSerLoRA: Cache-Aware LoRA Inference Serving.
+conf/iwqos/LiLLDD25	poster	2025	1-2	FitFEC: A Multi-Scale Transformer for Optimizing Packet Loss Recovery.
+conf/iwqos/LiY25	poster	2025	1-2	Rate Control for Video Streaming System with Neural Codecs.
+conf/iwqos/LinFQLLTWTL25	poster	2025	1-2	Flux: Fine-Grained Communication Scheduling for Distributed Training in Multi-Tenant AI Clusters.
+conf/iwqos/LingQZLFCFLCW25	poster	2025	1-2	Effective Phase Alignment: Reducing Queuing Delay in Multi-CQF for Deterministic Networking.
+conf/iwqos/LiuL25	poster	2025	1-2	RAGIIoT: Risk-Aware Attack Graph Generation for IIoT via Automated CVE-Tactic Mapping.
+conf/iwqos/LiuQFZXLLCLW25	poster	2025	1-2	ReCQF: Enhancing CQF Redundancy with Delay Alignment Scheduling in TSN.
+conf/iwqos/ShanZLFY25	poster	2025	1-2	UURA: Uncertainty-Averse Unified Resource Allocation in Overcommited Private Clouds.
+conf/iwqos/SuJZ25	poster	2025	1-2	Particle Field Diffusion Evolutionary for Multi-Objective QoS Optimization in Swarm UAVs.
+conf/iwqos/SunLZY25	poster	2025	1-2	Heterogeneous Adversarial Feature Enhancement Model for Blockchain Account Classification.
+conf/iwqos/WangCDX25	poster	2025	1-2	Dynamic Leader Scheduling with Enhanced QoS for Raft Under Cross-Domain Scenarios.
+conf/iwqos/WangHFCTZ25	poster	2025	1-2	DSTrust: Dynamic Trust Management via Attention-Based Deep Spatio-Temporal Networks.
+conf/iwqos/WangSWYDF25	poster	2025	1-2	A Knowledge-enhanced Hierarchical Graph Transfer Learning Framework for Large-scale Mobile Traffic Prediction.
+conf/iwqos/WangZRWZ25	poster	2025	1-2	Towards Efficient Secure Aggregation based on In-Network Computing.
+conf/iwqos/WangZTZ25	poster	2025	1-2	Detecting and Tracing Dataset Misuse in Fine-Tuning Text-to-Image Models.
+conf/iwqos/WuZYZLLLLLCW25	poster	2025	1-2	Polyx: Accelerating Verification of Traffic Migration in Large-Scale BGP Networks.
+conf/iwqos/XiongLH25	poster	2025	1-2	Prediction-Based Link Adaptive Forwarding Method in Vehicular Named Data Networking.
+conf/iwqos/XuLLW25	poster	2025	1-2	PNEST: Dynamic Address Hopping and Key Field Obfuscation for Privacy Protection.
+conf/iwqos/YangDWX25	poster	2025	1-2	HNCC: Host-Network Collaborative Congestion Control for RDMA.
+conf/iwqos/YangLYD25	poster	2025	1-2	LLMEmu: Execution-Driven Emulator for High-Fidelity Distributed LLM Training.
+conf/iwqos/YangYZWJSS25	poster	2025	1-2	Remote Management Device Identification Based on Multimodal Feature Fusion.
+conf/iwqos/ZhangRYH25	poster	2025	1-2	RGen: A Real-Time Pattern Mining Approach to Target Generation for Internet-Wide IPv6 Scanning.
+conf/iwqos/ZhangZXLZS25	poster	2025	1-2	CATE: A Cross-Attention-Transformer Based Method for Traffic Engineering.
+conf/iwqos/ZhuYCSCJHLZW25	poster	2025	1-2	Handling Data Plane Program Deployment Dynamics with High-Quality Generative Diffusion Models.
+conf/iwqos/ZhugeGGTW25	poster	2025	1-2	DSCC: Dynamic Synergistic Congestion Control of PFC and ECN for RDMA Datacenter Networks.
+conf/iwqos/ChenH26	poster	2026	1-2	Janus: Edge Content Negotiation for Agent-Oriented Web QoS.
+conf/iwqos/ErzurumluogluSAAI26	workshop QSP-AI-MetaTwin	2026	1-8	Privacy-aware Hand Gesture Recognition using Textile-based Sensing Glove.
+conf/iwqos/HuangCS26	poster	2026	1-2	MAS-CP: Multi-Agent Communication Prediction for Distributed Deep Neural Network Training.
+conf/iwqos/HuangWHTZL26	workshop GCNI	2026	1-6	Dynamic Malicious Encrypted Traffic Detection via Temporal Knowledge Graph in Cloud-Edge Networks.
+conf/iwqos/JiangH26	workshop GCNI	2026	1-6	Toward Communication-Sensing Integrated Cloud-Network Monitoring: Real-Time Vibration Event Recognition on Underground Optical Cables.
+conf/iwqos/LiGF26	poster	2026	1-2	Exploring Energy Saving Opportunities for Data Center Cooling Systems.
+conf/iwqos/LiTM26	poster	2026	1-2	ISP-Path Alignment Can Outweigh Protocol: An HTTP/3 Case Study in Suzhou, China.
+conf/iwqos/RuanHLXS26	poster	2026	1-2	Prediction-Based Adaptive Edge Caching Update Strategy for the Internet of Vehicles.
+conf/iwqos/SalemAA26	workshop QSP-AI-MetaTwin	2026	1-8	QoS, Privacy, and Security Challenges in Deploying Metaverse-Based Virtual Reality Learning for Children with Dyslexia: A Case Study.
+conf/iwqos/TuLXM26	poster	2026	1-2	Inferring Starlink Latency Structure from Public RIPE Atlas Measurements.
+conf/iwqos/YangZGDW26	workshop GCNI	2026	1-6	CEINR: Critical Element-aware In-Network Recovery for Distributed Machine Learning.
+conf/iwqos/YuZLFC26	workshop GCNI	2026	1-6	MiniQ: Minimizing Tail Latency for Cloud SFCs with Queuing-aware Execution Planning.
+conf/iwqos/YuanHLXS26	poster	2026	1-2	An Adaptive Multi-Metric Forwarding Strategy for Vehicular Named Data Networking with Hybrid Contention and Opportunistic Delivery.
+conf/iwqos/YueHZLWT26	workshop GCNI	2026	1-6	VerbSight: Proactive Traffic Demand Forecasting for RDMA-based Generative Model Training Clusters.
+conf/iwqos/ZhangGTHWY26	workshop GCNI	2026	1-6	Critical Layer-aware Distributed Machine Learning.
+conf/iwqos/ZhaoGFWS26	poster	2026	1-2	Fair Scheduling for Lossless RDMA Networks.

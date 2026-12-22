@@ -1,0 +1,47 @@
+# IWQoS 2004
+# source: https://dblp.org/db/conf/iwqos/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://mailman.postel.org/pipermail/end2end-interest/2004-April/004106.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 30 papers of the proceedings placed in their sessions, 3 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the names of the sessions come from the records of the proceedings in Crossref
+@session Keynotes | 
+@keynote Keynote talk on sensor networks | Andrew T. Campbell {Andrew T. Campbell Dblpcxandrewtcampbell}
+@keynote Keynote talk | Hui Zhang {Hui Zhang Dblpzxhuizhangb}
+@session Panel | 
+@panel New Frontiers in Quality of Service | Srinivasan Keshav {Srinivasan Keshav Dblpfjxhdj} [chair]
+@session Ad hoc, wireless, mobile and sensor networks | 
+Enhancing mobile QoS based on movement contracts | Frank A. Zdarsky {Frank A. Zdarsky Dblpgaxfjbg}; Jens B. Schmitt {Jens B. Schmitt Dblpsxjensbschmitt}
+Robust communications for sensor networks in hostile environments | Ossama Younis {Ossama Younis Dblpedxcagc}; Sonia Fahmy {Sonia Fahmy Dblpfxsoniafahmy}; Paolo Santi {Paolo Santi Dblpedxbdgb}
+Distributed on-line schedule adaptation for balanced slot allocation in wireless ad hoc networks | Theodoros Salonidis {Theodoros Salonidis Dblphexfehb}; Leandros Tassiulas {Leandros Tassiulas Dblpadxdied}
+Mobility assisted optimal routing in noninterfering mobile ad hoc networks | Jihui Zhang {Jihui Zhang Dblpddxbgheyc}; Yunnan Wu {Yunnan Wu Dblpdaxdcb}; Qian Zhang {Qian Zhang Dblpaexcaceyb}; Bo Li {Bo Li Dblpfaxdeacyb}; Wenwu Zhu {Wenwu Zhu Dblpjhxgdaiyb}; Sun-Yuan Kung {Sun-Yuan Kung Dblpcfxegea}
+@session Web servers and E-commerce provisioning | 
+Decay function model for resource configuration and adaptive allocation on Internet servers | Minghua Xu {Minghua Xu Dblpddxchjiyd}; Cheng-Zhong Xu {Cheng-Zhong Xu Dblpbibxchgfyb}
+Yaksha: a self-tuning controller for managing the performance of 3-tiered Web sites | Abhinav Kamra {Abhinav Kamra Dblpafxgdec}; Vishal Misra {Vishal Misra Dblpcjxghce}; Erich M. Nahum {Erich M. Nahum Dblpagxcaff}
+Provisioning servers in the application tier for e-commerce systems | Daniel A. M. Villela {Daniel A. M. Villela Dblpbjcxagfj}; Prashant Pradhan {Prashant Pradhan Dblpjexfjjj}; Dan Rubenstein {Dan Rubenstein Dblprxdanrubenstein}
+Triage: performance isolation and differentiation for storage systems | Magnus Karlsson {Magnus Karlsson Dblpiexehhayc}; Christos T. Karamanolis {Christos T. Karamanolis Dblpeexfajc}; Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}
+@session Packet scheduling and queue management | 
+Coordinated aggregate scheduling for improving end-to-end delay performance | Wei Sun {Wei Sun Dblpajxfaec}; Kang G. Shin {Kang G. Shin Dblpsxkanggshin}
+Local flow separation | Vincenzo Liberatore {Vincenzo Liberatore Dblpafxcaih}
+A simple FIFO-based scheme for differentiated loss guarantees | Yaqing Huang {Yaqing Huang Dblphaxfafe}; Roch Guérin {Roch Guérin Dblpbfxhef}
+Delay bound Guarantees with WFQ-based CBQ discipline | Anne Millet {Anne Millet Dblpddxddfe}; Zoubir Mammeri {Zoubir Mammeri Dblpedxfjea}
+Network calculus meets queueing theory -a simulation based approach to bounded queues | Krishna Pandit {Krishna Pandit Dblpdaxbihc}; Jens B. Schmitt {Jens B. Schmitt Dblpsxjensbschmitt}; Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+@session Network QoS: specification, monitoring and bandwidth allocation | 
+Service performance monitoring for EGPRS networks based on treatment classes | David Soldani {David Soldani Dblpbcxgjgi}; N. Lokuge {N. Lokuge Dblpbcxcfed}; A. Kuurne {A. Kuurne Dblpccxddag}
+Service quality measurements for IPv6 inter-networks | Dimitrios P. Pezaros {Dimitrios P. Pezaros Dblpejxbafb}; David Hutchison {David Hutchison Dblphxdavidhutchison}; Francisco J. García {Francisco J. García Dblpaixcaed}; Robert D. Gardner {Robert D. Gardner Dblpiaxgdda}; Joseph S. Sventek {Joe Sventek Dblpsxjssventek}
+A mechanism for equitable bandwidth allocation under QoS and budget constraints | Sreenivas Gollapudi {Sreenivas Gollapudi Dblpgxsreenivasgollapudi}; D. Sivakumar {D. Sivakumar Dblphhxfhegyb}
+Towards a formal model for QoS specification and handling in networks | Zoubir Mammeri {Zoubir Mammeri Dblpedxfjea}
+Backward connection preemption in multiclass QoS-aware networks | Li Lei {Li Lei Dblpdjxchdf}; Sampalli Srinivas {Sampalli Srinivas Dblpsxsrinivassampalli}
+@session Multimedia streaming and content distribution | 
+On quality-of-service and energy consumption tradeoffs in FEC-encoded audio streaming | Zhinan Zhou {Zhinan Zhou Dblpicxgieg}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}; Seyed Masoud Sadjadi {Seyed Masoud Sadjadi Dblpsxseyedmasoudsadjadi}
+Incentive mechanism for peer-to-peer media streaming | Ahsan Habib {Ahsan Habib Dblphxahsanhabib}; John Chuang {John C.-I. Chuang Dblpcxjohnchuang}
+Towards content distribution networks with latency guarantees | Chengdu Huang {Chengdu Huang Dblphaxfjbe}; Tarek F. Abdelzaher {Tarek F. Abdelzaher Dblpaxtarekfabdelzaher}
+Policy-driven multifile distribution | Catherine Rosenberg {Catherine Rosenberg Dblpidxcghd}; Pascal Pons {Pascal Pons Dblpaexfehh}; Dongyan Xu {Dongyan Xu Dblpfjxffdj}
+@session Network topologies, overlays and P2P | 
+Small world overlay P2P networks | Ken Y. K. Hui {Ken Y. K. Hui Dblphgxcajj}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}; David K. Y. Yau {David K. Y. Yau Dblpehxfjaf}
+Topology design for service overlay networks with bandwidth guarantees | Sibelius Lellis Vieira {Sibelius Lellis Vieira Dblpghxgjge}; Jörg Liebeherr {Jörg Liebeherr Dblplxjliebeherr}
+Maxmin overlay multicast: rate allocation and tree construction | Yi Cui {Yi Cui Dblpgfxcfhgyb}; Yuan Xue {Yuan Xue Dblpebxffcgyb}; Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}
+Service availability: a new approach to characterize IP backbone topologies | Ram Keralapura {Ram Keralapura Dblpigxbdjc}; Chen-Nee Chuah {Chen-Nee Chuah Dblpehxeegf}; Gianluca Iannaccone {Gianluca Iannaccone Dblpbdxdbca}; Supratik Bhattacharyya {Supratik Bhattacharyya Dblpbfxdgj}
+@session QoS, TCP and applications | 
+Paving the first mile for QoS-dependent applications and appliances | Mohamed A. El-Gendy {Mohamed A. El-Gendy Dblpfhxhcg}; Abhijit Bose {Abhijit Bose Dblpidxdcfd}; Seong-Taek Park {Seong-Taek Park Dblpbhcxfbii}; Kang G. Shin {Kang G. Shin Dblpsxkanggshin}
+Client-centered energy and delay analysis for TCP downloads | Haijin Yan {Haijin Yan Dblpefxdbeb}; Rupa Krishnan {Rupa Krishnan Dblpejxdbhg}; Scott A. Watterson {Scott A. Watterson Dblpddxgfeh}; David K. Lowenthal {David K. Lowenthal Dblplxdavidklowenthal}; Kang Li {Kang Li Dblplxkanglib}; Larry L. Peterson {Larry L. Peterson Dblppxllpeterson}
+Single-service quality differentiation | Gunnar Karlsson {Gunnar Karlsson Dblphbxfbha}; Henrik Lundqvist {Henrik Lundqvist Dblphfxhda}; Ignacio Más Ivars {Ignacio Más Ivars Dblpabxdfjd}
+Where packet traces meet speech samples: an instrumental approach to perceptual QoS evaluation of VoIP | Florian Hammer {Florian Hammer Dblpahxdjgi}; Peter Reichl {Peter Reichl Dblpebxcgid}; Thomas Ziegler {Thomas Ziegler Dblpedxbdcjyb}
