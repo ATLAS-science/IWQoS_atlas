@@ -1,0 +1,213 @@
+{
+ "year": 2003,
+ "source": "https://mailman.postel.org/pipermail/end2end-interest/2003-April/003012.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Analysis and Modeling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Network Characteristics: Modelling, Measurements, and Admission Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical Characterization for Per-hop QoS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Analysis of Server Sharing Collectives for Content Distribution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Approximation of the End-to-End Delay Distribution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource Allocation and Admission Control",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Price-Based Resource Allocation in Wireless Ad Hoc Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Achieving Fairness in the Joint Allocation of Processing and Bandwidth Resources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Admission Control for Heterogeneous Multicast with Bandwidth Guarantees",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multimedia and Incentives",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Subjective Impression of Variations in Layer Encoded Videos",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Moving Average Predictor for Playout Delay Control in VoIP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "To Play or to Control: A Game-Based Control-Theoretic Approach to Peer-to-Peer Incentive Engineering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Routing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Routing and Grooming in Two-Tier Survivable Optical Mesh Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Network Re-optimization Schemes for MPLS and Optical Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HMP: Hotspot Mitigation Protocol for Mobile Ad hoc Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dependability and Fault Tolerance",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving Dependability of Real-Time Communication with Preplanned Backup Routes and Spare Resource Pool",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fault Tolerance in Networks with an Advance Reservation Service",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "QoS in Demand: Who Needs it Anyway?",
+     "authors": [
+      "Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce} [chair]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Availability and Dependability",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Failure Insensitive Routing for Ensuring Service Availability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network Availability Based Service Differentiation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quality of Availability: Replica Placement for Widely Distributed Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Web Services",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Latency Quantiles to Engineer QoS Guarantees for Web Services",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DotQoS - A QoS Extension for .NET Remoting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Resource Allocation for Shared Data Centers Using Online Measurements",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Rate-based QoS",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Providing Deterministic End-to-End Fairness Guarantees in Core-Stateless Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Per-domain Packet Scale Rate Guarantee for Expedited Forwarding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Achieving Weighted Service Differentiation: An End-to-End Perspective",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Storage",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online Response Time Optimization of Apache Web Server",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Practical Learning-Based Approach for Dynamic Storage Bandwidth Allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CacheCOW: QoS for Storage System Caches",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpefxdcce": "45/3224"
+ }
+}

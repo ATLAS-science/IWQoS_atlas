@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,gcni2026.txt
+1,2026,talk,Organizing committee,Yuxiang Hu (organizer),Organizers,,gcni2026.txt
+1,2026,session,Cloud and Edge Networks,,,,gcni2026.txt
+1,2026,paper,Dynamic Malicious Encrypted Traffic Detection via Temporal Knowledge Graph in Cloud-Edge Networks,Qilong Huang; Zihao Wang; Yuxiang Hu; Le Tian; Yufei Zhu; Menglong Li,Cloud and Edge Networks,,gcni2026.txt
+1,2026,paper,MiniQ: Minimizing Tail Latency for Cloud SFCs with Queuing-aware Execution Planning,Weijia Yu; Wei Zhang; Guoyuan Li; Wendi Feng; Jianjun Chang,Cloud and Edge Networks,,gcni2026.txt
+1,2026,paper,Toward Communication-Sensing Integrated Cloud-Network Monitoring: Real-Time Vibration Event Recognition on Underground Optical Cables,Wanchang Jiang; Yuan Huang,Cloud and Edge Networks,,gcni2026.txt
+1,2026,session,Machine Learning Model Training,,,,gcni2026.txt
+1,2026,paper,CEINR: Critical Element-aware In-Network Recovery for Distributed Machine Learning,Jixing Yang; Shuran Zhang; Zehua Guo; Songshi Dou; Jianye Wang,Machine Learning Model Training,,gcni2026.txt
+1,2026,paper,VerbSight: Proactive Traffic Demand Forecasting for RDMA-based Generative Model Training Clusters,Yi Yue; Zhengxin Han; Shuai Zhang; Ying Liu; Yapeng Wang; Xiongyan Tang,Machine Learning Model Training,,gcni2026.txt
+1,2026,paper,Critical Layer-aware Distributed Machine Learning,Shuran Zhang; Zehua Guo; Jiaxin Tan; Zihao Huang; Chong Wu; Chao Yao,Machine Learning Model Training,,gcni2026.txt

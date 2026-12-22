@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:chao-yao-dblpjjxgheh, dblp: "99/6747"}
+  - {id: name:chong-wu-dblpecxfaifyba, dblp: "42/5085-10"}
+  - {id: name:guoyuan-li-dblpagxhabj, dblp: "06/7019"}
+  - {id: name:jianjun-chang-dblpeacxdjfg, dblp: "402/3956"}
+  - {id: name:jianye-wang-dblpbhhxjebj, dblp: "177/9419"}
+  - {id: name:jiaxin-tan-dblpchgxibgj, dblp: "276/8169"}
+  - {id: name:jixing-yang-dblpbfbxjdif, dblp: "151/9385"}
+  - {id: name:le-tian-dblpbjxfdbjyc, dblp: "19/5319-2"}
+  - {id: name:menglong-li-dblpdgxiceh, dblp: "36/8247"}
+  - {id: name:qilong-huang-dblpbfdxegib, dblp: "153/4681"}
+  - {id: name:shuai-zhang-dblphbxcai, dblp: "71/208"}
+  - {id: name:shuran-zhang-dblpefxibde, dblp: "45/8134"}
+  - {id: name:songshi-dou-dblpchgxcdje, dblp: "276/2394"}
+  - {id: name:wanchang-jiang-dblpaaxbajf, dblp: "00/1095"}
+  - {id: name:wei-zhang-dblpbaxeggb, dblp: "10/4661"}
+  - {id: name:weijia-yu-dblpdbaxdjcd, dblp: "310/3923"}
+  - {id: name:wendi-feng-dblpcccxfjcb, dblp: "222/5921"}
+  - {id: name:xiongyan-tang-dblpbigxddfc, dblp: "186/3352"}
+  - {id: name:yapeng-wang-dblpdjxiddc, dblp: "39/8332"}
+  - {id: name:yi-yue-dblpbbjxifhdyb, dblp: "119/8573-1"}
+  - {id: name:ying-liu-dblpjbxbbc, dblp: "91/112"}
+  - {id: name:yuan-huang-dblpbfxidjb, dblp: "15/8391"}
+  - {id: name:yufei-zhu-dblpbidxbgcj, dblp: "183/1629"}
+  - {id: name:yuxiang-hu-dblpbaxchhdye, dblp: "10/2773-4"}
+  - {id: name:zehua-guo-dblpbefxifeb, dblp: "145/8541"}
+  - {id: name:zhengxin-han-dblpeefxdbcg, dblp: "445/3126"}
+  - {id: name:zihao-huang-dblpceexedfd, dblp: "244/4353"}
+  - {id: name:zihao-wang-dblpbeixjgff, dblp: "148/9655"}

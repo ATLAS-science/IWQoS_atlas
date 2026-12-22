@@ -1,0 +1,314 @@
+{
+ "year": 2005,
+ "source": "https://mailman.postel.org/pipermail/end2end-interest/2005-May/004943.html",
+ "read": "2026-12-22",
+ "note": "the session chairs come from the programme of the conference (University of Passau)",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "COPS: Quality of Service vs. Any Service at All",
+     "authors": [
+      "Randy H. Katz {Randy H. Katz Dblpkxrandyhkatz}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Beyond Middleware and QoS - Service-Oriented Architectures - Cult or Culture?",
+     "authors": [
+      "Michael Stal {Michael Stal Dblpcixciba}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "QoS in Overlay Network",
+   "chairs": [
+    "Klaus Wehrle {Klaus Wehrle Dblpwxklauswehrle}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Overlay Networks with Linear Capacity Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A High-Throughput Overlay Multicast Infrastructure with Network Coding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Topological Design of Service Overlay Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "QoS in Wireless Environments",
+   "chairs": [
+    "Baochun Li {Baochun Li Dblplxbaochunli}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "QoS Guarantees in Multimedia CDMA Wireless Systems with Non-precise Network Parameter Estimates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LT-TCP: End-to-End Framework to Improve TCP Performance over Networks with Lossy Channels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Transport Layer Adaptation in Heterogeneous Wireless Data Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analyzing Object Detection Quality Under Probabilistic Coverage in Sensor Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Papers: Work in Progress - Innovative, Provocative and Visionary Statements",
+   "chairs": [
+    "Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Quality of Service Authentication, Authorization and Accounting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Preliminary Results Towards Building a Highly Granular QoS Controller",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Concept of Admission Control in Packet Switching Networks Based on Tentative Accommodation of Incoming Flows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Uplink QoS of Wifi Hotspots",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resilient State Management in Large Scale Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Analysis of Wireless Scheduling with ARQ in Fast Fading Channels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Privacy and Reliability by Dispersive Routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Online LSP Merging Algorithms for MPLS-TE",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implicit Flow QoS Signaling Using Semantic-Rich Context Tags",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "The User Experience of QoS",
+   "chairs": [
+    "Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Self-tuning Fuzzy Control Approach for End-to-End QoS Guarantees in Web Servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Calculation of Speech Quality by Aggregating the Impacts of Individual Frame Losses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Best-Effort Versus Reservations Revisited",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Advanced QoS Protocol for Real-Time Content over the Internet",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Papers: The Impact of QoS - Where Industry Meets Academia",
+   "chairs": [
+    "Georgios Karagiannis {Georgios Karagiannis Dblpidxbgbg}",
+    "François Le Faucheur {Francois Le Faucheur Dblpbcfxaijb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using IP as Transport Technology in Third Generation and Beyond Radio Access Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Closing the Gap Between Industry, Academia and Users: Is There a Need for QoS in Wireless Systems?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Why QoS Will Be Needed in Metro Ethernets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Research Issues in QoS Provisioning for Personal Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RSVP Standards Today and the Path Towards a Generic Messenger",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QoS in Hybrid Networks - An Operator's Perspective",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QoS for Aggregated Flows in VPNs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supporting Mission-Critical Applications over Multi-service Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "QoS in Large Scale Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Designing a Predictable Internet Backbone with Valiant Load-Balancing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Preserving the Independence of Flows in General Topologies Using Turn-Prohibition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supporting Differentiated QoS in MPLS Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Avoiding Transient Loops Through Interface-Specific Forwarding",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Would Self-organized or Self-managed Networks Lead to Improved QoS?",
+     "authors": [
+      "David Hutchison {David Hutchison Dblphxdavidhutchison}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Stochastic QoS",
+   "chairs": [
+    "Jan de Meer {Jan de Meer Dblpdixdecd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Analysis of Stochastic Service Guarantees in Communication Networks: A Server Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Preemptive Packet-Mode Scheduling to Improve TCP Performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Edge-Based Differentiated Services",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Processor Sharing Flows in the Internet",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "QoS in 3rd / 4th Generation Mobile Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Case Study in Assessing Subjective QoS of a Mobile Multimedia Web Service in a Real Multi-access Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Practical Method for the Efficient Resolution of Congestion in an On-path Reduced-State Signalling Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "WXCP: Explicit Congestion Control for Wireless Multi-hop Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Non-homogeneous QBD Approach for the Admission and GoS Control in a Multiservice WCDMA System",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpkxrandyhkatz": "k/RandyHKatz",
+  "Dblpcixciba": "28/2810",
+  "Dblpwxklauswehrle": "w/KlausWehrle",
+  "Dblplxbaochunli": "l/BaochunLi",
+  "Dblpgxthomasrgross": "g/ThomasRGross",
+  "Dblpsxralfsteinmetz": "s/RalfSteinmetz",
+  "Dblpidxbgbg": "83/1616",
+  "Dblpbcfxaijb": "125/0891",
+  "Dblphxdavidhutchison": "h/DavidHutchison",
+  "Dblpdixdecd": "38/3423"
+ }
+}

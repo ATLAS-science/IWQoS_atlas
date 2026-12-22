@@ -1,0 +1,32 @@
+{
+ "year": 2013,
+ "source": "https://iwqos2013.ieee-iwqos.org/",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote talk",
+     "authors": [
+      "Lixia Zhang {Lixia Zhang Dblpzxlixiazhangb}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Keynote talk",
+     "authors": [
+      "John Wilkes {John Wilkes Dblpwxjohnwilkes}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpzxlixiazhangb": "z/LixiaZhang1",
+  "Dblpwxjohnwilkes": "w/JohnWilkes"
+ }
+}

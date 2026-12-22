@@ -1,0 +1,30 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:aakanksha-sharaff-dblpbhhxgifc, dblp: "177/6852"}
+  - {id: name:ahcene-bounceur-dblpffxbagf, dblp: "55/1065"}
+  - {id: name:akanksha-saini-dblpcafxhjaj, dblp: "205/7909"}
+  - {id: name:amartya-hatua-dblpbfdxbjbc, dblp: "153/1912"}
+  - {id: name:asli-tuncay-atalay-dblpdcdxjcjb, dblp: "323/9291"}
+  - {id: name:badri-narayan-subudhi-dblpbexgeei, dblp: "14/6448"}
+  - {id: name:gokhan-ince-dblpdcxbccd, dblp: "32/1223"}
+  - {id: name:mehmet-ali-sarikaya-dblpcacxhcde, dblp: "202/7234"}
+  - {id: name:mithun-mukherjee-dblpdjxicjiyb, dblp: "39/8298-1"}
+  - {id: name:mousa-al-kfairy-dblpcedxaicj, dblp: "243/0829"}
+  - {id: name:omar-alfandi-dblpbixfbbg, dblp: "18/5116"}
+  - {id: name:omur-fatmanur-erzurumluoglu-dblpdihxbafg, dblp: "387/1056"}
+  - {id: name:ozgur-atalay-dblpbihxfbcc, dblp: "187/5122"}
+  - {id: name:pranav-m-pawar-dblpbcdxjffa, dblp: "123/9550"}
+  - {id: name:raja-muthalagu-dblpcbgxiffj, dblp: "216/8559"}
+  - {id: name:reem-salem-dblpbiexbjif, dblp: "184/1985"}
+  - {id: name:vinit-jakhetiya-dblpchxjifa, dblp: "27/9850"}
+  - {id: name:zhigeng-pan-dblpidxidij, dblp: "83/8389"}

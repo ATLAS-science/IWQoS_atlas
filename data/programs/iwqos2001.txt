@@ -1,0 +1,47 @@
+# IWQoS 2001
+# source: https://dblp.org/db/conf/iwqos/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://doi.org/10.1007/3-540-45512-4 (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 32 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote, Panel and Invited Talk | 
+@keynote Quality of Service - 20 Years Old and Ready to Get a Job? | Henning Schulzrinne {Henning Schulzrinne Dblpsxhenningschulzrinne}
+@panel How Will Media Distribution Work in the Internet | Andrew T. Campbell {Andrew T. Campbell Dblpcxandrewtcampbell}; Carsten Griwodz {Carsten Griwodz Dblpbhxfhdb}; Jörg Liebeherr {Jörg Liebeherr Dblplxjliebeherr}; Dwight J. Makaroff {Dwight J. Makaroff Dblpafxfeaf}; Andreas Mauthe {Andreas Mauthe Dblpfcxejf}; Giorgio Ventre {Giorgio Ventre Dblpaexbeia}; Michael Zink {Michael Zink Dblpbexfajc}
+@invited Automated, Dynamic Traffic Engineering in Multi-service IP Networks | Joe Sventek {Joe Sventek Dblpsxjssventek}
+@session Provisioning and Pricing | 
+Dynamic Core Provisioning for Quantitative Differentiated Service | Raymond R.-F. Liao {Raymond R.-F. Liao Dblpcjxdhcj}; Andrew T. Campbell {Andrew T. Campbell Dblpcxandrewtcampbell}
+Towards Provisioning Diffserv Intra-Nets | Ulrich Fiedler {Ulrich Fiedler Dblpigxbdfh}; Polly Huang {Polly Huang Dblpdgxbfgb}; Bernhard Plattner {Bernhard Plattner Dblphfxgbbf}
+Analysis of Paris Metro Pricing Strategy for QoS with a Single Service Provider | Ravi Jain {Ravi Jain Dblpcexdfjd}; Tracy Mullen {Tracy Mullen Dblpfexgce}; Robert Hausman {Robert Hausman Dblphexbifb}
+Why Value Is Everything: A User-Centered Approach to Internet Quality of Service and Pricing | Anna Bouch {Anna Bouch Dblpjjxegfd}; Martina Angela Sasse {Martina Angela Sasse Dblpsxmasasse}
+@session Systems QoS | 
+Traveling to Rome: QoS Specifications for Automated Storage System Management | John Wilkes {John Wilkes Dblpwxjohnwilkes}
+Extending a Best-Effort Operating System to Provide QoS Processor Management | Hans Domjan {Hans Domjan Dblpbhxggaa}; Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}
+User Focus in Consumer Terminals and Conditionally Guaranteed Budgets | Reinder J. Bril {Reinder J. Bril Dblpdfxcbcf}; Elisabeth F. M. Steffens {Elisabeth F. M. Steffens Dblpsxelisabethfmsteffens}
+@session Routing | 
+Extending BGMP for Shared-Tree Inter-Domain QoS Multicast | Aiguo Fei {Aiguo Fei Dblpfgxc}; Mario Gerla {Mario Gerla Dblpgxmariogerla}
+Granularity of QoS Routing in MPLS Networks | Ying-Dar Jason Lin {Ying-Dar Jason Lin Dblplxyingdarlin}; Nai-Bin Hsu {Nai-Bin Hsu Dblpfjxbjcb}; Ren-Hung Hwang {Ren-Hung Hwang Dblpfhxfajb}
+Fault Tolerance and Load Balancing in QoS Provisioning with Multiple MPLS Paths | Scott Seongwook Lee {Scott Seongwook Lee Dblpbjxccfh}; Mario Gerla {Mario Gerla Dblpgxmariogerla}
+On Selection of Paths for Multipath Routing | Srihari Nelakuditi {Srihari Nelakuditi Dblpnxsriharinelakuditi}; Zhi-Li Zhang {Zhi-Li Zhang Dblpahxfjaf}
+@session TCP Related | 
+Preferential Treatment of Acknowledgment Packets in a Differentiated Services Network | Konstantina Papagiannaki {Konstantina Papagiannaki Dblphaxdhci}; Patrick Thiran {Patrick Thiran Dblptxpthiran}; Jon Crowcroft {Jon Crowcroft Dblpcxjoncrowcroft}; Christophe Diot {Christophe Diot Dblpjixhdj}
+A Quantitative Model for the Parameter Setting of RED with TCP Traffic | Thomas Ziegler {Thomas Ziegler Dblpedxbdcjyb}; Christof Brandauer {Christof Brandauer Dblpdaxjfd}; Serge Fdida {Serge Fdida Dblpdfxeifi}
+Evaluation of the QoS Offered by PRTP-ECN - A TCP-Compliant Partially Reliable Transport Protocol | Karl-Johan Grinnemo {Karl-Johan Grinnemo Dblpgcxbch}; Anna Brunström {Anna Brunström Dblpdcxfeag}
+@session Wireless and Mobile | 
+GAME Based QoS Provisioning in Multimedia Wideband CDMA Networks | Mohamed N. Moustafa {Mohamed N. Moustafa Dblpiaxbabajyb}; Ibrahim W. Habib {Ibrahim W. Habib Dblpdfxcaje}; Mahmoud Naghshineh {Mahmoud Naghshineh Dblphcxbggj}
+QoS-Aware Adaptive Services in Mobile Ad-Hoc Networks | Baochun Li {Baochun Li Dblplxbaochunli}
+@session Short Paper Session | 
+Experimental Extensions to RSVP - Remote Client and One-Pass Signalling | Martin Karsten {Martin Karsten Dblphhxdhde}
+Extended Quality-of-Service for Mobile Networks | Jukka Manner {Jukka Manner Dblpajxgaej}; Kimmo E. E. Raatikainen {Kimmo E. E. Raatikainen Dblpehxfahh}
+Quality of Service Schemes for IEEE 802.11: A Simulation Study | Anders Lindgren {Anders Lindgren Dblpiaxceae}; Andreas Almquist {Andreas Almquist Dblpdhxede}; Olov Schelén {Olov Schelén Dblpafxgbja}
+Differentiated Services over Shared Media | Pascal Anelli {Pascal Anelli Dblpdbxbhha}; Gwendal Le Grand {Gwendal Le Grand Dblpbhxebgi}
+End-to-Edge QoS System Integration: Integrated Resource Reservation Framework for Mobile Internet | Yasunori Yasuda {Yasunori Yasuda Dblpcaxchfi}; Nobuhiko Nishio {Nobuhiko Nishio Dblpidxdibd}; Hideyuki Tokuda {Hideyuki Tokuda Dblpebxghj}
+Problems of Elastic Traffic Admission Control in an HTTP Scenario | Joachim Charzinski {Joachim Charzinski Dblpafxbeff}
+@session Aggregation and Active Networks Based QoS | 
+Aggregation and Scalable QoS: A Performance Study | Huirong Fu {Huirong Fu Dblpiaxgjfe}; Edward W. Knightly {Edward W. Knightly Dblpkxewknightly}
+Customizable Cooperative Metering for Multi-ingress Service Level Agreements in Differentiated Network Services | Syed Umair Ahmed Shah {Syed Umair Ahmed Shah Dblpeixbgag}; Peter Steenkiste {Peter Steenkiste Dblpsxpetersteenkiste}
+Segmented Adaptation of Traffic Aggregates | Hermann de Meer {Hermann de Meer Dblpmxhermanndemeer}; Piers O'Hanlon {Piers O'Hanlon Dblpfgxcga}
+@session Scheduling and Dropping | 
+Differentiated Services with Lottery Queueing | Joseph Eggleston {Joseph Eggleston Dblpcjxbffa}; Sugih Jamin {Sugih Jamin Dblpcfxchjd}
+On Creating Proportional Loss-Rate Differentiation: Predictability and Performance | Ulf Bodin {Ulf Bodin Dblpebxdcfb}; Andreas Jonsson {Andreas Jonsson Dblpjdxbeig}; Olov Schelén {Olov Schelén Dblpafxgbja}
+@session Scheduling and Admission Control | 
+A Novel Scheduler For a Low Delay Service Within Best-Effort | Paul Hurley {Paul Hurley Dblpgaxbfgd}; Mourad Kara {Mourad Kara Dblpgfxjec}; Jean-Yves Le Boudec {Jean-Yves Le Boudec Dblplxjyleboudec}; Patrick Thiran {Patrick Thiran Dblptxpthiran}
+JoBS: Joint Buffer Management and Scheduling for Differentiated Services | Jörg Liebeherr {Jörg Liebeherr Dblplxjliebeherr}; Nicolas Christin {Nicolas Christin Dblpcxnicolaschristin}
+Optimal Call Admission Control under Generalized Processor Sharing Scheduling | Antonis Panagakis {Antonis Panagakis Dblpjexhfj}; Ioannis Stavrakakis {Ioannis Stavrakakis Dblpsxioannisstavrakakis}

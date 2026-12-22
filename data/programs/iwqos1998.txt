@@ -1,0 +1,57 @@
+# IWQoS 1998
+# source: https://www.crossref.org/ (read 2026-12-22): 41 papers that dblp lacks (data/sources/extra-iwqos.tsv)
+# programme: https://www.ece.rice.edu/conf/iwqos98/tech.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 41 papers of the proceedings placed in their sessions, 2 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@keynote Quality-of-Service: Too Little Or Too Much? (How Much Optimization Do We Really Need?) | Roch Guérin {Roch Guérin Dblpbfxhef}
+@keynote Charging for QoS | Domenico Ferrari {Domenico Ferrari Dblpjixcfia}; Luca Delgrossi {Luca Delgrossi Dblpdcxccdh}
+@session QoS, Scaling, and Large-Scale Networks | Jörg Liebeherr {Jörg Liebeherr Dblplxjliebeherr}
+Measuring and analyzing service levels: a scalable passive approach | Manjari Asawa {Manjari Asawa Dblpfhxdffj}
+On flow aggregation for multicast video transport | Kentarou Fukuda {Kentarou Fukuda Dblpejxgegf}; Naoki Wakamiya {Naoki Wakamiya Dblpdexccgj}; Masayuki Murata {Masayuki Murata Dblpjjxeajcyb}; Hideo Miyahara {Hideo Miyahara Dblpaexcegd}
+Reservations for aggregate traffic: experiences from an RSVP tunnels implementation | Andreas Terzis {Andreas Terzis Dblpbcxggge}; Lixia Zhang {Lixia Zhang Dblpzxlixiazhangb}; Ellen L. Hahne {Ellen L. Hahne Dblpdixjeb}
+Aggregation of Internet Integrated Services state | Steven Berson {Steven Berson Dblpbaxfadh}
+Aggregating resource reservations over multiple routing domains | Olov Schelén {Olov Schelén Dblpafxgbja}; Stephen Pink {Stephen Pink Dblpdbxfjec}
+A case for proportional fair sharing | Zheng Wang {Zheng Wang Dblpwxzhengwangcg}
+@session Internet Resource Reservation | Kang G. Shin {Kang G. Shin Dblpsxkanggshin}
+On-line measurement of QoS for call admission control | Michael Siler; Jean C. Walrand {Jean C. Walrand Dblpwxjeancwalrand}
+A general framework for deterministic service guarantees in telecommunication networks with variable length packets | Cheng-Shang Chang {Cheng-Shang Chang Dblpfixcfge}; Yih Haur Lin {Yih Haur Lin Dblpbdfxeefg}
+vBNS QoS enhancement | L. Cunningham; C. Song; Rick Wilder {Rick Wilder Dblpegxbdgf}
+QoS control via robust envelope-based MBAC | Jingyu Qiu {Jingyu Qiu Dblpdjxhbb}; Edward W. Knightly {Edward W. Knightly Dblpkxewknightly}
+High quality and high utilization-incompatible objectives for the Internet? | Kalevi Kilkki {Kalevi Kilkki Dblpgfxgich}; Jussi P. O. Ruutu {Jussi P. O. Ruutu Dblpeexeage}; Ove Strandberg {Ove Strandberg Dblpcixdfcj}
+Conservative Gaussian models applied to measurement-based admission control | François Brichet; Alain Simonian {Alain Simonian Dblphaxefca}
+@session Economics, Pricing, and QoS | Cormac J. Sreenan {Cormac J. Sreenan Dblpsxcjsreenan}
+Paying for QoS: an optimal distributed algorithm for pricing network resources | Errin W. Fulp {Errin W. Fulp Dblpdcxejdi}; Maximilian Ott {Maximilian Ott Dblpidxgedi}; Daniel J. Reininger {Daniel J. Reininger Dblpeaxfdej}; Douglas S. Reeves {Douglas S. Reeves Dblprxdouglassreeves}
+INDEX: a platform for determining how people value the quality of their Internet access | Björn Rupp {Björn Rupp Dblpifxehba}; Richard J. Edell {Richard J. Edell Dblphhxgaha}; Harish Chand; Pravin P. Varaiya {Pravin P. Varaiya Dblpvxpravinvaraiya}
+An embedded charging approach for RSVP | Martin Karsten {Martin Karsten Dblphhxdhde}; Jens B. Schmitt {Jens B. Schmitt Dblpsxjensbschmitt}; Lars C. Wolf {Lars C. Wolf Dblpwxlarscwolf}; Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+INDEX project: user support for buying QoS with regard to user's preferences | Jörn Altmann {Jörn Altmann Dblpbixgieg}; Pravin P. Varaiya {Pravin P. Varaiya Dblpvxpravinvaraiya}
+@session QoS Architecture, Protocols, and Middleware | Hermann de Meer {Hermann de Meer Dblpmxhermanndemeer}
+SRP: a Scalable Resource Reservation Protocol for the Internet | Werner Almesberger {Werner Almesberger Dblpgbxfagj}; Tiziana Ferrari {Tiziana Ferrari Dblpddxcedc}; Jean-Yves Le Boudec {Jean-Yves Le Boudec Dblplxjyleboudec}
+SAAM: an integrated network architecture for integrated services | Geoffrey G. Xie {Geoffrey G. Xie Dblpjgxfhjd}; Debra A. Hensgen {Debra A. Hensgen Dblpfexbgeb}; Taylor Kidd {Taylor Kidd Dblpcdxdjif}; John W. Yarger
+Dynamic authentication for high-performance networked applications | Phyllis Adele Schneck {Phyllis Adele Schneck Dblpcdixidhb}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+The quality of service (QoS) binding model | Jan de Meer {Jan de Meer Dblpdixdecd}; Abdelhakim Hafid {Abdelhakim Hafid Dblphdxccif}; Arno Puder {Arno Puder Dblpcexghdd}
+Qualis: the quality of service component for the Globus metacomputing system | Craig A. Lee {Craig A. Lee Dblpijxcche}; James Stepanek {James Stepanek Dblpajxgidi}; B. Scott Michel {B. Scott Michel Dblpbdxdfdd}; Carl Kesselman {Carl Kesselman Dblpagxeehh}; Robert Lindell {Robert Lindell Dblpafxgeh}; Soonwook Hwang {Soonwook Hwang Dblpifxjii}; Joseph A. Bannister {Joseph A. Bannister Dblpfixcafg}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Alain Roy {Alain Roy Dblprxalanjroy}
+@session Adaptive QoS 1 | Andrew T. Campbell {Andrew T. Campbell Dblpcxandrewtcampbell}
+A control theoretical model for quality of service adaptations | Baochun Li {Baochun Li Dblplxbaochunli}; Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}
+Soft real-time application execution with dynamic quality of service assurance | Scott A. Brandt {Scott A. Brandt Dblpbxscottabrandt}; Gary J Nutt {Gary J Nutt Dblpcexehfc}; Toby S. Berk {Toby S. Berk Dblpjfxbic}; Marty A. Humphrey {Marty A. Humphrey Dblphxmartyhumphrey}
+A study of dynamic QoS negotiation for multimedia applications in RSVP | Antonio Alfredo Ferreira Loureiro {Antonio Alfredo Ferreira Loureiro Dblplxantonioalfredoferreiraloureiro}; V. de Santos; Carlos de Castro Goulart {Carlos de Castro Goulart Dblpbdjxddge}; José Marcos S. Nogueira {José Marcos S. Nogueira Dblpnxjosemarcossnogueira}
+Robust and secure light-weight resource reservation for unicast IP traffic | Anders Eriksson {Anders Eriksson Dblpihxebeb}; Christian Gehrmann {Christian Gehrmann Dblpgbxcdgcyb}
+Satisfying QoS with a learning based scheduling algorithm | J. Hall; P. Mars
+@session Application QoS | Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}
+User Service Assistant: an end-to-end reactive QoS architecture | Björn Landfeldt {Björn Landfeldt Dblplxbjornlandfeldt}; Aruna Seneviratne {Aruna Seneviratne Dblpffxgaci}; Christophe Diot {Christophe Diot Dblpjixhdj}
+Network support for application-oriented QoS | Prashant R. Chandra {Prashant R. Chandra Dblpgjxdcag}; Allan L. Fisher {Allan L. Fisher Dblpfixegif}; Corey Kosak {Corey Kosak Dblpbdxghij}; Peter Steenkiste {Peter Steenkiste Dblpsxpetersteenkiste}
+Development of opinion-based audiovisual quality models for desktop video-teleconferencing | Coleen T. Jones {Coleen T. Jones Dblpfbxbddd}; D.J. Atkinson
+Content-based dynamic resource allocation for VBR video in bandwidth limited networks | Paul Bocheck {Paul Bocheck Dblpaexdccg}; Shih-Fu Chang {Shih-Fu Chang Dblpcxshihfuchang}
+@session QoS Scheduling and Switching | Rene L. Cruz {Rene L. Cruz Dblpdexchhe}
+Achieving high utilization in guaranteed services networks using early-deadline-first scheduling | Fabio M. Chiussi {Fabio M. Chiussi Dblpehxfhgf}; Vijay Sivaraman {Vijay Sivaraman Dblpgdxgaej}
+Exact emulation of an output queueing switch by a combined input output queueing switch | Ion Stoica {Ion Stoica Dblpsxionstoica}; Hui Zhang {Hui Zhang Dblpzxhuizhangb}
+On the speedup required for work-conserving crossbar switches | Pattabhiraman Krishna {Pattabhiraman Krishna Dblpbdixdhje}; Naimish S. Patel {Naimish S. Patel Dblpbdixdieg}; Anna Charny {Anna Charny Dblphjxchhe}; Robert J. Simcoe {Robert J. Simcoe Dblpbbxbaj}
+Algorithms for providing bandwidth and delay guarantees in input-buffered crossbars with speedup | Anna Charny {Anna Charny Dblphjxchhe}; Pattabhiraman Krishna {Pattabhiraman Krishna Dblpbdixdhje}; Naimish S. Patel {Naimish S. Patel Dblpbdixdieg}; Robert J. Simcoe {Robert J. Simcoe Dblpbbxbaj}
+@session Adaptive QoS 2 | Nina T. Bhatti {Nina T. Bhatti Dblpbxninatbhatti}
+Decision support for cooperative QoS management | Stefan Fischer {Stefan Fischer Dblpfxstefanfischer}; Hermann de Meer {Hermann de Meer Dblpmxhermanndemeer}
+On utility-fair adaptive services in wireless networks | Giuseppe Bianchi {Giuseppe Bianchi Dblpccxdajayb}; Andrew T. Campbell {Andrew T. Campbell Dblpcxandrewtcampbell}; Raymond R.-F. Liao {Raymond R.-F. Liao Dblpcjxdhcj}
+UNITE: a framework for flexible QoS management | Gísli Hjálmtýsson {Gísli Hjálmtýsson Dblphxgislihjalmtysson}; Kadangode K. Ramakrishnan {K. K. Ramakrishnan Dblprxkkramakrishnan}
+A summary of QoS support in SWAN | Tsu-Wei Chen {Tsu-Wei Chen Dblpcaxcb}; Paul Krzyzanowski {Paul Krzyzanowski Dblpjjxeebi}; Michael R. Lyu {Michael R. Lyu Dblplxmichaelrlyu}; Cormac J. Sreenan {Cormac J. Sreenan Dblpsxcjsreenan}; John A. Trotter {John A. Trotter Dblpbexcc}
+A general model for QoS adaptation | Daniel G. Waddington {Daniel G. Waddington Dblpbbjxbgfj}; David Hutchison {David Hutchison Dblphxdavidhutchison}
+@session Panels | 
+@panel The Future of Differential and Integrated Services in the Internet | Hui Zhang {Hui Zhang Dblpzxhuizhangb} [moderator]; Fred Baker {Fred Baker Dblpaexcbgj}; Yoram Bernet {Yoram Bernet Dblpcajxdghd}; Raj Yavatkar {Raj Yavatkar Dblpfixghcd}; Rick Wilder {Rick Wilder Dblpegxbdgf}; John Wroclawski {John Wroclawski Dblpjcxdjee}
+@panel QoS in Wireless Networks: the Transition from Myth to Reality | Vaduvur Bharghavan {Vaduvur Bharghavan Dblpahxdfca} [moderator]; Andrew T. Campbell {Andrew T. Campbell Dblpcxandrewtcampbell}; Randy H. Katz {Randy H. Katz Dblpkxrandyhkatz}; Upamanyu Madhow {Upamanyu Madhow Dblpmxupamanyumadhow}

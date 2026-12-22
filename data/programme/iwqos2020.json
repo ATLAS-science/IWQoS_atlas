@@ -1,0 +1,410 @@
+{
+ "year": 2020,
+ "source": "https://duetone.org/iwqos20/day/1",
+ "read": "2026-12-22",
+ "note": "days 2 and 3 are at /day/2 and /day/3; the names of sessions 1B, 2A, 2C, 3B and 3C are not known",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [
+    "Kui Ren {Kui Ren Dblpcaxgbhjyb}",
+    "Xue Liu {Xue Liu Dblplxxueliu}",
+    "Jinsong Han {Jinsong Han Dblpjgxggag}",
+    "Tommaso Melodia {Tommaso Melodia Dblpafxbgcj}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Internet of Everything for the New Industrial Revolution",
+     "authors": [
+      "Yunhao Liu {Yunhao Liu Dblpchxcead}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Quality of Service aware Security and Privacy for Cloud and Edge Computing Environments",
+     "authors": [
+      "Jaideep Vaidya {Jaideep Vaidya Dblpgbxdajb}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Domain-Specific Network Optimization for Distributed Deep Learning",
+     "authors": [
+      "Kai Chen {Kai Chen Dblpcxkaichenf}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Artificial Intelligence of Things: Intelligence, Battery-free, and Security",
+     "authors": [
+      "Xiang-Yang Li {Xiang-Yang Li Dblplxxiangyangli}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "1A: Cloud Computing and Data Center",
+   "chairs": [
+    "Baochun Li {Baochun Li Dblplxbaochunli}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Revisiting Multipath Congestion Control for Virtualized Cloud Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging Stragglers in Coded Computing with Heterogeneous Servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Lightweight Serverless Computing via Unikernel as a Function",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GeoClone: Online Task Replication and Scheduling for Geo-Distributed Analytics under Uncertainties",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B",
+   "chairs": [
+    "Bin Xiao {Bin Xiao Dblpedxfbdeyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PFcrowd: Privacy-Preserving and Federated Crowdsourcing Framework by Using Blockchain",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Uncontrolled Randomness in Blockchains: Covert Bulletin Board for Illicit Activity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Age-aware Fairness in Blockchain Transaction Ordering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Preventing Spread of Spam Transactions in Blockchain by Reputation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "1C: Routing and Packets",
+   "chairs": [
+    "Jianping Wang {Jianping Wang Dblpcbxbffayb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Incorporating Intra-flow Dependencies and Inter-flow Correlations for Traffic Matrix Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supporting Multi-dimensional and Arbitrary Numbers of Ranks for Software Packet Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards the Construction of Global IPv6 Hitlist and Efficient Probing of IPv6 Address Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "I Know If the Journey Changes: Flexible Source and Path Validation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "1D: Sensing for Human",
+   "chairs": [
+    "Wei Dong {Wei Dong Dblpjcxheiyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mag-Barcode: Magnet Barcode Scanning for Indoor Pedestrian Tracking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GroupCoach: Compressed Sensing Based Group Activity Monitoring and Correction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PE-HEALTH: Enabling Fully Encrypted CNN for Health Monitor with Optimized Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Back-Guard: Wireless Backscattering based User Activity Recognition and Identification with Parallel Attention Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A",
+   "chairs": [
+    "Lei Jiao {Lei Jiao Dblpehxjbyc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving the Path Programmability for Software-Defined WANs under Multiple Controller Failures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Joint Switch-Controller Association and Control Devolution for SDN Systems: An Integration of Online Control and Online Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Greening Reliability of Virtual Network Functions via Online Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Serpens: A High-Performance Serverless Platform for NFV",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "2B: Wireless Network",
+   "chairs": [
+    "Fan Wu {Fan Wu Dblpahxgdhiyg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Decimeter-Level WiFi Tracking in Real-Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Rateless Codes and Cross-Layer Optimization for Low-Power Wide-Area Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "i5GAccess: Nash Q-learning Based Multi-Service Edge Users Access in 5G Heterogeneous Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Distributed Edge Caching for Mobile Data Offloading in 5G Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2C",
+   "chairs": [
+    "Dan Li {Dan Li Dblpeixebifyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High-quality Activity-Level Video Advertising",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DeepQoE: Real-time Measurement of Video QoE from Encrypted Traffic with Deep Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tag Pollution Detection in Web Videos via Cross-Modal Relevance Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MPTCP+: Enhancing Adaptive HTTP Video Streaming over Multipath",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "2D: Sensing and Wireless",
+   "chairs": [
+    "Yanyong Zhang {Yanyong Zhang Dblpeexchjj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "RLLL: Accurate Relative Localization of RFID Tags with Low Latency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GuardRider: Reliable WiFi Backscatter Using Reed-Solomon Codes With QoS Guarantee",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A General Approach to Robust QR Codes Decoding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BioDraw: Reliable Multi-Factor User Authentication with One Single Finger Swipe",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "3A: Edge Computing",
+   "chairs": [
+    "Rong Zheng {Rong Zheng Dblpeaxgagiyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Deep Reinforcement Learning Approach for Online Computation Offloading in Mobile Edge Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decode-and-Compare: An Efficient Verification Scheme for Coded Edge Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finedge: A Dynamic Cost-Efficient Edge Resource Management Platform for NFV Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incentive Assignment in PoW and PoS Hybrid Blockchain in Pervasive Edge Environments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B",
+   "chairs": [
+    "Panlong Yang {Panlong Yang Dblphjxbeic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Delay-Sensitive Computation Partitioning for Mobile Augmented Reality Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling and Analyzing Live Streaming Performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generative Adversarial Networks-based Privacy-Preserving 3D Reconstruction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PQA-CNN: Towards Perceptual Quality Assured Single-Image Super-Resolution in Remote Sensing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3C",
+   "chairs": [
+    "Yong Cui {Yong Cui Dblpjbxcdegyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Network-based Malware Detection with a Two-tier Architecture for Online Incremental Update",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Application-Layer DDoS Defense with Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Localizing Failure Root Causes in a Microservice through Causality Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LogSayer: Log Pattern-driven Cloud Component Anomaly Diagnosis with Machine Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "3D: Network Optimization and Network Intelligence",
+   "chairs": [
+    "Fangming Liu {Fangming Liu Dblpdbxgabj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Taming the Wildcards: Towards Dependency-free Rule Caching with FreeCache",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Additive and Subtractive Cuckoo Filters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive and Robust Network Routing Based on Deep Reinforcement Learning with Lyapunov Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-layer Coordination for High-Performance Energy-Efficient Federated Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Private Deep Neural Network Models Publishing for Machine Learning as a Service",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcaxgbhjyb": "20/6179-1",
+  "Dblplxxueliu": "l/XueLiu",
+  "Dblpjgxggag": "96/6606",
+  "Dblpafxbgcj": "05/1629",
+  "Dblpchxcead": "27/2403",
+  "Dblpgbxdajb": "61/3091",
+  "Dblpcxkaichenf": "c/KaiChen5",
+  "Dblplxxiangyangli": "l/XiangYangLi",
+  "Dblplxbaochunli": "l/BaochunLi",
+  "Dblpedxfbdeyb": "43/5134-1",
+  "Dblpcbxbffayb": "21/1550-1",
+  "Dblpjcxheiyb": "92/748-1",
+  "Dblpehxjbyc": "47/91-2",
+  "Dblpahxgdhiyg": "07/6378-6",
+  "Dblpeixebifyb": "48/4185-1",
+  "Dblpeexchjj": "44/2799",
+  "Dblpeaxgagiyb": "40/6068-1",
+  "Dblphjxbeic": "79/1482",
+  "Dblpjbxcdegyb": "91/2346-1",
+  "Dblpdbxgabj": "31/6019"
+ }
+}

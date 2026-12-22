@@ -1,0 +1,10 @@
+# QSP-AI-MetaTwin 2026 (1st QSP-AI-MetaTwin), held with IWQOS 2026
+# source: https://qspai.netlify.app/; https://dblp.org/rec/conf/iwqos/SalemAA26; https://dblp.org/rec/conf/iwqos/ErzurumluogluSAAI26 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mithun Mukherjee {Mithun Mukherjee Dblpdjxicjiyb} [organizer]; Pranav M. Pawar {Pranav M. Pawar Dblpbcdxjffa} [organizer]; Zhigeng Pan {Zhigeng Pan Dblpidxidij} [organizer]; Raja Muthalagu {Raja Muthalagu Dblpcbgxiffj} [organizer]; Ahcène Bounceur {Ahcène Bounceur Dblpffxbagf} [organizer]; Akanksha Saini {Akanksha Saini Dblpcafxhjaj} [organizer]
+@session Papers | 
+QoS, Privacy, and Security Challenges in Deploying Metaverse-Based Virtual Reality Learning for Children with Dyslexia: A Case Study | Reem Salem {Reem Salem Dblpbiexbjif}; Omar Alfandi {Omar Alfandi Dblpbixfbbg}; Mousa Al-Kfairy {Mousa Al-Kfairy Dblpcedxaicj}
+Privacy-aware Hand Gesture Recognition using Textile-based Sensing Glove | Omur Fatmanur Erzurumluoglu {Omur Fatmanur Erzurumluoglu Dblpdihxbafg}; Mehmet Ali Sarikaya {Mehmet Ali Sarikaya Dblpcacxhcde}; Asli Tunçay Atalay {Asli Tunçay Atalay Dblpdcdxjcjb}; Ozgur Atalay {Ozgur Atalay Dblpbihxfbcc}; Gökhan Ince {Gökhan Ince Dblpdcxbccd}
+FlatGuard: Efficient and Lightweight Control Flow Flattening for Android Bytecode Protection | Neetish Kumar Chandrakar; Aakanksha Sharaff {Aakanksha Sharaff Dblpbhhxgifc}
+Quantization-Induced Gradient Instability in Optimization-Based Unlearning for Large Language Models | Amartya Hatua {Amartya Hatua Dblpbfdxbjbc}; Utkarsh Chandra; Vinit Jakhetiya {Vinit Jakhetiya Dblpchxjifa}; Badri Narayan Subudhi {Badri Narayan Subudhi Dblpbexgeei}

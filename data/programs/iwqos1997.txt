@@ -1,0 +1,49 @@
+# IWQoS 1997
+# source: https://doi.org/10.1007/978-0-387-35170-4 (read 2026-12-22): 46 papers that dblp lacks (data/sources/extra-iwqos.tsv)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Programming Telecommunication Networks | Aurel A. Lazar {Aurel A. Lazar Dblplxaurelalazar}
+Adaptive Service in Mobile Computing Environments | Songwu Lu {Songwu Lu Dblpffxhfi}; Kang-Won Lee {Kang-Won Lee Dblpdgxcccayc}; Vaduvur Bharghavan {Vaduvur Bharghavan Dblpahxdfca}
+Quality of service support in a mobile environment: an approach based on tuple spaces | Gordon S. Blair {Gordon S. Blair Dblpbxgordonsblair}; Nigel Davies {Nigel Davies Dblpsxnigeldavies}; Adrian Friday {Adrian Friday Dblpbaxgaff}; Stephen P. Wade {Stephen P. Wade Dblpjbxfibh}
+IPv6 + Mobile-IP + MRSVP = Internet Cellular Phone? | B. R. Badrinath {B. R. Badrinath Dblpbxbrbadrinath}; Anup K. Talukdar {Anup K. Talukdar Dblpeexfcej}
+QOS Challenges for Next Generation Mobile Middleware | Andrew T. Campbell {Andrew T. Campbell Dblpcxandrewtcampbell}
+Link Error impact on MPEG video over Wireless Broadband Networks | Javier Gomez-Castellanos {Javier Gomez-Castellanos Dblpdixdjjb}; Mahmoud Naghshineh {Mahmoud Naghshineh Dblphcxbggj}
+QoS Support for Mobile Computing | Steven Pope {Steven Pope Dblpaixgjaj}; Paul Webster {Paul Webster Dblpdfxbacj}
+Worst Case Arrivals of Leaky Bucket Constrained Sources: The Myth of the On-Off source | Philippe Oechslin {Philippe Oechslin Dblpiexfcii}
+Guaranteeing Multiple Cell Loss Classes in Shared ATM Output Buffer | Hoon Lee {Hoon Lee Dblpabxbchc}
+Comprehensive Queueing Analysis for a Partial Buffer System with Discrete Markovian Arrival Processes | Dietmar Becker
+Real-Time Estimation of the Link Capacity in Multimedia Networks | Piergiulio Maryni {Piergiulio Maryni Dblpaaxdag}; Giovanni Pacifici {Giovanni Pacifici Dblpchxfbdf}
+Quality-of-Service Routing for Traffic with Performance Guarantees | Qingming Ma {Qingming Ma Dblpeexggdb}; Peter Steenkiste {Peter Steenkiste Dblpsxpetersteenkiste}
+QoS Based Multicast Routing for Multimedia Communications | S. Verma; Rajesh K. Pankaj {Rajesh K. Pankaj Dblpgfxcafa}; Alberto Leon-Garcia {Alberto Leon-Garcia Dblpfixedfi}
+Issues in Supporting Quality of Service in Mobile Ad Hoc Networks | M. Scott Corson {M. Scott Corson Dblpbixgedc}
+Supporting Multiple-tier QoS in a Video Bridging Application | Rajeev Koodli {Rajeev Koodli Dblpdjxeabg}; C. M. Krishna {C. M. Krishna Dblpkxcmanikrishna}
+Playout management of interactive video — an adaptive approach | Sanjay Kumar Jha {Sanjay Kumar Jha Dblpfexgaic}; Peter A. Wright; Michael Fry {Michael Fry Dblpagxbeaa}
+A temporal QoS based CPU scheduling model for multimedia applications in general purpose operating systems | Daniela Bourges-Waldegg {Daniela Bourges-Waldegg Dblpbdxdcfe}
+Adaptive video applications for non-QoS networks | Stephen E. Jacobs; Alexandros Eleftheriadis {Alexandros Eleftheriadis Dblpadxeiig}
+Integrated CPU and Network-I/O QoS Management in an Endsystem | K. Lakshman {K. Lakshman Dblpjaxghfd}; Raj Yavatkar {Raj Yavatkar Dblpfixghcd}; Raphael Finkel {Raphael Finkel Dblpfxrafinkel}
+Service-Tailored QoS Management in High Performance Networks | Roland Bless {Roland Bless Dblpijxbebg}; Matthias Jacob {Matthias Jacob Dblpejxffd}; Claudia Schmidt {Claudia Schmidt Dblpfgxeeib}
+Application Design for Cooperative QoS Management | Stefan Fischer {Stefan Fischer Dblpfxstefanfischer}; Mohamed-Vall M. Salem {Mohamed-Vall M. Salem Dblpccaxfiid}; Gregor von Bochmann {Gregor von Bochmann Dblpbxgvbochmann}
+On the Specification of EtE QoS Control | Jan de Meer {Jan de Meer Dblpdixdecd}
+Using attribute-managed storage to achieve QoS | Elizabeth Borowsky {Elizabeth Borowsky Dblpdhxghc}; Richard A. Golding {Richard A. Golding Dblpgxrichardagolding}; Arif Merchant {Arif Merchant Dblpeaxdcje}; Louis C. Schreier {Louis C. Schreier Dblpchxgdif}; Elizabeth Shriver {Elizabeth Shriver Dblpcjxgbj}; Mirjana Spasojevic {Mirjana Spasojevic Dblpdhxeegc}; John Wilkes {John Wilkes Dblpwxjohnwilkes}
+QoS for Distributed Object Computing Middleware — Fact or Fiction? | Douglas C. Schmidt {Douglas C. Schmidt Dblpsxdouglascschmidt}; Maximilian Ott {Maximilian Ott Dblpidxgedi}; Guru Parulkar {Guru Parulkar Dblpfaxefhj}; Rolf Stadler {Rolf Stadler Dblpsxrolfstadler}; Andreas Vogel {Andreas Vogel Dblpfgxgeeeyc}
+Quality of Service: Where are We ? | Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}; Lars C. Wolf {Lars C. Wolf Dblpwxlarscwolf}
+Integrating QoS Restrictions into the Process of Service Selection | Claudia Linnhoff-Popien {Claudia Linnhoff-Popien Dblplxclaudialinnhoffpopien}; Dirk Thißen {Dirk Thißen Dblphexeffcyb}
+Quality of Service (QoS) in Communication APIs | Werner Almesberger {Werner Almesberger Dblpgbxfagj}; S. Sasyan; Steven A. Wright
+Managing Systemic Meta-Data for Creating QoS-Adaptive CORBA Applications | John A. Zinky {John A. Zinky Dblpifxgb}; David Edward Bakken {David Edward Bakken Dblpbcxfgce}
+Support Components for Quality of Service in Distributed Environments: Monitoring Service | Daren A. Reed; Ken J. Turner {Ken J. Turner Dblpfbxbieh}
+A QoS Configuration System for Distributed Applications | Alan Smith {Alan Smith Dblpjjxjca}; Andrew Grace {Andrew Grace Dblpdehxceea}
+Sharing Resources through Advance Reservation Agents | Olov Schelén {Olov Schelén Dblpafxgbja}; Stephen Pink {Stephen Pink Dblpdbxfjec}
+Providing a Scalable Video-on-Demand System using Future Reservation of Resources and Multicast Communications | Abdelhakim Hafid {Abdelhakim Hafid Dblphdxccif}
+QoS Mapping between User’s Preference and Bandwidth Control for Video Transport | Kentarou Fukuda {Kentarou Fukuda Dblpejxgegf}; Naoki Wakamiya {Naoki Wakamiya Dblpdexccgj}; Masayuki Murata {Masayuki Murata Dblpjjxeajcyb}; Hideo Miyahara {Hideo Miyahara Dblpaexcegd}
+On End-to-End QOS Mapping | Jean-François Huard {Jean-François Huard Dblpiaxbadi}; Aurel A. Lazar {Aurel A. Lazar Dblplxaurelalazar}
+Transport QoS over Unreliable Networks: No Guarantees, No Free Lunch! | Phillip T. Conrad {Phillip T. Conrad Dblpdbxbjgc}; Paul D. Amer {Paul D. Amer Dblpaxpdamer}; E. Golden; Sami Iren {Sami Iren Dblpcfxdcff}; Rahmi Marasli {Rahmi Marasli Dblpdexfgfa}; Armando L. Caro Jr. {Armando L. Caro Jr. Dblphcxge}
+QoS-Based Transport | Glenford Mapp {Glenford Mapp Dblpfgxgjjc}; Steve Hodges {Steve Hodges Dblphxstevehodges}
+Reservations about Reservations | Fred Baker {Fred Baker Dblpaexcbgj}; Jon Crowcroft {Jon Crowcroft Dblpcxjoncrowcroft}; Roch Guerin {Roch Guérin Dblpbfxhef}; Henning Schulzrinne {Henning Schulzrinne Dblpsxhenningschulzrinne}; Lixia Zhang {Lixia Zhang Dblpzxlixiazhangb}
+Simplified Method for Session Coordination Using Multi-level QOS Specification and Translation | Nobuhiko Nishio {Nobuhiko Nishio Dblpidxdibd}; Hideyuki Tokuda {Hideyuki Tokuda Dblpebxghj}
+Quantitative QoS-Mapping: A Unifying Approach | Hendrik Ole Knoche {Hendrik Ole Knoche Dblpejxcdfa}; Hermann de Meer {Hermann de Meer Dblpmxhermanndemeer}
+QoS Translation and Admission Control for MPEG Video | Kiwook Kim {Kiwook Kim Dblpcjcxcdda}; Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}
+Towards Specifying QoS-Enabling Software Architectures | Valérie Issarny {Valérie Issarny Dblpixvalerieissarny}; Christophe Bidan {Christophe Bidan Dblpbxcbidan}; Frédéric Leleu {Frédéric Leleu Dblpjexfdji}; Titos Saridakis {Titos Saridakis Dblpfcxffdf}
+Terminal QoS of Adaptive Applications and its Analytical Computation | Pratyush Moghé {Pratyush Moghé Dblpijxcjje}; Asawaree Kalavade {Asawaree Kalavade Dblpjaxcdcj}
+End-To-End Quality of Service Control Using Adaptive Applications | Dorgham Sisalem {Dorgham Sisalem Dblpedxidd}
+Adaptive QoS in Multimedia Systems | Maximilian Ott {Maximilian Ott Dblpidxgedi}; Georg Michelitsch {Georg Michelitsch Dblpajxbjj}; Daniel J. Reininger {Daniel J. Reininger Dblpeaxfdej}; Girish Welling {Girish Welling Dblpgbxicc}
+A Dynamic QoS Adaptation Mechanism for Networked Virtual Reality | Seiwoong Oh {Seiwoong Oh Dblpffxfaad}; Hiroyuki Sugano; Kazutoshi Fujikawa {Kazutoshi Fujikawa Dblpjaxbcfb}; Toshio Matsuura {Toshio Matsuura Dblpefxdhbh}; Shinji Shimojo {Shinji Shimojo Dblpifxgbhf}; Masatoshi Arikawa {Masatoshi Arikawa Dblpfbxeggj}; Hideo Miyahara {Hideo Miyahara Dblpaexcegd}
+Predictable File Access Latency for Multimedia | Dan Revel; Crispin Cowan {Crispin Cowan Dblpcxcrispincowan}; Dylan McNamee {Dylan McNamee Dblpgexggfa}; Calton Pu {Calton Pu Dblppxcaltonpu}; Jonathan Walpole {Jonathan Walpole Dblpfaxdeed}

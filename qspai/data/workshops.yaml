@@ -1,0 +1,15 @@
+# All QSP-AI-MetaTwin workshops. host = the bigger conference it was held together with: iwqos = IWQoS (IEEE/ACM International Symposium on Quality of Service).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (no field: it met on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2026, dates: "June 29, 2026", place: "Istanbul, Turkey", web: "https://qspai.netlify.app/", program: "qspai2026.txt", checked: true, host: iwqos}   # 1st QSP-AI-MetaTwin

@@ -1,0 +1,244 @@
+{
+ "year": 2001,
+ "source": "https://doi.org/10.1007/3-540-45512-4",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote, Panel and Invited Talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Quality of Service - 20 Years Old and Ready to Get a Job?",
+     "authors": [
+      "Henning Schulzrinne {Henning Schulzrinne Dblpsxhenningschulzrinne}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Panel Discussion: How Will Media Distribution Work in the Internet",
+     "authors": [
+      "Carsten Griwodz {Carsten Griwodz Dblpbhxfhdb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Invited Talk: Automated, Dynamic Traffic Engineering in Multi-service IP Networks",
+     "authors": [
+      "Joseph S. Sventek {Joe Sventek Dblpsxjssventek}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Provisioning and Pricing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic Core Provisioning for Quantitative Differentiated Service",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Provisioning Diffserv Intra-Nets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of Paris Metro Pricing Strategy for QoS with a Single Service Provider",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Why Value Is Everything: A User-Centered Approach to Internet Quality of Service and Pricing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Systems QoS",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Traveling to Rome: QoS Specifications for Automated Storage System Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extending a Best-Effort Operating System to Provide QoS Processor Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "User Focus in Consumer Terminals and Conditionally Guaranteed Budgets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Routing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Extending BGMP for Shared-Tree Inter-Domain QoS Multicast",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Granularity of QoS Routing in MPLS Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fault Tolerance and Load Balancing in QoS Provisioning with Multiple MPLS Paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Selection of Paths for Multipath Routing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "TCP Related",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Preferential Treatment of Acknowledgment Packets in a Differentiated Services Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Quantitative Model for the Parameter Setting of RED with TCP Traffic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of the QoS Offered by PRTP-ECN - A TCP-Compliant Partially Reliable Transport Protocol",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Wireless and Mobile",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GAME Based QoS Provisioning in Multimedia Wideband CDMA Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QoS-Aware Adaptive Services in Mobile Ad-Hoc Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Paper Session",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Experimental Extensions to RSVP - Remote Client and One-Pass Signalling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extended Quality-of-Service for Mobile Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quality of Service Schemes for IEEE 802.11: A Simulation Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differentiated Services over Shared Media",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "End-to-Edge QoS System Integration: Integrated Resource Reservation Framework for Mobile Internet",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Problems of Elastic Traffic Admission Control in an HTTP Scenario",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Aggregation and Active Networks Based QoS",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Aggregation and Scalable QoS: A Performance Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Customizable Cooperative Metering for Multi-ingress Service Level Agreements in Differentiated Network Services",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Segmented Adaptation of Traffic Aggregates",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling and Dropping",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Differentiated Services with Lottery Queueing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Creating Proportional Loss-Rate Differentiation: Predictability and Performance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling and Admission Control",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Novel Scheduler For a Low Delay Service Within Best-Effort",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "JoBS: Joint Buffer Management and Scheduling for Differentiated Services",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Call Admission Control under Generalized Processor Sharing Scheduling",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpsxhenningschulzrinne": "s/HenningSchulzrinne",
+  "Dblpbhxfhdb": "17/5731",
+  "Dblpsxjssventek": "s/JSSventek"
+ }
+}

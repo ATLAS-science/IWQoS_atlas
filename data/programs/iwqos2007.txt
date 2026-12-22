@@ -1,0 +1,28 @@
+# IWQoS 2007
+# source: https://dblp.org/db/conf/iwqos/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Competitive and Considerate Congestion Control for Bulk Data Transfers | Shao Liu {Shao Liu Dblpbcxdaje}; Milan Vojnovic {Milan Vojnovic Dblpaaxbibf}; Dinan Gunawardena {Dinan Gunawardena Dblpjdxddbj}
+PIQI-RCP: Design and Analysis of Rate-Based Explicit Congestion Control | Saurabh Jain {Saurabh Jain Dblpddxda}; Dmitri Loguinov {Dmitri Loguinov Dblplxdmitriloguinov}
+Fairness Attacks in the Explicit Control Protocol | Christo Wilson {Christo Wilson Dblphjxfbdf}; Chris Coakley {Chris Coakley Dblpbdfxbcjb}; Ben Y. Zhao {Ben Y. Zhao Dblpzxbenyzhao}
+Decentralized Replication Algorithms for Improving File Availability in P2P Networks | W. K. Lin {W. K. Lin Dblpddxeaai}; C. Ye {C. Ye Dblpicxcjff}; Dah-Ming Chiu {Dah-Ming Chiu Dblpcexegad}
+On the Resilience-Complexity Tradeoff of Network Coding in Dynamic P2P Networks | Di Niu {Di Niu Dblpicxejfdyc}; Baochun Li {Baochun Li Dblplxbaochunli}
+Parallelized Progressive Network Coding With Hardware Acceleration | Hassan Shojania {Hassan Shojania Dblpfdxedgc}; Baochun Li {Baochun Li Dblplxbaochunli}
+Probabilistic Field Coverage using a Hybrid Network of Static and Mobile Sensors | Dan Wang {Dan Wang Dblpcdxcagayc}; Jiangchuan Liu {Jiangchuan Liu Dblplxjiangchuanliu}; Qian Zhang {Qian Zhang Dblpaexcaceyb}
+Improving Routing Quality of Greedy Forwarding in Wireless Networks | Chen Wang {Chen Wang Dblpicxecagyba}; Li Xiao {Li Xiao Dblpbexffafyb}
+Evaluation of a Stateful Transport Protocol for Multi-channel Wireless Mesh Networks | Ashish Raniwala {Ashish Raniwala Dblpdcxdfff}; Srikant Sharma {Srikant Sharma Dblpejxdijj}; Pradipta De {Pradipta De Dblphexbhhb}; Rupa Krishnan {Rupa Krishnan Dblpejxdbhg}; Tzi-cker Chiueh {Tzi-cker Chiueh Dblpcxtcchiueh}
+On the Stability Region of Linear-Memory Scheduling for Time Varying Channels | Mahdi Lotfinezhad {Mahdi Lotfinezhad Dblpdixgaib}; Ben Liang {Ben Liang Dblpigxcicj}; Elvino S. Sousa {Elvino S. Sousa Dblpcbxfiij}
+On Area of Interest Coverage in Surveillance Mobile Sensor Networks | Yu Dong {Yu Dong Dblpadxbcjj}; Wing-Kai Hon {Wing-Kai Hon Dblpfbxfde}; David K. Y. Yau {David K. Y. Yau Dblpehxfjaf}
+On the Feasibility of Switching ISPs in Residential Multihoming | Ahsan Habib {Ahsan Habib Dblphxahsanhabib}; Nicolas Christin {Nicolas Christin Dblpcxnicolaschristin}; John C.-I. Chuang {John C.-I. Chuang Dblpcxjohnchuang}
+Load Balancing Routing of Fault Tolerant QoS-Guaranteed VPNs | Kartik Gopalan {Kartik Gopalan Dblpghxdjcd}; Tzi-cker Chiueh {Tzi-cker Chiueh Dblpcxtcchiueh}; Yow-Jian Lin {Yow-Jian Lin Dblpjixdcea}
+Value of Supporting Class-of-Service in IP Backbones | Murat Yuksel {Murat Yuksel Dblpfixcijb}; K. K. Ramakrishnan {K. K. Ramakrishnan Dblprxkkramakrishnan}; Shivkumar Kalyanaraman {Shivkumar Kalyanaraman Dblpkxshivkumarkalyanaraman}; Joseph D. Houle {Joseph D. Houle Dblpeexfacb}; Rita Sadhvani {Rita Sadhvani Dblpcjxgggj}
+Efficient Algorithms For Optimizing Policy-Constrained Routing | Andrew R. Curtis {Andrew R. Curtis Dblphexgiga}; Ross M. McConnell {Ross M. McConnell Dblpebxecej}; Daniel Massey {Daniel Massey Dblphaxbgbg}
+Drop counters are enough | Rade Stanojevic {Rade Stanojevic Dblpbaxgfci}; Robert Shorten {Robert Shorten Dblpfjxeihe}
+Slow and Steady: Modelling and Performance Analysis of the Network Entry Process in IEEE 802.16 | Matthias Hollick {Matthias Hollick Dblpjfxbibg}; Parag S. Mogre {Parag S. Mogre Dblpeexfjgb}; Christian Schott {Christian Schott Dblpbdfxbdad}; Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+Recall and Precision in Distributed Bandwidth Allocation | Patrick Stuedi {Patrick Stuedi Dblpbfxgab}; Gustavo Alonso {Gustavo Alonso Dblpaxgustavoalonso}
+Improving Individual Flow Performance with Multiple Queue Fair Queuing | Manfred Georg {Manfred Georg Dblpecxgcdj}; Christoph Jechlitschek {Christoph Jechlitschek Dblphixfida}; Sergey Gorinsky {Sergey Gorinsky Dblpfaxehfc}
+Detecting Stealthy Spreaders Using Online Outdegree Histograms | Yan Gao {Yan Gao Dblpegxdehjyd}; Yao Zhao {Yao Zhao Dblpefxcajbyd}; Robert T. Schweller {Robert T. Schweller Dblpahxgeci}; Shobha Venkataraman {Shobha Venkataraman Dblpadxcgac}; Yan Chen {Yan Chen Dblpiixcichye}; Dawn Xiaodong Song {Dawn Xiaodong Song Dblpsxdxsong}; Ming-Yang Kao {Ming-Yang Kao Dblpkxmingyangkao}
+Securing BGP through Keychain-based Signatures | Heng Yin {Heng Yin Dblphhxgbhiyb}; Bo Sheng {Bo Sheng Dblpjfxeede}; Haining Wang {Haining Wang Dblpibxeadgyb}; Jianping Pan {Jianping Pan Dblppxjianpingpan}
+Designing networks with hop bounded protection paths | Mansoor Alicherry {Mansoor Alicherry Dblpiixbhbj}; Randeep Bhatia {Randeep Bhatia Dblpfdxffhf}; Yung-Chun (Justin) Wan {Yung-Chun (Justin) Wan Dblpcgxeaab}
+Performance metrics and configuration strategies for group network communication | Tom Z. J. Fu {Tom Z. J. Fu Dblpijxggcc}; Dah-Ming Chiu {Dah-Ming Chiu Dblpcexegad}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}
+Structuring Multi-Layer Scalable Streams to Maximize Cient-Perceived Quality | Cheng-Hsin Hsu {Cheng-Hsin Hsu Dblpiaxedif}; Mohamed Hefeeda {Mohamed Hefeeda Dblphxmohamedhefeeda}
+Profit-aware Admission Control for Overload Protection in E-commerce Web Sites | Chuan Yue {Chuan Yue Dblpjhxddbg}; Haining Wang {Haining Wang Dblpibxeadgyb}

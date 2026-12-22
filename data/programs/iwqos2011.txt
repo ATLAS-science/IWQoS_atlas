@@ -1,0 +1,47 @@
+# IWQoS 2011
+# source: https://dblp.org/db/conf/iwqos/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+An MDP-based admission control for a QoS-aware service-oriented system | Marco Abundo {Marco Abundo Dblpahxjiab}; Valeria Cardellini {Valeria Cardellini Dblpcxvaleriacardellini}; Francesco Lo Presti {Francesco Lo Presti Dblpjdxfbdb}
+Advanced Quality-of-Service signaling for IP multicast | Roland Bless {Roland Bless Dblpijxbebg}; Martin Röhricht {Martin Röhricht Dblpecxfjcj}
+Architecture and algorithms for virtual routers as a service | Zdravko Bozakov {Zdravko Bozakov Dblpidxcdfi}
+On the performance of TCP over throughput-optimal CSMA | Wei Chen {Wei Chen Dblpcxweichenc}; Yue Wang {Yue Wang Dblpddxeiccybe}; Minghua Chen {Minghua Chen Dblpbcxedjfyb}; Soung Chang Liew {Soung Chang Liew Dblplxsoungchangliew}
+Adaptive data-driven service integrity attestation for multi-tenant cloud systems | Juan Du {Juan Du Dblpbaxbbhiyg}; Xiaohui Gu {Xiaohui Gu Dblpffxgiei}; Nidhi Shah {Nidhi Shah Dblpgaxjiaa}
+Trajectory-assisted Delay-Bounded routing with moving receivers in Vehicular Ad-hoc Networks | Xiaojun Feng {Xiaojun Feng Dblpabxebcb}; Jin Zhang {Jin Zhang Dblpedxggfhyb}; Qian Zhang {Qian Zhang Dblpaexcaceyb}
+Mitigating interference in a network measurement service | Sriharsha Gangam {Sriharsha Gangam Dblpfhxjiab}; Sonia Fahmy {Sonia Fahmy Dblpfxsoniafahmy}
+QoS routing algorithms using fully polynomial time approximation scheme | Jun Huang {Jun Huang Dblpfbxfaccyc}; Yoshiaki Tanaka {Yoshiaki Tanaka Dblpeexbeba}
+Distributed learning approach for channel selection in Cognitive Radio Networks | Chowdhury Sayeed Hyder {Chowdhury Sayeed Hyder Dblpbjxhcag}; Li Xiao {Li Xiao Dblpbexffafyb}
+Charging ratio model for quality-based VoIP charging mechanism | Younchan Jung {Younchan Jung Dblpgjxceid}; Al Ann Ibanez {Al Ann Ibanez Dblpadxjiac}
+Multi-tiered, burstiness-aware bandwidth estimation and scheduling for VBR video flows | Ritesh Kumar Kalle {Ritesh Kumar Kalle Dblpiaxdhig}; UmaMaheswari C. Devi {UmaMaheswari Devi Dblpefxfbhe}; Shivkumar Kalyanaraman {Shivkumar Kalyanaraman Dblpkxshivkumarkalyanaraman}
+Initial CWND determination method for fast startup TCP algorithms | Shohei Kodama {Shohei Kodama Dblpedxjiaa}; Masayoshi Shimamura {Masayoshi Shimamura Dblpgjxdgid}; Katsuyoshi Iida {Katsuyoshi Iida Dblpcfxgcie}
+PERFUME: Power and performance guarantee with fuzzy MIMO control in virtualized servers | Palden Lama {Palden Lama Dblpgexidif}; Xiaobo Zhou {Xiaobo Zhou Dblpbdxgdjfyc}
+Measuring and enhancing the social connectivity of UGC video systems: A case study of YouKu | Zhenyu Li {Zhenyu Li Dblpfixfhfayb}; Rong Gu {Rong Gu Dblpdjxbifj}; Gaogang Xie {Gaogang Xie Dblpabxciii}
+Solve tree setup-break problem and minimize control overhead in delay-bounded distributed wireless multicast QoS routing | Ying-Hsin Liang {Ying-Hsin Liang Dblpfaxdcjc}; Ben-Jye Chang {Ben-Jye Chang Dblphexbaj}; Yan-Min Lin {Yan-Min Lin Dblpegxeji}
+A theoretical framework for developing distributed admissions control over delay-sensitive media flows | Jun Liu {Jun Liu Dblpjfxdhdgybd}
+Identity attack and anonymity protection for P2P-VoD systems | Mengwei Lu {Mengwei Lu Dblpeaxjiaa}; Patrick P. C. Lee {Patrick P. C. Lee Dblpcfxeabi}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}
+TCAM-based DFA deflation: A novel approach to fast and scalable regular expression matching | Kunyang Peng {Kunyang Peng Dblpdgxjiab}; Qunfeng Dong {Qunfeng Dong Dblpejxgedb}; Min Chen {Min Chen Dblpfaxgjjg}
+An application-level solution for the TCP-incast problem in data center networks | Maxim Podlesny {Maxim Podlesny Dblpjcxeffe}; Carey Williamson {Carey Williamson Dblpgfxcjgg}
+Delay based feedback, transport protocols and small buffers | Praveen Raja {Praveen Raja Dblpchxjiaa}; Gaurav Raina {Gaurav Raina Dblpidxgifh}
+PriceMyRoute: A competitive pricing strategy for Internet connectivity service providers | Sreejith Rajkumar {Sreejith Rajkumar Dblpfgxijgh}; Parameswaran Ramanathan {Parameswaran Ramanathan Dblprxpramanathan}
+Restoration measurements on an IP/MPLS backbone: The effect of Fast Reroute on link failure | Gomathi Ramachandran {Gomathi Ramachandran Dblpgjxddf}; Len Ciavattone {Len Ciavattone Dblpaexjiac}; Al Morton {Al Morton Dblpiexhfie}
+DynaQoS: Model-free self-tuning fuzzy control of virtualized resources for QoS provisioning | Jia Rao {Jia Rao Dblpdixgbi}; Yudi Wei {Yudi Wei Dblpdhxjiab}; Jiayu Gong {Jiayu Gong Dblpebxehhi}; Cheng-Zhong Xu {Cheng-Zhong Xu Dblpbibxchgfyb}
+Leveraging statistical multiplexing gains in single- and multi-hop networks | Amr Rizk {Amr Rizk Dblpdaxgfbb}; Markus Fidler {Markus Fidler Dblpfgxdfcc}
+QoS policy verification for DiffServ networks | Taghrid Samak {Taghrid Samak Dblpjgxceag}; Adel El-Atawy {Adel El-Atawy Dblpbixbcab}; Ehab Al-Shaer {Ehab Al-Shaer Dblpaxehabalshaer}
+Thwarting Spam over Internet Telephony (SPIT) attacks on VoIP networks | Hemant Sengar {Hemant Sengar Dblpfexbccg}; Xinyuan Wang {Xinyuan Wang Dblpibxdhhi}; Arthur Nichols {Arthur Nichols Dblpgixjiaa}
+Multi-channel reliability and spectrum usage in real homes: Empirical studies for home-area sensor networks | Mo Sha {Mo Sha Dblphaxfiie}; Gregory Hackmann {Gregory Hackmann Dblpecxceeg}; Chenyang Lu {Chenyang Lu Dblpiixgid}
+Future Internet video multicasting with essentially perfect resource utilization and QoS guarantees | Ted H. Szymanski {Ted H. Szymanski Dblpgcxfidh}
+OLIC: OnLine Information Compression for scalable hosting infrastructure monitoring | Yongmin Tan {Yongmin Tan Dblpgixhhgd}; Xiaohui Gu {Xiaohui Gu Dblpffxgiei}; Vinay Venkatesh {Vinay Venkatesh Dblpaaxjiae}
+Evaluating coverage quality through best covered pathes in wireless sensor networks | Shaojie Tang {Shaojie Tang Dblpgixdeciyb}; XuFei Mao {XuFei Mao Dblpcgxhhf}; Xiang-Yang Li {Xiang-Yang Li Dblplxxiangyangli}; Guojun Dai {Guojun Dai Dblpdgxgcd}
+Dexferizer: A service for data transfer optimization | Ercan Ucan {Ercan Ucan Dblpbexbagf}; Timothy Roscoe {Timothy Roscoe Dblprxtimothyroscoe}
+Auto-scaling emergency call centres using cloud resources to handle disasters | Srikumar Venugopal {Srikumar Venugopal Dblpaaxedje}; Han Li {Han Li Dblpahxbecjyc}; Pradeep Kumar Ray {Pradeep Kumar Ray Dblpegxgbdj}
+Designing efficient codes for synchronization error channels | Hao Wang {Hao Wang Dblpwxhaowangyg}; Bill Lin {Bill Lin Dblplxbilllin}
+Utilizing elevator for wireless sensor data collection in high-rise structure monitoring | Feng Wang {Feng Wang Dblpjaxeccfyb}; Jiangchuan Liu {Jiangchuan Liu Dblplxjiangchuanliu}; Dan Wang {Dan Wang Dblpcdxcagayc}
+Applying stochastic network calculus to 802.11 backlog and delay analysis | Yue Wang {Yue Wang Dblpddxeicc}; Tianmei Wang {Tianmei Wang Dblphexjiaa}
+On long-term social relationships in peer-to-peer systems | Haiyang Wang {Haiyang Wang Dblpccxddcgyc}; Feng Wang {Feng Wang Dblpjaxeccfyb}; Jiangchuan Liu {Jiangchuan Liu Dblplxjiangchuanliu}
+Peer-assisted online games with social reciprocity | Zhi Wang {Zhi Wang Dblpjfxgfedyb}; Chuan Wu {Chuan Wu Dblpdexdhhcyb}; Lifeng Sun {Lifeng Sun Dblpagxcbci}; Shiqiang Yang {Shiqiang Yang Dblpyxshiqiangyang}
+Minimizing energy cost for Internet-scale datacenters with dynamic traffic | Dan Xu {Dan Xu Dblpbgxdicdyaaaf}; Xin Liu {Xin Liu Dblphgxbicayc}; Bin Fan {Bin Fan Dblpgaxbaf}
+MPCT: Minimum protection cost tree for IP fast reroute using Tunnel | Mingwei Xu {Mingwei Xu Dblpbixgaffyb}; Qing Li {Qing Li Dblpbibxcgijyg}; Lingtao Pan {Lingtao Pan Dblphfxbgcd}; Qi Li {Qi Li Dblpbibxcgiiyc}
+Detecting shared congestion paths based on PCA | Lidong Yu {Lidong Yu Dblpejxjhgf}; Chang-you Xing {Chang-you Xing Dblpcexgagc}; Huali Bai {Huali Bai Dblpgfxjiaa}; Ming Chen {Ming Chen Dblpjjxdbbyd}; Mingwei Xu {Mingwei Xu Dblpbixgaff}
+Measuring the effectiveness of infrastructure-level detection of large-scale botnets | Yuanyuan Zeng {Yuanyuan Zeng Dblphexejfc}; Guanhua Yan {Guanhua Yan Dblpbdxebhh}; Stephan J. Eidenbenz {Stephan J. Eidenbenz Dblpfexfjcj}; Kang G. Shin {Kang G. Shin Dblpsxkanggshin}
+Rake: Semantics assisted network-based tracing framework | Yao Zhao {Yao Zhao Dblpefxcajbyd}; Yinzhi Cao {Yinzhi Cao Dblpcixihdd}; Yan Chen {Yan Chen Dblpiixcichye}; Ming Zhang {Ming Zhang Dblphdxbieeyf}; Anup Goyal {Anup Goyal Dblpebxdigb}
+On traffic characteristics and user experience of Skype video call | Jing Zhu {Jing Zhu Dblpjdxebgayb}
+Performance evaluation of H264/SVC streaming system featuring real-time in-network adaptation | Nikos Zotos {Nikos Zotos Dblpjfxccde}; Georgios Xilouris {Georgios Xilouris Dblpcdxcac}; Anastasios Kourtis {Anastasios Kourtis Dblpjexbhge}; Daniele Renzi {Daniele Renzi Dblpeexgdei}; Beilu Shao {Beilu Shao Dblpccxeaei}
